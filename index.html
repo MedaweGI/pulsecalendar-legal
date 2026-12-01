@@ -203,16 +203,16 @@
 </head>
 <body>
 
-<!-- Aurora background layers (pro effects) -->
-<div class="aurora-bg"></div>
-<div class="aurora-blob-3"></div>
-<div class="grain-overlay"></div>
-
-<!-- ===== FX background layers ===== -->
+<!-- ===== FX background layers =====
+     Défilement fluide dans Safari (01/12/2026) : retirés ici .aurora-bg, .aurora-blob-3,
+     .grain-overlay et .fx-grain. Les deux aurores étaient entièrement cachées sous le fond
+     opaque de .fx-aurora ; les deux grains (filtre SVG feTurbulence + mix-blend-mode overlay)
+     ne changeaient aucun pixel sur ces fonds presque noirs ou presque blancs (vérifié par
+     captures Safari et Chrome, sombre et clair). Mais Safari les recalculait à chaque image :
+     36-39 images/s au défilement avec, 57-59 sans. Ne pas les remettre sans mesurer Safari. -->
 <div class="fx-aurora"></div>
 <div class="fx-aurora-mid"></div>
 <div class="fx-stars"></div>
-<div class="fx-grain"></div>
 <div class="fx-progress" id="fx-progress"></div>
 
 <!-- ===== NAV ===== -->
