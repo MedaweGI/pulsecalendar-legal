@@ -11,7 +11,9 @@ function PulseLogo({
   // v3 : 680x700 PNG transparent (icon + notif badge intégrés).
   // L'aspect ratio est 680/700 ≈ 0.971 — on garde la largeur effective
   // légèrement inférieure à la hauteur pour rendu correct.
-  const src = "/assets/pulse-app-icon-v3.png";
+  // 01/12/2026 : WebP 120 px (5 Ko) au lieu du PNG 256 px (44 Ko) — le logo n'est affiché
+  // qu'en 40 px, 120 px suffit pour les écrans Retina ×3. Le PNG reste pour le JSON-LD.
+  const src = "/assets/pulse-app-icon-v3-120.webp";
   const aspect = 680 / 700;
   return /*#__PURE__*/React.createElement("img", {
     src: src,

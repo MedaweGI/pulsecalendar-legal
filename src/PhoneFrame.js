@@ -1,5 +1,6 @@
 // Capture dans la langue du visiteur dès le premier rendu (i18n-boot.js a fixé PC_I18N_WANTED) :
-// plus de double téléchargement anglais puis langue (24/11/2026). Mêmes langues que screens-i18n.js.
+// plus de double téléchargement anglais puis langue (24/11/2026). Mêmes langues que screens-i18n.js
+// et que le préchargement de i18n-boot.js (à changer ensemble, ?v= compris).
 var PCSrc = function (n) {
   var L = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
   var l = window.PC_I18N_WANTED;
@@ -8,8 +9,10 @@ var PCSrc = function (n) {
 function PhoneFrame({ children }) {
   return /* @__PURE__ */ React.createElement("div", { className: "iphone" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-left" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-volume2" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-right" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-screen" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-notch" }), children));
 }
+// fetchpriority \u00ab high \u00bb (01/12/2026) : c'est la plus grande image du haut de page. M\u00eame URL
+// que le pr\u00e9chargement lanc\u00e9 par i18n-boot.js (data-hero="month"), donc d\u00e9j\u00e0 en route.
 function HeroPhone() {
-  return /* @__PURE__ */ React.createElement(PhoneFrame, null, /* @__PURE__ */ React.createElement("img", { className: "screen-photo", src: PCSrc("month"), alt: "PulseCalendar \u2014 vue Mois en Liquid Glass" }));
+  return /* @__PURE__ */ React.createElement(PhoneFrame, null, /* @__PURE__ */ React.createElement("img", { className: "screen-photo", src: PCSrc("month"), alt: "PulseCalendar \u2014 vue Mois en Liquid Glass", fetchpriority: "high" }));
 }
 const SCROLLY_STEPS = [
   {

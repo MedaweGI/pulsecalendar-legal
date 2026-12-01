@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://unpkg.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -139,14 +139,30 @@
 }
 </script>
 
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Vitesse (01/12/2026) : tout ce qui bloque l'affichage vient du site lui-même (plus de
+     Google Fonts ni d'unpkg), et seuls theme.js et i18n-boot.js restent bloquants (petits,
+     ils posent le thème et la langue avant le premier affichage). Tous les autres scripts
+     sont en defer (ordre conservé) ou async.
+     ORDRE IMPORTANT : la CSP en <meta> (en haut) empêche Chrome de repérer les fichiers à
+     l'avance ; chacun n'est demandé que quand la lecture de la page l'atteint, et la lecture
+     s'arrête sur chaque script bloquant. Donc : préchargements et feuilles de style d'abord
+     (ils partent tous ensemble), scripts bloquants ensuite. home.css garde sa place dans la
+     cascade (après theme.css). -->
+<link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="shared/i18n-boot.js?v=2" as="script">
+<link rel="stylesheet" href="shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="shared/effects.css?v=2"/>
 <link rel="stylesheet" href="shared/theme.css?v=flags2"/>
+<link rel="stylesheet" href="shared/home.css?v=7"/>
+
+<!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
+<script defer src="shared/i18n.js?v=9"></script>
+<script defer src="shared/screens-i18n.js?v=12"></script>
+
 <script src="shared/theme.js?v=2"></script>
-<script src="shared/i18n-boot.js?v=1"></script>
+<!-- data-hero : i18n-boot.js précharge tout de suite la capture du téléphone du haut, dans la
+     langue du visiteur (sinon elle n'arrivait qu'après React). -->
+<script src="shared/i18n-boot.js?v=2" data-hero="month"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=4"/>
@@ -179,15 +195,11 @@
   </svg>
 </template>
 
-<link rel="stylesheet" href="shared/home.css?v=7"/>
-
 <!-- ===== PLAUSIBLE ANALYTICS (privacy-friendly, no cookies, no banner RGPD) ===== -->
-<!-- Ajoute pulsecalendar.app sur plausible.io pour activer le dashboard. -->
-<script defer data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
-
-<!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
-<script defer src="shared/i18n.js?v=9"></script>
-<script defer src="shared/screens-i18n.js?v=11"></script>
+<!-- Ajoute pulsecalendar.app sur plausible.io pour activer le dashboard.
+     async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
+     retarderait React et tout le reste de la page. -->
+<script async data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
 </head>
 <body>
 
@@ -286,10 +298,13 @@
   </div>
   <div class="device-showcase reveal">
     <div class="device-glow"></div>
-    <img class="dev-duo" src="assets/screens/duo-device.webp?v=1" alt="PulseCalendar sur iPhone Duo déplié, vue Semaine" loading="lazy" width="1200" height="860">
-    <img class="dev-iphone" src="assets/screens/iphone-device.webp?v=4" alt="PulseCalendar sur iPhone, écran Suivi" loading="lazy" width="600" height="1246">
-    <img class="dev-mac" src="assets/screens/macbook-device.png?v=6" alt="PulseCalendar sur MacBook Pro — vue Mois" loading="lazy" width="1500" height="860">
-    <img class="dev-ipad" src="assets/screens/ipad-device.webp?v=4" alt="PulseCalendar sur iPad Pro — Aujourd'hui" loading="lazy" width="760" height="992">
+    <!-- data-scr au lieu de src (01/12/2026) : screens-i18n.js pose l'image directement dans la
+         langue du visiteur. Avec src, le navigateur téléchargeait la version de base PUIS la
+         version traduite (deux fois chaque image, 845 Ko rien que pour le MacBook en PNG). -->
+    <img class="dev-duo" data-scr="assets/screens/duo-device.webp" alt="PulseCalendar sur iPhone Duo déplié, vue Semaine" loading="lazy" decoding="async" width="1200" height="860">
+    <img class="dev-iphone" data-scr="assets/screens/iphone-device.webp" alt="PulseCalendar sur iPhone, écran Suivi" loading="lazy" decoding="async" width="600" height="1246">
+    <img class="dev-mac" data-scr="assets/screens/macbook-device.webp" alt="PulseCalendar sur MacBook Pro — vue Mois" loading="lazy" decoding="async" width="1500" height="860">
+    <img class="dev-ipad" data-scr="assets/screens/ipad-device.webp" alt="PulseCalendar sur iPad Pro — Aujourd'hui" loading="lazy" decoding="async" width="760" height="992">
     <img class="dev-watch" src="assets/screens/watch-device.webp?v=2" alt="PulseCalendar sur Apple Watch Ultra — vue Mois" loading="lazy" width="600" height="960">
   </div>
   <div class="platforms-grid">
@@ -733,8 +748,11 @@
        target="_blank" rel="noopener" class="js-hover-lift"
        style="display: inline-block; line-height: 0; transition: transform 0.2s;"
        aria-label="Télécharger PulseCalendar sur l'App Store">
-      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/fr-fr?size=250x83"
+      <!-- Badge officiel d'Apple (SVG « Download_on_the_App_Store_Badge_FR_RGB_blk_100517 »,
+           le même fichier que servait tools.applemediaservices.com), copié tel quel sur le site. -->
+      <img src="assets/app-store-badge-fr.svg"
            alt="Télécharger dans l'App Store"
+           width="202" height="64" loading="lazy" decoding="async"
            style="height: 64px; width: auto;">
     </a>
   </div>
@@ -799,19 +817,21 @@
   <span class="mc-cta">Télécharger →</span>
 </a>
 
-<!-- React (precompiled JSX — no Babel, no eval) -->
-<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
+<!-- React (precompiled JSX — no Babel, no eval). Hébergé sur le site (01/12/2026) : mêmes
+     fichiers qu'unpkg.com (empreintes SRI identiques), sans aller-retour vers un autre domaine.
+     Tout en defer : téléchargé en parallèle, exécuté dans cet ordre une fois la page lue.
+     src/Screens.js retiré ici : aucun composant de la page d'accueil ne s'en sert. -->
+<script defer src="shared/vendor/react-18.3.1.production.min.js"></script>
+<script defer src="shared/vendor/react-dom-18.3.1.production.min.js"></script>
 
-<script src="src/PulseLogo.js?v=9"></script>
-<script src="src/Screens.js?v=6"></script>
-<script src="src/PhoneFrame.js?v=19"></script>
-<script src="src/Themes.js?v=5"></script>
-<script src="src/Mount.js?v=6"></script>
+<script defer src="src/PulseLogo.js?v=10"></script>
+<script defer src="src/PhoneFrame.js?v=20"></script>
+<script defer src="src/Themes.js?v=5"></script>
+<script defer src="src/Mount.js?v=6"></script>
 
 <script defer src="shared/reveal.js"></script>
 
-<script src="shared/effects.js"></script>
+<script defer src="shared/effects.js"></script>
 <script defer src="shared/nav-menu.js?v=1"></script>
 
 </body>

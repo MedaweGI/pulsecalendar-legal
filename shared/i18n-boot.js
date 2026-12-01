@@ -39,6 +39,21 @@
     el.async = true;
     document.head.appendChild(el);
   }
+  // Capture du téléphone du haut de page (01/12/2026) : <script ... data-hero="month"> sur
+  // l'accueil. On la précharge dès maintenant, dans la langue du visiteur, au lieu d'attendre
+  // React. URL identique à PCSrc() de src/PhoneFrame.js (mêmes langues, même ?v=).
+  try {
+    var hero = document.currentScript && document.currentScript.getAttribute("data-hero");
+    if (hero) {
+      var SCR = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
+      var pl = document.createElement("link");
+      pl.rel = "preload";
+      pl.as = "image";
+      pl.href = (SCR[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + hero + ".jpg?v=12";
+      pl.setAttribute("fetchpriority", "high");
+      document.head.appendChild(pl);
+    }
+  } catch (e) {}
   // Police des drapeaux : seulement sous Windows (Apple et Android ont leurs drapeaux).
   try {
     var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";

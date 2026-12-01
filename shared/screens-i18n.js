@@ -9,7 +9,7 @@
   var LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1, "en-US":1 }; // langues avec jeu localisé (en-US = captures °F, repli racine)
   var V = 12;  // version de cache des captures téléphone — v12 (21/11/2026) : JPEG, barre en bulles et année grise
   var DV = 4;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
-  var MACV = 6; // macbook-device en PNG (21/11/2026, soir) : captures Mac neuves, année grise, plein écran
+  var MACV = 7; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
   var DUOV = 1; // version de cache de duo-device (iPhone Duo déplié)
 
   function curLang() {
@@ -20,12 +20,14 @@
     try { return localStorage.getItem("pc_lang") || "en"; } catch (e) { return "en"; }
   }
 
-  // swap générique : list = NodeList d'<img>, re = regex capturant le <nom>, ver = version cache
+  // swap générique : list = NodeList d'<img>, re = regex capturant le <nom>, ver = version cache.
+  // Une <img> sans src mais avec data-scr (vitrine des appareils de l'accueil, 01/12/2026) reçoit
+  // directement l'image de la bonne langue : un seul téléchargement au lieu de deux.
   function swapList(list, re, ver, lang, ext) {
     ext = ext || "webp";
     for (var i = 0; i < list.length; i++) {
       var img = list[i];
-      var m = (img.getAttribute("src") || "").match(re);
+      var m = (img.getAttribute("src") || img.getAttribute("data-scr") || "").match(re);
       if (!m) continue;
       var name = m[1];
       var root = "/assets/screens/" + name + "." + ext + "?v=" + ver;
@@ -45,14 +47,17 @@
 
   function swap() {
     var lang = curLang();
+    // assets/screens/en-US/ n'a que les captures téléphone (°F), pas les appareils : en-US prend
+    // directement la version de base pour ceux-ci (avant : quatre 404 puis repli, 01/12/2026).
+    var devLang = lang === "en-US" ? "en" : lang;
     swapList(document.querySelectorAll("img.screen-photo"),
              /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg");
     swapList(document.querySelectorAll("img.dev-ipad, img.dev-iphone"),
-             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, lang);
-    swapList(document.querySelectorAll("img.dev-mac"),                 // MacBook : PNG plein écran
-             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)\.(?:webp|png)/, MACV, lang, "png");
+             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, devLang);
+    swapList(document.querySelectorAll("img.dev-mac"),                 // MacBook : WebP plein écran
+             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)\.(?:webp|png)/, MACV, devLang, "webp");
     swapList(document.querySelectorAll("img.dev-duo"),            // iPhone Duo (10/2026)
-             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)\.webp/, DUOV, lang);
+             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)\.webp/, DUOV, devLang);
   }
 
   // Chemin INITIAL d'une capture téléphone, déjà dans la langue du visiteur : évite de

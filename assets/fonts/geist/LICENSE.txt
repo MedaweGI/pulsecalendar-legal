@@ -1,0 +1,8 @@
+Geist et Geist Mono
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+
+Ces polices sont distribuées sous la licence SIL Open Font License, version 1.1.
+Texte complet de la licence : https://openfontlicense.org
+
+Fichiers woff2 identiques à ceux servis par Google Fonts (Geist v5, Geist Mono v6),
+récupérés le 01/12/2026 pour être hébergés sur pulsecalendar.app (voir shared/fonts.css).

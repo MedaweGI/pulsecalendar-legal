@@ -52,8 +52,12 @@ sitemap.xml
 ## Stack
 
 - HTML statique (pas de build step)
-- React + Babel CDN pour les mockups iPhone interactifs
-- Geist Sans + Geist Mono (Google Fonts)
+- React pour les mockups iPhone interactifs (JSX précompilé, pas de Babel). Page d'accueil :
+  React 18.3.1 hébergé sur le site (`shared/vendor/`), tous les scripts en `defer`
+- Geist Sans + Geist Mono. Page d'accueil : polices hébergées sur le site
+  (`shared/fonts.css` + `assets/fonts/geist/`) ; les autres pages passent encore par Google Fonts
+- Page d'accueil : seuls `shared/theme.js` et `shared/i18n-boot.js` bloquent l'affichage
+  (thème et langue posés avant le premier affichage) — garder tout nouveau script en `defer`
 - Tout-en-un dans `PulseCalendar.html` + 4 fichiers JSX
 
 ## SEO
