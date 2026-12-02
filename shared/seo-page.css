@@ -22,22 +22,24 @@
 }
 
 :root {
-  --violet-900: #1a0d3d;
-  --violet-700: #3a1f8a;
-  --violet-600: #4f2fc4;
-  --violet-500: #6244D6;
-  --violet-400: #7B5CF0;
-  --violet-300: #9d83f7;
-  --violet-200: #c4b3fb;
-  --bg: #07050f;
-  --bg-2: #0e0a1f;
-  --bg-3: #14102b;
+  --violet-900: #2c2c2e;
+  --violet-700: #0058b0;
+  --violet-600: #0071e3;
+  --violet-500: #0071e3;
+  --violet-400: #2997ff;
+  --violet-300: #a1a1a6;
+  --violet-200: #a1a1a6;
+  /* Accents façon apple.com (02/12/2026) : libellés gris, liens et boutons bleus. */
+  --link: #2997ff;
+  --bg: #1d1d1f;
+  --bg-2: #232325;
+  --bg-3: #2c2c2e;
   --surface: rgba(255,255,255,0.04);
   --surface-2: rgba(255,255,255,0.07);
   --border: rgba(255,255,255,0.08);
-  --text: #f4f1fb;
-  --text-2: #b9b4cf;
-  --text-3: #7d7798;
+  --text: #f5f5f7;
+  --text-2: #a1a1a6;
+  --text-3: #86868b;
   --orange: #f97316;
   --pink: #ec4899;
   --green: #22C55E;
@@ -47,23 +49,23 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
 body {
-  font-family: "Geist", -apple-system, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
   letter-spacing: -0.005em;
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(98,68,214,0.18), transparent 70%),
-    radial-gradient(ellipse 60% 40% at 100% 60%, rgba(123,92,240,0.10), transparent 70%);
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(134,134,139,0.18), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 100% 60%, rgba(134,134,139,0.10), transparent 70%);
   min-height: 100vh;
 }
-a { color: var(--violet-300); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--violet-200); }
+a { color: var(--link); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--link); text-decoration: underline; }
 
 /* === NAV === */
 .nav {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(7,5,15,0.75);
+  background: rgba(29,29,31,0.75);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border);
@@ -77,7 +79,7 @@ a:hover { color: var(--violet-200); }
 .nav-brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; }
 .nav-brand-icon {
   width: 28px; height: 28px;
-  background: linear-gradient(135deg, #b89dff, #4a2db5);
+  background: linear-gradient(135deg, #2997ff, #0071e3);
   border-radius: 8px;
   display: flex; align-items: center; justify-content: center;
   position: relative;
@@ -115,13 +117,13 @@ a:hover { color: var(--violet-200); }
   border-bottom: 1.6px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
 .nav-apps[open] > summary::after { content: ""; transform: translateY(1px) rotate(-135deg); }
 .nav-apps-menu { position: absolute; top: calc(100% + 14px); left: 50%; transform: translateX(-50%); min-width: 220px;
-  display: flex; flex-direction: column; gap: 2px; padding: 8px; background: var(--bg-2, #0e0a1f);
+  display: flex; flex-direction: column; gap: 2px; padding: 8px; background: var(--bg-2, #232325);
   border: 1px solid var(--border-strong, rgba(255,255,255,0.16)); border-radius: 16px;
-  box-shadow: 0 26px 64px -20px rgba(23,15,60,0.55); z-index: 200; }
+  box-shadow: 0 26px 64px -20px rgba(0,0,0,0.55); z-index: 200; }
 .nav-links .nav-apps-menu a, .nav-apps-menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px;
   border-radius: 10px; color: var(--text); font-size: 14.5px; font-weight: 600; white-space: nowrap; }
 .nav-apps-menu a::after { display: none; }
-.nav-apps-menu a:hover { background: rgba(123,92,240,0.10); }
+.nav-apps-menu a:hover { background: rgba(134,134,139,0.10); }
 .nav-apps-menu a[aria-current="page"] { color: var(--violet-400); }
 .nav-apps-menu img { width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0; display: block; }
 
@@ -130,7 +132,7 @@ a:hover { color: var(--violet-200); }
   max-width: 980px; margin: 32px auto 0;
   padding: 0 32px;
   font-size: 13px; color: var(--text-3);
-  font-family: "Geist Mono", monospace;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 .breadcrumb a { color: var(--text-3); }
 .breadcrumb a:hover { color: var(--violet-300); }
@@ -143,11 +145,11 @@ a:hover { color: var(--violet-200); }
 .hero-eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 6px 14px;
-  background: rgba(98,68,214,0.15);
-  border: 1px solid rgba(98,68,214,0.35);
+  background: rgba(134,134,139,0.15);
+  border: 1px solid rgba(134,134,139,0.35);
   border-radius: 999px;
   font-size: 12px; font-weight: 600; color: var(--violet-300);
-  font-family: "Geist Mono", monospace; letter-spacing: 0.05em;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.05em;
   margin-bottom: 24px;
 }
 h1 {
@@ -159,7 +161,7 @@ h1 {
   text-wrap: balance;
 }
 h1 .gradient {
-  background: linear-gradient(135deg, #c4b3fb 0%, #7B5CF0 50%, #6244D6 100%);
+  background: linear-gradient(120deg, var(--text) 0%, var(--text-3) 50%, var(--text) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -245,7 +247,7 @@ h1 .gradient {
   font-size: 15px;
 }
 .content th {
-  background: rgba(98,68,214,0.12);
+  background: rgba(134,134,139,0.12);
   font-weight: 600;
   color: var(--text);
 }
@@ -278,10 +280,10 @@ h1 .gradient {
   border-radius: 16px;
   transition: transform 0.2s, border-color 0.2s;
 }
-.card:hover { transform: translateY(-2px); border-color: rgba(98,68,214,0.4); }
+.card:hover { transform: translateY(-2px); border-color: rgba(134,134,139,0.4); }
 .card h3 { margin-top: 0; font-size: 17px; }
 .card p { font-size: 14px; color: var(--text-2); margin-bottom: 0; }
-.card-eyebrow { font-size: 11px; color: var(--violet-300); font-family: "Geist Mono", monospace; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
+.card-eyebrow { font-size: 11px; color: var(--violet-300); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
 
 /* === Big stat === */
 .stat-row {
@@ -289,8 +291,8 @@ h1 .gradient {
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   margin: 32px 0;
   padding: 28px;
-  background: linear-gradient(135deg, rgba(98,68,214,0.08), rgba(123,92,240,0.02));
-  border: 1px solid rgba(98,68,214,0.2);
+  background: linear-gradient(135deg, rgba(134,134,139,0.08), rgba(134,134,139,0.02));
+  border: 1px solid rgba(134,134,139,0.2);
   border-radius: 20px;
 }
 .stat strong {
@@ -344,7 +346,7 @@ details p { color: var(--text-2); margin-top: 12px; line-height: 1.6; font-size:
   font-weight: 500;
   transition: all 0.2s;
 }
-.related-grid a:hover { border-color: rgba(98,68,214,0.4); background: var(--bg-3); }
+.related-grid a:hover { border-color: rgba(134,134,139,0.4); background: var(--bg-3); }
 
 /* === Final CTA === */
 .final-cta {
@@ -352,10 +354,10 @@ details p { color: var(--text-2); margin-top: 12px; line-height: 1.6; font-size:
   margin: 80px auto 60px;
   padding: 56px 32px;
   background:
-    radial-gradient(ellipse at center, rgba(98,68,214,0.2), transparent 70%),
+    radial-gradient(ellipse at center, rgba(134,134,139,0.2), transparent 70%),
     var(--bg-2);
   border-radius: 28px;
-  border: 1px solid rgba(98,68,214,0.25);
+  border: 1px solid rgba(134,134,139,0.25);
   max-width: 980px;
 }
 .final-cta h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 14px; }
@@ -376,7 +378,7 @@ footer {
   gap: 40px;
 }
 .foot-brand p { color: var(--text-3); font-size: 13px; margin-top: 10px; max-width: 320px; }
-.foot-col h4 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-3); margin-bottom: 12px; font-family: "Geist Mono", monospace; }
+.foot-col h4 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-3); margin-bottom: 12px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .foot-col a { color: var(--text-2); font-size: 13px; }
 .foot-col a:hover { color: var(--text); }

@@ -8,7 +8,7 @@ function PulseLogo({ size = 36, withGlow = false, withBadge = true }) {
   // L'aspect ratio est 680/700 ≈ 0.971 — on garde la largeur effective
   // légèrement inférieure à la hauteur pour rendu correct.
   const src = "assets/pulse-app-icon-v3.png";
-  const aspect = 680 / 700;
+  const aspect = 1; // 02/12/2026 : vraie icône App Store, carrée (coins arrondis façon iPhone)
   return (
     <img
       src={src}
@@ -17,7 +17,7 @@ function PulseLogo({ size = 36, withGlow = false, withBadge = true }) {
         width: size * aspect,
         height: size,
         objectFit: 'contain',
-        filter: withGlow ? 'drop-shadow(0 18px 50px rgba(217, 70, 130, 0.55)) drop-shadow(0 8px 28px rgba(98,68,214,0.5))' : 'drop-shadow(0 6px 16px rgba(98,68,214,0.25))',
+        filter: withGlow ? 'drop-shadow(0 12px 28px rgba(0,0,0,0.18))' : 'drop-shadow(0 2px 6px rgba(0,0,0,0.12))',
         display: 'block',
       }}
     />

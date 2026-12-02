@@ -19,8 +19,9 @@
 
 (function () {
   var KEY = 'pulse_theme';
-  var theme = 'dark';
-  try { if (localStorage.getItem(KEY) === 'light') theme = 'light'; } catch (e) {}
+  // Clair par défaut (02/12/2026, façon apple.com) ; sombre = gris anthracite, sur choix.
+  var theme = 'light';
+  try { if (localStorage.getItem(KEY) === 'dark') theme = 'dark'; } catch (e) {}
   // Override ponctuel via ?theme=light|dark (test/partage — non persisté)
   var q = /[?&]theme=(light|dark)/.exec(window.location.search);
   if (q) theme = q[1];
@@ -29,7 +30,7 @@
 
   function syncMeta() {
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', theme === 'light' ? '#fbfbfd' : '#6244D6');
+    if (m) m.setAttribute('content', theme === 'light' ? '#ffffff' : '#1d1d1f');
   }
 
   // Soleil (proposé en sombre) / lune (proposée en clair)

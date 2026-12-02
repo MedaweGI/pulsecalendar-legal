@@ -163,7 +163,7 @@ function Scrollytelling() {
           <div className="scrolly-phone-stage">
             <div style={{
               position: 'absolute', inset: '-15%',
-              background: 'radial-gradient(50% 50% at 50% 50%, rgba(123,92,240,0.35), transparent 70%)',
+              background: 'radial-gradient(50% 50% at 50% 50%, rgba(134,134,139,0.35), transparent 70%)',
               filter: 'blur(40px)', pointerEvents: 'none',
             }}/>
             <div style={{ position: 'relative', zIndex: 1 }}>

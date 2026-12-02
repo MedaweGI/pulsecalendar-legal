@@ -142,7 +142,7 @@ function Scrollytelling() {
   ))), /* @__PURE__ */ React.createElement("div", { className: "scrolly-phone-col" }, /* @__PURE__ */ React.createElement("div", { className: "scrolly-phone-stage" }, /* @__PURE__ */ React.createElement("div", { style: {
     position: "absolute",
     inset: "-15%",
-    background: "radial-gradient(50% 50% at 50% 50%, rgba(123,92,240,0.35), transparent 70%)",
+    background: "radial-gradient(50% 50% at 50% 50%, rgba(134,134,139,0.35), transparent 70%)",
     filter: "blur(40px)",
     pointerEvents: "none"
   } }), /* @__PURE__ */ React.createElement("div", { style: { position: "relative", zIndex: 1 } }, /* @__PURE__ */ React.createElement(PhoneFrame, null, SCROLLY_STEPS.map((step, i) => /* @__PURE__ */ React.createElement(

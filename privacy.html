@@ -19,22 +19,22 @@
 <meta name="twitter:title" content="Politique de confidentialité · Pulse Calendar"/>
 <meta name="twitter:description" content="Tes données restent sur ton appareil. Aucune publicité, aucun pistage."/>
 <meta name="twitter:image" content="https://pulsecalendar.app/og-cover.jpg"/>
-<meta name="theme-color" content="#6244D6"/>
+<meta name="theme-color" content="#ffffff"/>
 <!-- Vitesse (01/12/2026, comme l'accueil) : polices hébergées sur le site (avant : Google
      Fonts ; Geist Mono 600 est déclarée dans seo-page.css). La CSP en <meta> empêche Chrome de
      repérer les fichiers à l'avance : préchargement et feuilles de style avant theme.js. -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/shared/fonts.css?v=1"/>
-<link rel="stylesheet" href="/shared/seo-page.css?v=5"/>
-<link rel="stylesheet" href="/shared/theme.css?v=flags2"/>
-<script src="/shared/theme.js?v=2"></script>
+<link rel="stylesheet" href="/shared/seo-page.css?v=apple1"/>
+<link rel="stylesheet" href="/shared/theme.css?v=apple1"/>
+<script src="/shared/theme.js?v=apple1"></script>
 <!-- async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
      retarderait tous les scripts de la page. -->
 <script async data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
 <style>
   .lang-switch { text-align: right; margin: 0 0 8px; font-size: 14px; font-weight: 600; }
   .lang-switch a { color: var(--violet-300); text-decoration: none; }
-  .updated { font-family: 'Geist Mono', monospace; font-size: 13px; color: var(--text-3); margin-top: 12px; }
+  .updated { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--text-3); margin-top: 12px; }
   .note { font-size: 14px; color: var(--text-3); margin-top: 12px; }
   .content table { display: block; overflow-x: auto; }
 </style>
@@ -116,7 +116,7 @@
 </ul>
 
 <h2>5. Ce site : cookies et mesure d'audience</h2>
-<p>Ce site n'utilise aucun cookie publicitaire. Il garde seulement ta langue et ton thème dans ton navigateur. Il mesure son audience avec Plausible, un outil sans cookie qui ne collecte aucune donnée personnelle. La police Geist vient de Google Fonts, qui voit ton adresse IP au chargement. La page de réservation utilise Google reCAPTCHA pour bloquer les robots, et Google peut alors déposer ses propres cookies (voir la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de Google</a>).</p>
+<p>Ce site n'utilise aucun cookie publicitaire. Il garde seulement ta langue et ton thème dans ton navigateur. Il mesure son audience avec Plausible, un outil sans cookie qui ne collecte aucune donnée personnelle. Le texte s'affiche avec la police de ton appareil : aucune police n'est chargée depuis un autre site. La page de réservation utilise Google reCAPTCHA pour bloquer les robots, et Google peut alors déposer ses propres cookies (voir la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de Google</a>).</p>
 
 <h2>6. Sécurité</h2>
 <p>Les données restées sur ton appareil sont protégées par iOS : code, Face ID ou Touch ID, chiffrement matériel d'Apple. Les échanges avec Firebase, RevenueCat et Apple sont chiffrés, et l'accès aux données Firebase est contrôlé par des règles de sécurité vérifiées côté serveur.</p>
@@ -202,7 +202,7 @@
 </ul>
 
 <h2>5. This website: cookies and audience measurement</h2>
-<p>This website uses no advertising cookies. It only keeps your language and theme in your browser. It measures its audience with Plausible, a cookie-free tool that collects no personal data. The Geist font comes from Google Fonts, which sees your IP address when it loads. The booking page uses Google reCAPTCHA to block bots, and Google may set its own cookies there (see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's policy</a>).</p>
+<p>This website uses no advertising cookies. It only keeps your language and theme in your browser. It measures its audience with Plausible, a cookie-free tool that collects no personal data. Text is shown in your device's own font: no font is loaded from another site. The booking page uses Google reCAPTCHA to block bots, and Google may set its own cookies there (see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's policy</a>).</p>
 
 <h2>6. Security</h2>
 <p>Data on your device is protected by iOS: passcode, Face ID or Touch ID, Apple's hardware encryption. Exchanges with Firebase, RevenueCat and Apple are encrypted, and access to Firebase data is controlled by server-side security rules.</p>
@@ -239,6 +239,6 @@
 </div>
 
 <div id="footer-mount"></div>
-<script defer src="/shared/nav-footer.js?v=2"></script>
+<script defer src="/shared/nav-footer.js?v=apple1"></script>
 </body>
 </html>

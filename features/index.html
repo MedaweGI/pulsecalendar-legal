@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://pulsecalendar.app/og-cover-4.jpg"/>
 
 <!-- ===== iOS / APPLE ===== -->
-<meta name="theme-color" content="#6244D6"/>
+<meta name="theme-color" content="#ffffff"/>
 <meta name="apple-itunes-app" content="app-id=6764295184"/>
 
 <!-- Vitesse (01/12/2026), même traitement que l'accueil : polices hébergées sur le site
@@ -36,15 +36,15 @@
      lecture s'arrête sur chaque script bloquant. Donc préchargements et feuilles de style
      d'abord, theme.js ensuite (seul script bloquant : il pose le thème avant l'affichage).
      Mêmes ?v= que l'accueil : fichiers déjà en cache quand on arrive de l'accueil.
-     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js (à
+     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple1 (à
      changer ensemble, ?v= compris), sinon elle serait téléchargée deux fois. -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/screens/month.jpg?v=12" as="image" fetchpriority="high">
 <link rel="stylesheet" href="../shared/fonts.css?v=1"/>
-<link rel="stylesheet" href="../shared/effects.css?v=2"/>
-<link rel="stylesheet" href="../shared/theme.css?v=flags2"/>
-<link rel="stylesheet" href="../shared/home.css?v=11"/>
-<script src="../shared/theme.js?v=2"></script>
+<link rel="stylesheet" href="../shared/effects.css?v=apple1"/>
+<link rel="stylesheet" href="../shared/theme.css?v=apple1"/>
+<link rel="stylesheet" href="../shared/home.css?v=apple1"/>
+<script src="../shared/theme.js?v=apple1"></script>
 
 <!-- ===== PLAUSIBLE ANALYTICS (privacy-friendly, no cookies, no banner RGPD) ===== -->
 <!-- async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
@@ -81,7 +81,7 @@
 
 <style>
 /* Contenu SEO — mêmes tokens que l'accueil */
-.fp-breadcrumb { max-width: 1200px; margin: 0 auto; padding: 100px 32px 0; font-family: var(--font-mono, monospace); font-size: 13px; color: var(--text-3); letter-spacing: .01em; }
+.fp-breadcrumb { max-width: 1200px; margin: 0 auto; padding: 100px 32px 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--text-3); letter-spacing: .01em; }
 .fp-breadcrumb a { color: var(--text-3); text-decoration: none; }
 .fp-breadcrumb a:hover { color: var(--violet-300); }
 .fp-breadcrumb .sep { opacity: .5; margin: 0 6px; }
@@ -114,7 +114,7 @@
 .fp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
 .fp-card { display: block; padding: 26px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg, 18px); text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
 .fp-card:hover { border-color: var(--violet-500); transform: translateY(-3px); }
-.fp-card .card-eyebrow { font-family: var(--font-mono, monospace); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--violet-300); margin-bottom: 10px; }
+.fp-card .card-eyebrow { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--violet-300); margin-bottom: 10px; }
 .fp-card h3 { font-size: 20px; font-weight: 700; margin: 0 0 8px; color: var(--text); }
 .fp-card p { font-size: 14.5px; line-height: 1.55; color: var(--text-3); margin: 0; }
 @media (max-width: 860px){ .fp-cards { grid-template-columns: 1fr; } }
@@ -309,10 +309,10 @@
      (seuls le logo et le téléphone du haut sont montés par Mount.js). -->
 <script defer src="../shared/vendor/react-18.3.1.production.min.js"></script>
 <script defer src="../shared/vendor/react-dom-18.3.1.production.min.js"></script>
-<script defer src="../src/PulseLogo.js?v=10"></script>
-<script defer src="../src/PhoneFrame.js?v=20"></script>
+<script defer src="../src/PulseLogo.js?v=apple1"></script>
+<script defer src="../src/PhoneFrame.js?v=apple1"></script>
 <script defer src="../src/Mount.js?v=6"></script>
-<script defer src="../shared/effects.js"></script>
+<script defer src="../shared/effects.js?v=apple1"></script>
 <script defer src="../shared/reveal.js"></script>
 <script defer src="../shared/nav-menu.js?v=2"></script>
 </body>
