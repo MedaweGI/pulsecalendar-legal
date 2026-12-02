@@ -101,6 +101,30 @@ a:hover { color: var(--violet-200); }
 }
 .nav-cta:hover { background: var(--violet-400); }
 
+/* === Menu « Nos Apps » (02/12/2026) : un <details>, il s'ouvre au toucher et au clavier sans script.
+   shared/nav-menu.js et shared/nav-footer.js le referment au clic à côté et avec Échap. === */
+.nav-apps { position: relative; }
+/* Les pages qui stylent leurs <details> (FAQ, confidentialité) ne doivent pas toucher le menu. */
+.nav .nav-apps { padding: 0; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.nav .nav-apps > summary { padding: 0; margin: 0; font-size: 14px; line-height: inherit; background: none; border: 0; }
+.nav-links { align-items: center; }
+.nav-apps > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+  color: var(--violet-400); font-weight: 600; }
+.nav-apps > summary::-webkit-details-marker { display: none; }
+.nav-apps > summary::after { content: ""; width: 6px; height: 6px; border-right: 1.6px solid currentColor;
+  border-bottom: 1.6px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.nav-apps[open] > summary::after { content: ""; transform: translateY(1px) rotate(-135deg); }
+.nav-apps-menu { position: absolute; top: calc(100% + 14px); left: 50%; transform: translateX(-50%); min-width: 220px;
+  display: flex; flex-direction: column; gap: 2px; padding: 8px; background: var(--bg-2, #0e0a1f);
+  border: 1px solid var(--border-strong, rgba(255,255,255,0.16)); border-radius: 16px;
+  box-shadow: 0 26px 64px -20px rgba(23,15,60,0.55); z-index: 200; }
+.nav-links .nav-apps-menu a, .nav-apps-menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  border-radius: 10px; color: var(--text); font-size: 14.5px; font-weight: 600; white-space: nowrap; }
+.nav-apps-menu a::after { display: none; }
+.nav-apps-menu a:hover { background: rgba(123,92,240,0.10); }
+.nav-apps-menu a[aria-current="page"] { color: var(--violet-400); }
+.nav-apps-menu img { width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0; display: block; }
+
 /* === BREADCRUMB === */
 .breadcrumb {
   max-width: 980px; margin: 32px auto 0;

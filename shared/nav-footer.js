@@ -26,6 +26,7 @@
       <a href="${home}index.html#themes">Thèmes</a>
       <a href="${home}index.html#pricing">Premium</a>
       <a href="${home}index.html#faq">FAQ</a>
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="${home}index.html"><img src="${home}assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="${home}family/"><img src="${home}family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="${home}depart/"><img src="${home}depart/depart-icon.png" alt="" width="24" height="24"/>Depart</a></div></details>
     </div>
     <a href="https://apps.apple.com/app/pulsecalendar/id6764295184" class="nav-cta" target="_blank" rel="noopener">Télécharger</a>
   </div>
@@ -75,4 +76,12 @@
   const footerMount = document.getElementById('footer-mount');
   if (navMount) navMount.outerHTML = NAV;
   if (footerMount) footerMount.outerHTML = FOOTER;
+
+  // Menu « Nos Apps » : refermé au clic à côté et avec Échap.
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.nav-apps[open]').forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.nav-apps[open]').forEach(function (d) { d.open = false; });
+  });
 })();

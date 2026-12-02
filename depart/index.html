@@ -1,91 +1,373 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Assistance — Depart</title>
+<meta charset="UTF-8"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Depart — quand partir pour votre train</title>
+<meta name="description" content="Depart vous dit quand quitter la maison pour attraper votre train, RER, métro, tram ou bus en Île-de-France, en temps réel. Sans compte, sans publicité. Questions fréquentes et contact."/>
 <link rel="canonical" href="https://pulsecalendar.app/depart/"/>
-<meta name="description" content="Depart vous dit quand partir pour votre train, RER, métro, tram ou bus en Île-de-France. Questions fréquentes et contact.">
-<meta property="og:title" content="Depart — quand partir"/>
-<meta property="og:description" content="Depart vous dit quand partir pour votre train en Île-de-France. Questions fréquentes et contact."/>
+<meta property="og:type" content="website"/>
 <meta property="og:url" content="https://pulsecalendar.app/depart/"/>
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<link rel="icon" type="image/png" href="/depart/depart-icon.png">
+<meta property="og:site_name" content="Pulse"/>
+<meta property="og:title" content="Depart — quand partir pour votre train"/>
+<meta property="og:description" content="« Partez dans 4 min » : Depart calcule l'heure de partir, correspondances et marche comprises, avec les horaires en temps réel d'Île-de-France."/>
+<meta property="og:image" content="https://pulsecalendar.app/depart/depart-icon-512.png"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Depart — quand partir pour votre train"/>
+<meta name="twitter:description" content="L'heure de partir pour votre train, RER, métro, tram ou bus en Île-de-France, en temps réel."/>
+<meta name="twitter:image" content="https://pulsecalendar.app/depart/depart-icon-512.png"/>
+<meta name="theme-color" content="#7C5CFF"/>
+<link rel="icon" type="image/png" href="depart-icon.png"/>
+<link rel="apple-touch-icon" href="depart-icon-512.png"/>
+
+<!-- Même socle que Pulse Family (polices du site, thème clair et sombre, barre du haut « Nos Apps »).
+     Pas d'outil de mesure d'audience sur les pages de Depart, comme dans l'app. -->
+<link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/fonts.css?v=1"/>
+<link rel="stylesheet" href="../shared/effects.css?v=2"/>
+<link rel="stylesheet" href="../shared/theme.css?v=flags2"/>
+<link rel="stylesheet" href="../shared/home.css?v=11"/>
+<script src="../shared/theme.js?v=2"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Depart : quand partir",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "iOS 18",
+  "description": "Depart vous dit quand quitter la maison pour attraper votre train, RER, métro, tram ou bus en Île-de-France, avec les horaires en temps réel. Abonnement facultatif Depart Pro.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "isPartOf": { "@type": "WebSite", "name": "Pulse", "url": "https://pulsecalendar.app/" }
+}
+</script>
+
 <style>
-  :root{--bg:#000;--ink:#fff;--secondary:#9A9A9A;--rule:#333;}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html,body{max-width:100vw;overflow-x:hidden;}
-  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;min-height:100vh;}
-  .container{max-width:720px;margin:0 auto;padding:clamp(48px,10vw,88px) 16px 56px;}
-  @media (min-width:600px){.container{padding-left:32px;padding-right:32px;}}
-  .brand{display:flex;align-items:center;gap:14px;margin-bottom:40px;}
-  .brand img{width:56px;height:56px;border-radius:13px;}
-  .brand span{font-size:22px;font-weight:700;letter-spacing:-0.02em;}
-  h1{font-size:clamp(34px,7vw,52px);font-weight:700;letter-spacing:-0.03em;line-height:1.05;margin-bottom:10px;}
-  .updated{color:var(--secondary);font-size:15px;margin-bottom:28px;}
-  .lead{font-size:clamp(17px,4vw,20px);margin-bottom:36px;padding-bottom:28px;border-bottom:3px solid var(--ink);}
-  section{padding:24px 0;border-bottom:1px solid var(--rule);}
-  h2{font-size:clamp(19px,4.5vw,23px);font-weight:700;letter-spacing:-0.01em;margin-bottom:10px;}
-  p,li{color:#D6D6D6;}
-  p+p,p+ul,ul+p{margin-top:12px;}
-  ul{padding-left:1.2em;}
-  li+li{margin-top:6px;}
-  strong{color:var(--ink);font-weight:600;}
-  a{color:var(--ink);}
-  .footer{margin-top:40px;color:var(--secondary);font-size:15px;}
-  .footer a{color:var(--secondary);}
+  .dp-accent { color: var(--violet-400); }
+
+  /* ---- HERO ---- */
+  .dp-hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center;
+             max-width: 1120px; margin: 0 auto; padding: 132px 32px 56px; }
+  .dp-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+                font-size: 13px; font-weight: 600; letter-spacing: .01em; color: var(--violet-400);
+                background: rgba(123,92,240,0.10); border: 1px solid rgba(123,92,240,0.28); }
+  .dp-eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--violet-400);
+                     box-shadow: 0 0 0 4px rgba(123,92,240,0.20); }
+  .dp-h1 { font-size: clamp(34px, 5vw, 58px); font-weight: 800; letter-spacing: -.03em; line-height: 1.06;
+           margin: 20px 0 0; color: var(--text); text-wrap: balance; }
+  .dp-lede { font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: var(--text-2); max-width: 54ch; margin: 20px 0 0; }
+  .dp-lede strong { color: var(--text); }
+  .dp-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 30px; }
+  .dp-soon { display: inline-flex; align-items: center; gap: 12px; padding: 13px 22px; border-radius: 15px;
+             background: var(--pulse-grad); color: #fff; font-weight: 700; box-shadow: 0 14px 34px -12px rgba(98,68,214,0.65); }
+  .dp-soon small { display: block; font-size: 11px; font-weight: 600; opacity: .85; letter-spacing: .02em; }
+  .dp-soon strong { display: block; font-size: 16px; font-weight: 800; margin-top: 1px; }
+  .dp-soon .as-icon { width: 26px; height: 26px; fill: #fff; flex-shrink: 0; }
+  .dp-secondary { color: var(--text); font-weight: 600; padding: 12px 4px; border-bottom: 1.5px solid transparent;
+                  transition: border-color .2s, color .2s; }
+  .dp-secondary:hover { border-bottom-color: var(--violet-400); color: var(--violet-400); }
+  .dp-meta { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 34px; }
+  .dp-metarow { display: flex; flex-direction: column; gap: 2px; }
+  .dp-metarow strong { font-size: 15px; color: var(--text); font-weight: 700; }
+  .dp-metarow span { font-size: 13px; color: var(--text-3); }
+
+  .dp-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 460px; }
+  .dp-glow { position: absolute; width: 360px; height: 360px; border-radius: 50%;
+             background: radial-gradient(circle, rgba(123,92,240,0.40), transparent 68%); filter: blur(18px); }
+  .dp-phone { position: relative; z-index: 1; width: 236px; border-radius: 34px; overflow: hidden; background: #000;
+              box-shadow: 0 34px 70px -22px rgba(23,15,60,0.75), 0 0 0 6px #141414, 0 0 0 7px rgba(255,255,255,0.14); }
+  .dp-phone img { display: block; width: 100%; height: auto; }
+  .dp-tile { position: absolute; z-index: 2; left: calc(50% - 205px); bottom: 34px; width: 112px; height: 112px;
+             border-radius: 26px; overflow: hidden; background: #fff;
+             box-shadow: 0 24px 50px -18px rgba(98,68,214,0.7), 0 0 0 1px rgba(255,255,255,0.6); }
+  .dp-tile img { width: 100%; height: 100%; display: block; }
+
+  /* ---- SECTIONS ---- */
+  .dp-section { max-width: 1000px; margin: 0 auto; padding: 46px 32px; border-top: 1px solid var(--border); }
+  .dp-star { border-radius: 26px; border: 1px solid rgba(123,92,240,0.28);
+             background: linear-gradient(165deg, rgba(123,92,240,0.09), rgba(123,92,240,0.02)); padding: 40px 34px; }
+  .dp-kicker { font-family: var(--font-mono, ui-monospace, monospace); font-size: 12px; letter-spacing: .08em;
+               text-transform: uppercase; color: var(--violet-400); font-weight: 600; }
+  .dp-h2 { font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15;
+           color: var(--text); margin: 10px 0 14px; text-wrap: balance; }
+  .dp-p { font-size: 17px; line-height: 1.7; color: var(--text-2); margin: 0 0 14px; max-width: 66ch; }
+  .dp-p strong { color: var(--text); font-weight: 600; }
+  .dp-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .dp-pill { display: inline-flex; align-items: center; padding: 9px 15px; background: var(--surface);
+             border: 1px solid var(--border); border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-2); }
+
+  .dp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 28px; }
+  .dp-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+  .dp-card h3 { font-size: 17px; font-weight: 700; color: var(--text); margin: 0 0 7px; }
+  .dp-card p { font-size: 14.5px; line-height: 1.6; color: var(--text-3); margin: 0; }
+  .dp-card .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--violet-400);
+                  border: 1px solid rgba(123,92,240,0.4); border-radius: 999px; padding: 2px 8px; margin-bottom: 10px; }
+
+  /* Captures : vraies captures de l'app (iPhone 17 Pro Max), défilement horizontal sur téléphone. */
+  .dp-shots { display: flex; gap: 22px; margin-top: 30px; overflow-x: auto; scroll-snap-type: x mandatory;
+              padding: 6px 4px 20px; -webkit-overflow-scrolling: touch; }
+  .dp-shot { flex: 0 0 auto; width: 214px; scroll-snap-align: start; margin: 0; }
+  .dp-shot img { display: block; width: 100%; height: auto; border-radius: 30px; background: #000;
+                 box-shadow: 0 22px 46px -22px rgba(23,15,60,0.6), 0 0 0 1px var(--border-strong); }
+  .dp-shot figcaption { font-size: 13.5px; color: var(--text-3); margin-top: 12px; text-align: center; }
+
+  .dp-price { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .dp-price span { padding: 12px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border);
+                   font-size: 15px; color: var(--text-2); }
+  .dp-price strong { color: var(--text); font-size: 18px; margin-right: 6px; }
+  .dp-note { font-size: 13px; color: var(--text-3); margin-top: 14px; }
+
+  .dp-privacy { display: flex; align-items: center; gap: 20px; background: var(--surface); border: 1px solid var(--border);
+                border-radius: 22px; padding: 28px 30px; }
+  .dp-privacy svg { width: 34px; height: 34px; flex-shrink: 0; color: var(--violet-400); }
+  .dp-privacy p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--text-2); }
+  .dp-privacy p strong { color: var(--text); }
+
+  /* Aide : questions fréquentes (adresse d'assistance de la fiche App Store). */
+  .dp-faq details { border-bottom: 1px solid var(--border); padding: 18px 0; }
+  .dp-faq summary { cursor: pointer; list-style: none; font-size: 17px; font-weight: 700; color: var(--text);
+                    display: flex; justify-content: space-between; gap: 16px; }
+  .dp-faq summary::-webkit-details-marker { display: none; }
+  .dp-faq summary::after { content: "+"; color: var(--violet-400); font-weight: 600; font-size: 22px; line-height: 1; }
+  .dp-faq details[open] summary::after { content: "−"; }
+  .dp-faq p, .dp-faq li { font-size: 15.5px; line-height: 1.65; color: var(--text-2); }
+  .dp-faq details p { margin: 12px 0 0; max-width: 68ch; }
+  .dp-faq ul { margin: 12px 0 0; padding-left: 1.2em; }
+  .dp-faq a, .dp-privacy a { color: var(--violet-400); font-weight: 600; }
+  .dp-contact { margin-top: 30px; }
+  .dp-contact h3 { font-size: 22px; font-weight: 800; color: var(--text); margin: 0 0 10px; }
+
+  .dp-final { text-align: center; border-radius: 28px; border: 1px solid rgba(123,92,240,0.28);
+              background: linear-gradient(165deg, rgba(123,92,240,0.11), rgba(123,92,240,0.02));
+              padding: 52px 32px; margin: 8px auto 0; max-width: 1000px; }
+  .dp-final .dp-soon { margin: 18px auto 0; }
+
+  @media (max-width: 860px) {
+    .dp-hero { grid-template-columns: 1fr; padding-top: 108px; gap: 8px; }
+    .dp-visual { min-height: 420px; margin-top: 24px; }
+    .dp-tile { left: calc(50% - 170px); width: 92px; height: 92px; border-radius: 22px; }
+    .dp-grid { grid-template-columns: 1fr; }
+    .dp-privacy { flex-direction: column; text-align: center; gap: 12px; }
+  }
+  @media (max-width: 600px) {
+    .dp-hero, .dp-section { padding-left: 16px; padding-right: 16px; }
+    .dp-final { margin-left: 16px; margin-right: 16px; padding: 40px 20px; }
+    .dp-star { padding: 30px 20px; }
+    .dp-phone { width: 206px; }
+    .dp-tile { left: calc(50% - 150px); }
+    .dp-shot { width: 190px; }
+  }
 </style>
 </head>
 <body>
-<main class="container">
-  <div class="brand"><img src="/depart/depart-icon.png" alt="" width="56" height="56"><span>Depart</span></div>
+<div class="fx-grain"></div>
+<div class="fx-progress" id="fx-progress"></div>
 
-  <h1>Assistance</h1>
-  <p class="updated">Dernière mise à jour : 2 décembre 2026</p>
-  <p class="lead">Depart vous dit quand quitter la maison pour attraper votre train, RER, métro, tram ou bus en Île-de-France, en temps réel.</p>
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand">
+      <img src="../assets/pulse-app-icon-v3.png" alt="Pulse" width="28" height="28" style="border-radius:8px;display:block;flex-shrink:0;"/>
+      <span>Pulse</span>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="../index.html"><img src="../assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="../family/"><img src="../family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="./" aria-current="page"><img src="depart-icon.png" alt="" width="24" height="24"/>Depart</a></div></details>
+      <a href="#fonctions">Fonctions</a>
+      <a href="#pro">Depart Pro</a>
+      <a href="#aide">Aide</a>
+    </div>
+    <a class="nav-cta" href="#aide">Nous écrire</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  </div>
+</nav>
 
-  <section>
-    <h2>Pourquoi l'heure de départ change-t-elle ?</h2>
-    <p>Depart suit les horaires en temps réel d'Île-de-France Mobilités. Quand un train prend du retard, de l'avance ou est supprimé, l'heure à laquelle partir se met à jour toute seule. L'écran indique toujours d'où viennent les horaires et quand ils ont été actualisés.</p>
+<!-- ===== HERO ===== -->
+<header class="dp-hero">
+  <div>
+    <div class="dp-eyebrow"><span class="dot"></span><span>Nouveau · Île-de-France</span></div>
+    <h1 class="dp-h1">Partez pile pour <span class="dp-accent">votre train</span>.</h1>
+    <p class="dp-lede">Depart vous dit quand quitter la maison pour attraper votre train, RER, métro, tram ou bus. Marche, correspondances et horaires en temps réel compris : il ne reste qu'à lire <strong>« Partez dans 4 min »</strong>.</p>
+    <div class="dp-ctas">
+      <span class="dp-soon" role="note">
+        <svg class="as-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.1l.01-.02zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+        <span><small>En cours de validation</small><strong>Bientôt sur l'App Store</strong></span>
+      </span>
+      <a href="#apercu" class="dp-secondary">Voir l'app →</a>
+    </div>
+    <div class="dp-meta">
+      <div class="dp-metarow"><strong>Temps réel</strong><span>Horaires d'Île-de-France Mobilités</span></div>
+      <div class="dp-metarow"><strong>Porte à porte</strong><span>Marche et correspondances</span></div>
+      <div class="dp-metarow"><strong>Sans compte</strong><span>Vos adresses restent sur l'iPhone</span></div>
+    </div>
+  </div>
+
+  <div class="dp-visual">
+    <div class="dp-glow"></div>
+    <div class="dp-phone"><img src="screens/accueil.webp" alt="Accueil de Depart : pour arriver à 09:00, partez dans 36 min, ligne L" width="600" height="1304"/></div>
+    <div class="dp-tile"><img src="depart-icon-512.webp" alt="Icône de l'application Depart" width="112" height="112"/></div>
+  </div>
+</header>
+
+<main>
+  <!-- Le compte à rebours -->
+  <section class="dp-section reveal">
+    <div class="dp-star">
+      <div class="dp-kicker">Une seule question</div>
+      <h2 class="dp-h2">Quand dois-je partir ?</h2>
+      <p class="dp-p">Choisissez votre trajet une fois. Depart calcule l'itinéraire porte à porte, ajoute votre temps de marche jusqu'à la gare et affiche en grand le temps qu'il vous reste avant de partir. Un train en retard, avancé ou supprimé : <strong>l'heure de départ se met à jour toute seule</strong>.</p>
+      <p class="dp-p">Indiquez l'heure à laquelle vous voulez arriver et votre marge : Depart vise le dernier train qui vous fait arriver à temps. Le soir, il affiche déjà votre départ du lendemain.</p>
+      <div class="dp-pills">
+        <span class="dp-pill">Partez dans 4 min</span>
+        <span class="dp-pill">Heure d'arrivée visée</span>
+        <span class="dp-pill">Correspondances comprises</span>
+        <span class="dp-pill">Départ du lendemain</span>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Pourquoi Depart affiche-t-il le départ de demain ?</h2>
-    <p>Si vous avez choisi une heure d'arrivée, Depart vise le dernier train qui vous y fait arriver, correspondances comprises. Le soir, il montre déjà l'horaire prévu pour le lendemain ; le temps réel prend le relais quelques heures avant.</p>
+  <!-- Aperçu -->
+  <section class="dp-section reveal" id="apercu">
+    <div class="dp-kicker">Aperçu</div>
+    <h2 class="dp-h2">Lisible d'un coup d'œil</h2>
+    <p class="dp-p">Un panneau clair, comme sur le quai : le nombre de minutes en grand, le train, la voie et l'itinéraire complet en dessous.</p>
+    <div class="dp-shots">
+      <figure class="dp-shot"><img src="screens/accueil.webp" alt="Le compte à rebours avant de partir" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Le compte à rebours</figcaption></figure>
+      <figure class="dp-shot"><img src="screens/itineraire.webp" alt="L'itinéraire complet, à pied puis en RER A" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>L'itinéraire porte à porte</figcaption></figure>
+      <figure class="dp-shot"><img src="screens/themes.webp" alt="Le choix des thèmes de Depart" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Treize thèmes</figcaption></figure>
+      <figure class="dp-shot"><img src="screens/theme-pro.webp" alt="Depart avec le thème Matrice ambre" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Le thème Matrice ambre</figcaption></figure>
+    </div>
   </section>
 
-  <section>
-    <h2>Je ne reçois pas les alertes</h2>
-    <ul>
-      <li>Les alertes font partie de Depart Pro et s'activent dans les Réglages de Depart.</li>
-      <li>Vérifiez que les notifications de Depart sont autorisées dans Réglages &gt; Notifications de l'iPhone.</li>
-      <li>Depart ne prévient que quand ça change : rien n'arrive quand tout va bien.</li>
-    </ul>
+  <!-- Partout sur l'iPhone -->
+  <section class="dp-section reveal" id="fonctions">
+    <div class="dp-kicker">Partout sur l'iPhone</div>
+    <h2 class="dp-h2">Sans même ouvrir l'app</h2>
+    <div class="dp-grid">
+      <div class="dp-card"><h3>Widgets</h3><p>Le compte à rebours sur l'écran d'accueil, l'écran verrouillé et en mode En veille.</p></div>
+      <div class="dp-card"><h3>« Je pars »</h3><p>Le trajet en cours suit l'heure réelle sur l'écran verrouillé et dans la Dynamic Island.</p></div>
+      <div class="dp-card"><h3>Info trafic</h3><p>Travaux et perturbations de votre ligne et de vos correspondances, au bon moment.</p></div>
+      <div class="dp-card"><h3>Toute l'Île-de-France</h3><p>Trains, RER, métro, tram et bus, avec les horaires en temps réel d'Île-de-France Mobilités.</p></div>
+    </div>
   </section>
 
-  <section>
-    <h2>Depart Pro</h2>
-    <p>Depart Pro coûte 4,99 € par mois ou 29,99 € par an. Pour le gérer ou le résilier : Réglages de l'iPhone &gt; votre nom &gt; Abonnements. Après un changement d'iPhone, touchez « Restaurer les achats » dans l'offre Depart Pro.</p>
+  <!-- Depart Pro -->
+  <section class="dp-section reveal" id="pro">
+    <div class="dp-kicker">Abonnement facultatif</div>
+    <h2 class="dp-h2">Depart Pro</h2>
+    <p class="dp-p">Depart est gratuit. Depart Pro ajoute de quoi ne plus jamais être surpris.</p>
+    <div class="dp-grid">
+      <div class="dp-card"><span class="tag">PRO</span><h3>Alertes quand ça change</h3><p>Train supprimé, retard, avance ou perturbation : une notification seulement quand ça compte, avec l'alternative.</p></div>
+      <div class="dp-card"><span class="tag">PRO</span><h3>« Je pars » tout seul</h3><p>Le suivi s'affiche sur l'écran verrouillé avant l'heure de partir, sans ouvrir l'app.</p></div>
+      <div class="dp-card"><span class="tag">PRO</span><h3>Plusieurs trajets</h3><p>L'aller, le retour et les autres. Depart passe tout seul au bon trajet selon l'heure d'arrivée.</p></div>
+      <div class="dp-card"><span class="tag">PRO</span><h3>Thèmes et icônes</h3><p>Onze thèmes inspirés de panneaux d'ici, d'ailleurs ou d'autrefois, et le choix de l'icône.</p></div>
+    </div>
+    <div class="dp-price">
+      <span><strong>4,99 €</strong>par mois</span>
+      <span><strong>29,99 €</strong>par an</span>
+    </div>
+    <p class="dp-note">Sans engagement, résiliable dans les Réglages de l'iPhone, rubrique Abonnements.</p>
   </section>
 
-  <section>
-    <h2>Depart fonctionne-t-il hors d'Île-de-France ?</h2>
-    <p>Pas encore : les horaires viennent d'Île-de-France Mobilités. Depart n'est pas une app officielle d'Île-de-France Mobilités ni d'un transporteur.</p>
+  <!-- Confidentialité -->
+  <section class="dp-section reveal">
+    <div class="dp-kicker">Vie privée</div>
+    <h2 class="dp-h2">Vos données restent chez vous</h2>
+    <div class="dp-privacy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+      <p><strong>Pas de compte, pas de publicité, pas de pistage.</strong> Vos adresses restent sur votre iPhone ; le serveur Depart ne reçoit que ce qu'il faut pour surveiller votre train. Détails dans la <a href="privacy/">politique de confidentialité</a>.</p>
+    </div>
   </section>
 
-  <section>
-    <h2>Nous écrire</h2>
-    <p>Une question, un trajet mal calculé, une idée ? Écrivez-nous : <a href="mailto:contact@pulsecalendar.app">contact@pulsecalendar.app</a>. Pour aider, indiquez la ligne, la gare et l'heure concernées.</p>
-    <p>Vos données : voir la <a href="/depart/privacy/">politique de confidentialité</a>.</p>
+  <!-- Aide -->
+  <section class="dp-section reveal dp-faq" id="aide">
+    <div class="dp-kicker">Assistance</div>
+    <h2 class="dp-h2">Questions fréquentes</h2>
+    <details>
+      <summary>Pourquoi l'heure de départ change-t-elle ?</summary>
+      <p>Depart suit les horaires en temps réel d'Île-de-France Mobilités. Quand un train prend du retard, de l'avance ou est supprimé, l'heure à laquelle partir se met à jour toute seule. L'écran indique toujours d'où viennent les horaires et quand ils ont été actualisés.</p>
+    </details>
+    <details>
+      <summary>Pourquoi Depart affiche-t-il le départ de demain ?</summary>
+      <p>Si vous avez choisi une heure d'arrivée, Depart vise le dernier train qui vous y fait arriver, correspondances comprises. Le soir, il montre déjà l'horaire prévu pour le lendemain ; le temps réel prend le relais quelques heures avant.</p>
+    </details>
+    <details>
+      <summary>Aucun départ n'apparaît pour mon trajet</summary>
+      <p>Votre itinéraire passe peut-être par une ligne qui ne circule qu'à certaines heures, comme un bus de nuit Noctilien : en journée, il n'a aucun départ. Choisissez un autre itinéraire dans les Réglages de Depart, « Changer d'itinéraire ».</p>
+    </details>
+    <details>
+      <summary>Je ne reçois pas les alertes</summary>
+      <ul>
+        <li>Les alertes font partie de Depart Pro et s'activent dans les Réglages de Depart.</li>
+        <li>Vérifiez que les notifications de Depart sont autorisées dans Réglages &gt; Notifications de l'iPhone.</li>
+        <li>Depart ne prévient que quand ça change : rien n'arrive quand tout va bien.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Gérer ou résilier Depart Pro</summary>
+      <p>Depart Pro coûte 4,99 € par mois ou 29,99 € par an. Pour le gérer ou le résilier : Réglages de l'iPhone &gt; votre nom &gt; Abonnements. Après un changement d'iPhone, touchez « Restaurer les achats » dans l'offre Depart Pro.</p>
+    </details>
+    <details>
+      <summary>Depart fonctionne-t-il hors d'Île-de-France ?</summary>
+      <p>Pas encore : les horaires viennent d'Île-de-France Mobilités. Depart n'est pas une app officielle d'Île-de-France Mobilités ni d'un transporteur.</p>
+    </details>
+    <div class="dp-contact">
+      <h3>Nous écrire</h3>
+      <p class="dp-p">Une question, un trajet mal calculé, une idée ? Écrivez-nous : <a href="mailto:contact@pulsecalendar.app">contact@pulsecalendar.app</a>. Pour aider, indiquez la ligne, la gare et l'heure concernées.</p>
+      <p class="dp-p">Depart est édité par PULSE (SASU).</p>
+    </div>
   </section>
 
-  <section>
-    <h2>Éditeur</h2>
-    <p>Depart est édité par PULSE (SASU).</p>
+  <!-- Final -->
+  <section class="dp-final reveal">
+    <div class="dp-kicker">Écosystème Pulse</div>
+    <h2 class="dp-h2">Depart arrive sur l'App Store</h2>
+    <p class="dp-p" style="max-width:52ch;margin:0 auto;">La nouvelle app de l'écosystème Pulse, aux côtés de Pulse Calendar et Pulse Family. Moins d'attente sur le quai, plus de temps pour vous.</p>
+    <span class="dp-soon" role="note">
+      <svg class="as-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.1l.01-.02zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+      <span><small>En cours de validation</small><strong>Bientôt sur l'App Store</strong></span>
+    </span>
+    <p class="dp-note">iPhone · iOS 18 ou plus récent · Île-de-France</p>
   </section>
-
-  <p class="footer"><a href="https://pulsecalendar.app/">pulsecalendar.app</a></p>
 </main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot-inner" style="grid-template-columns: 1.6fr 1fr 1fr;">
+    <div class="foot-brand">
+      <a href="../index.html" class="nav-brand">
+        <img src="../assets/pulse-app-icon-v3.png" alt="Pulse" width="28" height="28" style="border-radius:8px;display:block;flex-shrink:0;"/>
+        <span>Pulse</span>
+      </a>
+      <p>L'écosystème Pulse : Pulse Calendar pour ton temps, Pulse Family pour ton foyer, Depart pour partir à l'heure.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Écosystème</h4>
+      <ul>
+        <li><a href="../index.html">Pulse Calendar</a></li>
+        <li><a href="../family/">Pulse Family</a></li>
+        <li><a href="./">Depart</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Depart</h4>
+      <ul>
+        <li><a href="#aide">Assistance</a></li>
+        <li><a href="privacy/">Confidentialité</a></li>
+        <li><a href="mailto:contact@pulsecalendar.app">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Pulse · pulsecalendar.app</span>
+    <span style="white-space:nowrap">Made with ♥ in France</span>
+  </div>
+</footer>
+
+<script defer src="../shared/effects.js"></script>
+<script defer src="../shared/reveal.js"></script>
+<script defer src="../shared/nav-menu.js?v=2"></script>
 </body>
 </html>

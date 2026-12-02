@@ -3,6 +3,7 @@
    puis monter DICT_V dans shared/i18n-boot.js ET shared/i18n.js. */
 window.PC_I18N = {
  "en": {
+  "Nos Apps": "Our apps",
   "Heures de prière et Ramadan": "Prayer times and Ramadan",
   "Calendrier hégirien ou persan": "Hijri or Persian calendar",
   "Mois, rappels et saisie vocale au poignet": "Month, reminders and voice input on your wrist",
@@ -321,6 +322,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar is available in 175 countries on the App Store, with an interface in 33 languages."
  },
  "de": {
+  "Nos Apps": "Unsere Apps",
   "Heures de prière et Ramadan": "Gebetszeiten und Ramadan",
   "Calendrier hégirien ou persan": "Hidschri- oder persischer Kalender",
   "Mois, rappels et saisie vocale au poignet": "Monat, Erinnerungen und Spracheingabe am Handgelenk",
@@ -641,6 +643,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar ist in 175 Ländern im App Store erhältlich, mit einer Oberfläche in 33 Sprachen."
  },
  "es": {
+  "Nos Apps": "Nuestras apps",
   "Heures de prière et Ramadan": "Horarios de oración y Ramadán",
   "Calendrier hégirien ou persan": "Calendario hégira o persa",
   "Mois, rappels et saisie vocale au poignet": "Mes, recordatorios y entrada de voz en tu muñeca",
@@ -960,6 +963,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar está disponible en 175 países en la App Store, con la interfaz en 33 idiomas."
  },
  "ja": {
+  "Nos Apps": "私たちのアプリ",
   "Heures de prière et Ramadan": "礼拝時刻とラマダン",
   "Calendrier hégirien ou persan": "ヒジュラ暦またはペルシャ暦",
   "Mois, rappels et saisie vocale au poignet": "月表示・リマインダー・音声入力を手首で",
@@ -1288,6 +1292,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendarは175か国のApp Storeで配信中で、画面は33言語に対応しています。"
  },
  "ko": {
+  "Nos Apps": "우리의 앱",
   "Heures de prière et Ramadan": "기도 시간과 라마단",
   "Calendrier hégirien ou persan": "히즈라력 또는 페르시아력",
   "Mois, rappels et saisie vocale au poignet": "손목에서 월 보기, 미리 알림, 음성 입력",
@@ -1624,6 +1629,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar는 175개국 App Store에서 이용할 수 있으며, 33개 언어를 지원합니다."
  },
  "ar": {
+  "Nos Apps": "تطبيقاتنا",
   "Heures de prière et Ramadan": "مواقيت الصلاة ورمضان",
   "Calendrier hégirien ou persan": "التقويم الهجري أو الفارسي",
   "Mois, rappels et saisie vocale au poignet": "عرض الشهر والتذكيرات والإدخال الصوتي على معصمك",
@@ -1956,6 +1962,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "يتوفر PulseCalendar في 175 دولة على App Store، بواجهة بـ33 لغة."
  },
  "ru": {
+  "Nos Apps": "Наши приложения",
   "Heures de prière et Ramadan": "Время молитв и Рамадан",
   "Calendrier hégirien ou persan": "Календарь хиджры или персидский",
   "Mois, rappels et saisie vocale au poignet": "Месяц, напоминания и голосовой ввод на запястье",
@@ -2286,6 +2293,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar доступен в 175 странах в App Store, интерфейс переведён на 33 языка."
  },
  "zh-Hans": {
+  "Nos Apps": "我们的应用",
   "Heures de prière et Ramadan": "礼拜时间与斋月",
   "Calendrier hégirien ou persan": "伊斯兰历或波斯历",
   "Mois, rappels et saisie vocale au poignet": "手腕上的月视图、提醒事项和语音输入",
@@ -2623,6 +2631,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar 已在 175 个国家和地区的 App Store 上架，界面支持 33 种语言。"
  },
  "en-US": {
+  "Nos Apps": "Our apps",
   "4,99 €": "$3.99",
   "29,99 €": "$24.99",
   "44,99 €": "$39.99",
@@ -2650,6 +2659,7 @@ window.PC_I18N = {
   "Russie": "Russia"
  },
  "it": {
+  "Nos Apps": "Le nostre app",
   "Heures de prière et Ramadan": "Orari di preghiera e Ramadan",
   "Calendrier hégirien ou persan": "Calendario hijri o persiano",
   "Mois, rappels et saisie vocale au poignet": "Mese, promemoria e dettatura al polso",
@@ -2992,6 +3002,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar è disponibile in 175 paesi su App Store, con un'interfaccia in 33 lingue."
  },
  "pt-BR": {
+  "Nos Apps": "Nossos apps",
   "Heures de prière et Ramadan": "Horários de oração e Ramadã",
   "Calendrier hégirien ou persan": "Calendário hijri ou persa",
   "Mois, rappels et saisie vocale au poignet": "Mês, lembretes e ditado por voz no pulso",
@@ -3334,6 +3345,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "O PulseCalendar está disponível em 175 países na App Store, com interface em 33 idiomas."
  },
  "pt-PT": {
+  "Nos Apps": "As nossas apps",
   "Heures de prière et Ramadan": "Horários de oração e Ramadão",
   "Calendrier hégirien ou persan": "Calendário hijri ou persa",
   "Mois, rappels et saisie vocale au poignet": "Mês, lembretes e ditado por voz no pulso",
@@ -3676,6 +3688,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "O PulseCalendar está disponível em 175 países na App Store, com interface em 33 idiomas."
  },
  "tr": {
+  "Nos Apps": "Uygulamalarımız",
   "Heures de prière et Ramadan": "Namaz vakitleri ve Ramazan",
   "Calendrier hégirien ou persan": "Hicri veya Fars takvimi",
   "Mois, rappels et saisie vocale au poignet": "Bileğinde ay görünümü, hatırlatıcılar ve sesli giriş",
@@ -4018,6 +4031,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar App Store'da 175 ülkede mevcut, arayüzü 33 dilde."
  },
  "el": {
+  "Nos Apps": "Οι εφαρμογές μας",
   "Heures de prière et Ramadan": "Ώρες προσευχής και Ραμαζάνι",
   "Calendrier hégirien ou persan": "Ημερολόγιο Εγίρας ή περσικό",
   "Mois, rappels et saisie vocale au poignet": "Μήνας, υπενθυμίσεις και φωνητική εισαγωγή στον καρπό σου",
@@ -4360,6 +4374,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "Το PulseCalendar είναι διαθέσιμο σε 175 χώρες στο App Store, με διεπαφή σε 33 γλώσσες."
  },
  "vi": {
+  "Nos Apps": "Ứng dụng của chúng tôi",
   "Heures de prière et Ramadan": "Giờ cầu nguyện và Ramadan",
   "Calendrier hégirien ou persan": "Lịch Hijri hoặc lịch Ba Tư",
   "Mois, rappels et saisie vocale au poignet": "Xem tháng, lời nhắc và nhập bằng giọng nói ngay trên cổ tay",
@@ -4702,6 +4717,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar có mặt tại 175 quốc gia trên App Store, với giao diện 33 ngôn ngữ."
  },
  "da": {
+  "Nos Apps": "Vores apps",
   "Heures de prière et Ramadan": "Bønnetider og ramadan",
   "Calendrier hégirien ou persan": "Hijri- eller persisk kalender",
   "Mois, rappels et saisie vocale au poignet": "Måned, påmindelser og stemmeinput på håndleddet",
@@ -5044,6 +5060,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar findes i 175 lande i App Store, med en brugerflade på 33 sprog."
  },
  "nl": {
+  "Nos Apps": "Onze apps",
   "Heures de prière et Ramadan": "Gebedstijden en Ramadan",
   "Calendrier hégirien ou persan": "Hijri- of Perzische kalender",
   "Mois, rappels et saisie vocale au poignet": "Maand, herinneringen en spraakinvoer op je pols",
@@ -5386,6 +5403,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar is beschikbaar in 175 landen in de App Store, met een interface in 33 talen."
  },
  "fi": {
+  "Nos Apps": "Sovelluksemme",
   "Heures de prière et Ramadan": "Rukousajat ja ramadan",
   "Calendrier hégirien ou persan": "Hijri- tai persialainen kalenteri",
   "Mois, rappels et saisie vocale au poignet": "Kuukausi, muistutukset ja puhesyöttö ranteessa",
@@ -5728,6 +5746,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar on saatavilla 175 maassa App Storessa, ja käyttöliittymä on 33 kielellä."
  },
  "he": {
+  "Nos Apps": "האפליקציות שלנו",
   "Heures de prière et Ramadan": "זמני תפילה ורמדאן",
   "Calendrier hégirien ou persan": "לוח שנה הג'רי או פרסי",
   "Mois, rappels et saisie vocale au poignet": "חודש, תזכורות והקלדה בקול על פרק כף היד",
@@ -6070,6 +6089,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar זמין ב-175 מדינות ב-App Store, עם ממשק ב-33 שפות."
  },
  "hi": {
+  "Nos Apps": "हमारे ऐप्स",
   "Heures de prière et Ramadan": "नमाज़ के समय और रमज़ान",
   "Calendrier hégirien ou persan": "हिजरी या फ़ारसी कैलेंडर",
   "Mois, rappels et saisie vocale au poignet": "कलाई पर महीना, रिमाइंडर और बोलकर लिखना",
@@ -6412,6 +6432,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar App Store पर 175 देशों में उपलब्ध है, 33 भाषाओं के इंटरफ़ेस के साथ।"
  },
  "hu": {
+  "Nos Apps": "Alkalmazásaink",
   "Heures de prière et Ramadan": "Imaidők és Ramadán",
   "Calendrier hégirien ou persan": "Hidzsra vagy perzsa naptár",
   "Mois, rappels et saisie vocale au poignet": "Hónap, emlékeztetők és hangbevitel a csuklódon",
@@ -6754,6 +6775,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "A PulseCalendar 175 országban elérhető az App Store-ban, 33 nyelvű felülettel."
  },
  "id": {
+  "Nos Apps": "Aplikasi kami",
   "Heures de prière et Ramadan": "Waktu salat dan Ramadan",
   "Calendrier hégirien ou persan": "Kalender Hijriah atau Persia",
   "Mois, rappels et saisie vocale au poignet": "Bulan, pengingat, dan input suara di pergelangan tangan",
@@ -7096,6 +7118,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar tersedia di 175 negara di App Store, dengan antarmuka dalam 33 bahasa."
  },
  "ms": {
+  "Nos Apps": "Aplikasi kami",
   "Heures de prière et Ramadan": "Waktu solat dan Ramadan",
   "Calendrier hégirien ou persan": "Kalendar Hijrah atau Parsi",
   "Mois, rappels et saisie vocale au poignet": "Bulan, peringatan dan input suara di pergelangan tangan",
@@ -7438,6 +7461,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar terdapat di 175 negara di App Store, dengan antara muka dalam 33 bahasa."
  },
  "nb": {
+  "Nos Apps": "Våre apper",
   "Heures de prière et Ramadan": "Bønnetider og ramadan",
   "Calendrier hégirien ou persan": "Hijri- eller persisk kalender",
   "Mois, rappels et saisie vocale au poignet": "Måned, påminnelser og stemmeinndata på håndleddet",
@@ -7780,6 +7804,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar er tilgjengelig i 175 land i App Store, med grensesnitt på 33 språk."
  },
  "pl": {
+  "Nos Apps": "Nasze aplikacje",
   "Heures de prière et Ramadan": "Godziny modlitw i Ramadan",
   "Calendrier hégirien ou persan": "Kalendarz hidżry lub perski",
   "Mois, rappels et saisie vocale au poignet": "Miesiąc, przypomnienia i dyktowanie na nadgarstku",
@@ -8122,6 +8147,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar jest dostępny w 175 krajach w App Store, z interfejsem w 33 językach."
  },
  "ro": {
+  "Nos Apps": "Aplicațiile noastre",
   "Heures de prière et Ramadan": "Orele de rugăciune și Ramadanul",
   "Calendrier hégirien ou persan": "Calendar hegirian sau persan",
   "Mois, rappels et saisie vocale au poignet": "Luna, mementourile și dictarea pe încheietura mâinii",
@@ -8464,6 +8490,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar este disponibil în 175 de țări în App Store, cu interfața în 33 de limbi."
  },
  "sk": {
+  "Nos Apps": "Naše aplikácie",
   "Heures de prière et Ramadan": "Časy modlitieb a ramadán",
   "Calendrier hégirien ou persan": "Hidžrský alebo perzský kalendár",
   "Mois, rappels et saisie vocale au poignet": "Mesiac, pripomienky a diktovanie na zápästí",
@@ -8806,6 +8833,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar je dostupný v 175 krajinách v App Store, s rozhraním v 33 jazykoch."
  },
  "sv": {
+  "Nos Apps": "Våra appar",
   "Heures de prière et Ramadan": "Böne- och ramadantider",
   "Calendrier hégirien ou persan": "Hijri- eller persisk kalender",
   "Mois, rappels et saisie vocale au poignet": "Månad, påminnelser och röstinmatning på handleden",
@@ -9148,6 +9176,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar finns i 175 länder på App Store, med ett gränssnitt på 33 språk."
  },
  "th": {
+  "Nos Apps": "แอปของเรา",
   "Heures de prière et Ramadan": "เวลาละหมาดและรอมฎอน",
   "Calendrier hégirien ou persan": "ปฏิทินฮิจเราะห์หรือปฏิทินเปอร์เซีย",
   "Mois, rappels et saisie vocale au poignet": "เดือน การเตือน และสั่งงานด้วยเสียงบนข้อมือ",
@@ -9490,6 +9519,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar มีให้ใช้ใน 175 ประเทศบน App Store พร้อมอินเทอร์เฟซ 33 ภาษา"
  },
  "uk": {
+  "Nos Apps": "Наші застосунки",
   "Heures de prière et Ramadan": "Час намазу та Рамадан",
   "Calendrier hégirien ou persan": "Хіджрі або перський календар",
   "Mois, rappels et saisie vocale au poignet": "Місяць, нагадування та голосове введення на зап'ясті",
@@ -9832,6 +9862,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar доступний у 175 країнах в App Store з інтерфейсом 33 мовами."
  },
  "zh-Hant": {
+  "Nos Apps": "我們的 App",
   "Heures de prière et Ramadan": "禱告時間與齋戒月",
   "Calendrier hégirien ou persan": "回曆或波斯曆",
   "Mois, rappels et saisie vocale au poignet": "在手腕上查看月曆、提醒事項並語音輸入",
@@ -10174,6 +10205,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar 在 App Store 的 175 個國家和地區上架，介面支援 33 種語言。"
  },
  "ca": {
+  "Nos Apps": "Les nostres apps",
   "Heures de prière et Ramadan": "Hores de pregària i Ramadà",
   "Calendrier hégirien ou persan": "Calendari hègira o persa",
   "Mois, rappels et saisie vocale au poignet": "Mes, recordatoris i dictat per veu al canell",
@@ -10516,6 +10548,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar està disponible a 175 països de l'App Store, amb una interfície en 33 llengües."
  },
  "hr": {
+  "Nos Apps": "Naše aplikacije",
   "Heures de prière et Ramadan": "Vrijeme molitve i ramazan",
   "Calendrier hégirien ou persan": "Hidžretski ili perzijski kalendar",
   "Mois, rappels et saisie vocale au poignet": "Mjesec, podsjetnici i glasovni unos na zapešću",
@@ -10858,6 +10891,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar je dostupan u 175 zemalja na App Storeu, sa sučeljem na 33 jezika."
  },
  "cs": {
+  "Nos Apps": "Naše aplikace",
   "Heures de prière et Ramadan": "Časy modliteb a ramadán",
   "Calendrier hégirien ou persan": "Hidžra nebo perský kalendář",
   "Mois, rappels et saisie vocale au poignet": "Měsíc, připomínky a hlasové zadávání na zápěstí",
