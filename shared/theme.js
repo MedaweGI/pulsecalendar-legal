@@ -19,9 +19,9 @@
 
 (function () {
   var KEY = 'pulse_theme';
-  // Clair par défaut (02/12/2026, façon apple.com) ; sombre = gris anthracite, sur choix.
-  var theme = 'light';
-  try { if (localStorage.getItem(KEY) === 'dark') theme = 'dark'; } catch (e) {}
+  // Sombre par défaut = gris anthracite (02/12/2026, choix Mehdi) ; clair = blanc façon apple.com.
+  var theme = 'dark';
+  try { if (localStorage.getItem(KEY) === 'light') theme = 'light'; } catch (e) {}
   // Override ponctuel via ?theme=light|dark (test/partage — non persisté)
   var q = /[?&]theme=(light|dark)/.exec(window.location.search);
   if (q) theme = q[1];
