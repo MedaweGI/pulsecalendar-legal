@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://unpkg.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Politique de confidentialité · Pulse Calendar</title>
@@ -20,13 +20,17 @@
 <meta name="twitter:description" content="Tes données restent sur ton appareil. Aucune publicité, aucun pistage."/>
 <meta name="twitter:image" content="https://pulsecalendar.app/og-cover.jpg"/>
 <meta name="theme-color" content="#6244D6"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/shared/seo-page.css"/>
+<!-- Vitesse (01/12/2026, comme l'accueil) : polices hébergées sur le site (avant : Google
+     Fonts ; Geist Mono 600 est déclarée dans seo-page.css). La CSP en <meta> empêche Chrome de
+     repérer les fichiers à l'avance : préchargement et feuilles de style avant theme.js. -->
+<link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/fonts.css?v=1"/>
+<link rel="stylesheet" href="/shared/seo-page.css?v=2"/>
 <link rel="stylesheet" href="/shared/theme.css?v=flags2"/>
 <script src="/shared/theme.js?v=2"></script>
-<script defer data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
+<!-- async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
+     retarderait tous les scripts de la page. -->
+<script async data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
 <style>
   .lang-switch { text-align: right; margin: 0 0 8px; font-size: 14px; font-weight: 600; }
   .lang-switch a { color: var(--violet-300); text-decoration: none; }
@@ -235,6 +239,6 @@
 </div>
 
 <div id="footer-mount"></div>
-<script src="/shared/nav-footer.js"></script>
+<script defer src="/shared/nav-footer.js"></script>
 </body>
 </html>
