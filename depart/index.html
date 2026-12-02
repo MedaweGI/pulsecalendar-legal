@@ -101,6 +101,8 @@
 
   .dp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 28px; }
   .dp-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+  /* Nombre impair de cartes : la dernière prend toute la largeur. */
+  .dp-grid .dp-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .dp-card h3 { font-size: 17px; font-weight: 700; color: var(--text); margin: 0 0 7px; }
   .dp-card p { font-size: 14.5px; line-height: 1.6; color: var(--text-3); margin: 0; }
   .dp-card .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--violet-400);
@@ -260,6 +262,7 @@
     <p class="dp-p">Départ est gratuit. Départ Pro ajoute de quoi ne plus jamais être surpris.</p>
     <div class="dp-grid">
       <div class="dp-card"><span class="tag">PRO</span><h3>Alertes quand ça change</h3><p>Train supprimé, retard, avance ou perturbation : une notification seulement quand ça compte, avec l'alternative.</p></div>
+      <div class="dp-card"><span class="tag">PRO</span><h3>La veille au soir</h3><p>Des travaux ou une perturbation sur votre départ de demain ? Départ vous prévient la veille, à l'heure choisie. Rien quand tout va bien.</p></div>
       <div class="dp-card"><span class="tag">PRO</span><h3>« Je pars » tout seul</h3><p>Le suivi s'affiche sur l'écran verrouillé avant l'heure de partir, sans ouvrir l'app.</p></div>
       <div class="dp-card"><span class="tag">PRO</span><h3>Plusieurs trajets</h3><p>L'aller, le retour et les autres. Départ passe tout seul au bon trajet selon l'heure d'arrivée.</p></div>
       <div class="dp-card"><span class="tag">PRO</span><h3>Thèmes et icônes</h3><p>Onze thèmes inspirés de panneaux d'ici, d'ailleurs ou d'autrefois, et le choix de l'icône.</p></div>
