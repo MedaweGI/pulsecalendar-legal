@@ -3103,6 +3103,17 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 33 langues.": "PulseCalendar 已在 175 个国家和地区的 App Store 上架，界面支持 33 种语言。"
  },
  "en-US": {
+  "Prix relevés le 4 décembre 2026 sur les pages officielles et l'App Store français, en euros TTC. Ils changent selon le pays et dans le temps.": "Prices checked on December 4, 2026 on the official pages and the US App Store, in US dollars before tax. They vary by country and over time.",
+  "Calendly, 10 € par mois facturés à l'année": "Calendly, $10 a month billed yearly",
+  "Doodle Pro, 132 € par an": "Doodle Pro, $132 a year",
+  "Supershift Pro, 9,99 € par an": "Supershift Pro, $9.99 a year",
+  "2houses, 99 € par an": "OurFamilyWizard, from $110 a year per parent",
+  "Forest Plus, dès 37,49 € par an": "Forest Plus, $35.99 a year",
+  "Streaks, 6,99 € en une fois": "Streaks, $5.99 one-time",
+  "Day One Silver, 59,99 € par an": "Day One Silver, $49.99 a year",
+  "Muslim Pro Premium, 34,99 € par an": "Muslim Pro Premium, $34.99 a year",
+  "PhotoPills, 12,99 € en une fois": "PhotoPills, $10.99 one-time",
+  "My Study Life+, 34,99 € par an": "My Study Life+, $39.99 a year",
   "Nos Apps": "Our apps",
   "4,99 €": "$3.99",
   "29,99 €": "$24.99",
