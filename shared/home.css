@@ -1341,3 +1341,78 @@
     .module-price { padding-top: 10px; }
     .module-card.module-wide { grid-column: auto; }
   }
+
+  /* ============================================================
+     COMPARATIF (04/12/2026) : Pulse face à 5 agendas, accueil + /compare/
+     Coches dessinées en masque SVG (couleur = currentColor du thème),
+     1re colonne collée à gauche quand le tableau défile sur téléphone.
+     ============================================================ */
+  .cmpt-wrap { max-width: 1200px; margin: 56px auto 0; }
+  .cmpt-scroll {
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--border); border-radius: var(--radius);
+    background: var(--bg);
+  }
+  .cmpt-scroll:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+  .cmpt { width: 100%; min-width: 940px; border-collapse: separate; border-spacing: 0; font-size: 15px; }
+  .cmpt { table-layout: fixed; }
+  .cmpt thead th:first-child { width: 220px; }
+  .cmpt th, .cmpt td { padding: 12px 10px; text-align: center; vertical-align: middle; border-bottom: 1px solid var(--border); line-height: 1.35; }
+  .cmpt tbody tr:last-child th, .cmpt tbody tr:last-child td { border-bottom: 0; }
+  .cmpt thead th { font-size: 13px; font-weight: 600; color: var(--text); padding-top: 18px; padding-bottom: 14px; vertical-align: bottom; }
+  .cmpt thead th:first-child { text-align: start; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
+  .cmpt tbody th { text-align: start; font-weight: 500; color: var(--text); }
+  .cmpt th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--bg); padding-inline-start: 20px; min-width: 190px; }
+  .cmpt tbody tr:hover th, .cmpt tbody tr:hover td { background-color: var(--bg-2); }
+  .cmpt .cmpt-pulse { background: color-mix(in srgb, var(--link) 9%, var(--bg)); }
+  .cmpt tbody tr:hover .cmpt-pulse { background: color-mix(in srgb, var(--link) 14%, var(--bg)); }
+  .cmpt thead .cmpt-pulse { color: var(--link); font-size: 15px; font-weight: 700; }
+  .cmpt-mark { display: inline-block; width: 22px; height: 22px; vertical-align: middle; background: currentColor;
+    -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
+  .cmpt-y { color: #30d158; --m: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>"); }
+  .cmpt-p { color: #ff9f0a; --m: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='7' fill='none' stroke='black' stroke-width='2'/><path d='M12 5a7 7 0 0 0 0 14z' fill='black'/></svg>"); }
+  .cmpt-n { color: var(--text-3); --m: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M8 12h8' stroke='black' stroke-width='2.2' stroke-linecap='round'/></svg>"); }
+  html[data-theme="light"] .cmpt-y { color: #248a3d; }
+  html[data-theme="light"] .cmpt-p { color: #b26b00; }
+  .cmpt-free { font-size: 13px; color: var(--text-2); }
+  .cmpt td { position: relative; } /* garde .cmpt-sr dans la zone qui défile (sinon la page déborde sur téléphone) */
+  .cmpt-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .cmpt-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 18px; font-size: 13px; color: var(--text-2); }
+  .cmpt-legend > span { display: inline-flex; align-items: center; gap: 4px; }
+  .cmpt-legend .cmpt-mark { width: 18px; height: 18px; }
+  .cmpt-note { max-width: 760px; margin: 14px auto 0; text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--text-3); }
+  .cmpt-more { text-align: center; margin: 18px 0 0; font-size: 15px; }
+  .cmpt-more a { color: var(--link); text-decoration: none; font-weight: 500; }
+  .cmpt-more a::after { content: " \203A"; }
+  .cmpt-more a:hover { text-decoration: underline; }
+  .cmpt-page { margin: 8px 0 56px; }
+  .cmpt-page > h2 { font-size: clamp(26px, 3.2vw, 34px); font-weight: 700; letter-spacing: -.015em; color: var(--text); margin: 0 0 8px; }
+  .cmpt-page > p { font-size: 17px; color: var(--text-2); margin: 0; }
+  .cmpt-page .cmpt-wrap { margin-top: 24px; }
+  @media (max-width: 700px) {
+    .cmpt { font-size: 14px; min-width: 800px; }
+    .cmpt th, .cmpt td { padding: 10px 6px; }
+    .cmpt th:first-child { min-width: 140px; padding-inline-start: 14px; }
+    .cmpt thead th:first-child { width: 150px; }
+    .cmpt thead th { font-size: 12px; }
+    .cmpt-mark { width: 20px; height: 20px; }
+  }
+
+/* ===== APPS QUE PULSE REMPLACE (04/12/2026) ===== */
+.rplc { margin-top: 56px; }
+.rplc-title { font-size: clamp(24px, 3vw, 32px); font-weight: 700; letter-spacing: -0.02em; text-align: center; margin: 0 0 10px; color: var(--text); text-wrap: balance; }
+.rplc-sub { text-align: center; color: var(--text-2); font-size: 17px; margin: 0 auto 28px; max-width: 620px; text-wrap: balance; }
+.rplc-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.rplc-item { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); text-align: start; }
+.rplc-need { font-weight: 600; font-size: 17px; color: var(--text); }
+.rplc-line { font-size: 15px; color: var(--text-2); line-height: 1.4; }
+.rplc-lab { color: var(--text-3); }
+.rplc-in { color: var(--text); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rplc-in .rplc-lab { color: var(--text-2); }
+.rplc-in .cmpt-mark { flex: none; width: 18px; height: 18px; }
+.rplc + .cmpt-more, .rplc .cmpt-note { margin-top: 16px; }
+@media (max-width: 700px) {
+  .rplc { margin-top: 44px; }
+  .rplc-grid { grid-template-columns: 1fr; }
+  .rplc-item { padding: 16px; }
+}

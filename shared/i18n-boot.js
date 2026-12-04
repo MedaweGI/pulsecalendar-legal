@@ -3,7 +3,7 @@
    rien à télécharger. (24/11/2026 : avant, les 34 langues, 1,2 Mo, pour tout le monde.)
    Même détection que detect() dans i18n.js ; DICT_V = même version que là-bas. */
 (function () {
-  var DICT_V = "2";
+  var DICT_V = "3";
   var LANGS = ["fr","en","en-US","es","de","ja","ko","ar","ru","zh-Hans","it","pt-BR","pt-PT","tr","el","vi","nl","pl","sv","da","nb","fi","cs","sk","hu","ro","hr","uk","ca","he","hi","th","id","ms","zh-Hant"];
   function has(l) { return LANGS.indexOf(l) >= 0; }
   function detect() {
