@@ -8,9 +8,9 @@
 (function () {
   var LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1, "en-US":1 }; // langues avec jeu localisé (en-US = captures °F, repli racine)
   var V = 12;  // version de cache des captures téléphone — v12 (21/11/2026) : JPEG, barre en bulles et année grise
-  var DV = 4;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
-  var MACV = 7; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
-  var DUOV = 1; // version de cache de duo-device (iPhone Duo déplié)
+  var DV = 6;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
+  var MACV = 8; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
+  var DUOV = 2; // version de cache de duo-device (iPhone Duo déplié)
 
   function curLang() {
     // Avant l'init de i18n.js, PCI18n.current vaut encore « fr » : la langue voulue
