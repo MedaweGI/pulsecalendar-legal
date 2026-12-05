@@ -3,6 +3,7 @@
    puis monter DICT_V dans shared/i18n-boot.js ET shared/i18n.js. */
 window.PC_I18N = {
  "en": {
+  "Organisateur de ponts": "Bridge Planner",
   "Les apps que Pulse remplace": "The apps Pulse replaces",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "What many people install and pay for separately, and where to find it in Pulse.",
   "Souvent :": "Often:",
@@ -385,6 +386,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar is available in 175 countries on the App Store, with an interface in 34 languages."
  },
  "de": {
+  "Organisateur de ponts": "Brückentag-Planer",
   "Les apps que Pulse remplace": "Die Apps, die Pulse ersetzt",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Was viele separat installieren und bezahlen, und wo du es in Pulse findest.",
   "Souvent :": "Oft:",
@@ -769,6 +771,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar ist in 175 Ländern im App Store erhältlich, mit einer Oberfläche in 34 Sprachen."
  },
  "es": {
+  "Organisateur de ponts": "Organizador de puentes",
   "Les apps que Pulse remplace": "Las apps que Pulse sustituye",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Lo que muchos instalan y pagan aparte, y dónde lo encuentras en Pulse.",
   "Souvent :": "A menudo:",
@@ -1152,6 +1155,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar está disponible en 175 países en la App Store, con la interfaz en 34 idiomas."
  },
  "ja": {
+  "Organisateur de ponts": "ブリッジプランナー",
   "Les apps que Pulse remplace": "Pulseが代わりになるアプリ",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "多くの人が別々に入れて料金を払っているアプリと、Pulseでの置き場所。",
   "Souvent :": "よく使われるのは：",
@@ -1544,6 +1548,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendarは175か国のApp Storeで配信中で、画面は34言語に対応しています。"
  },
  "ko": {
+  "Organisateur de ponts": "연휴 플래너",
   "Les apps que Pulse remplace": "Pulse가 대신하는 앱들",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "많은 사람이 따로 설치하고 돈을 내는 앱, 그리고 Pulse에서 찾을 수 있는 곳.",
   "Souvent :": "보통:",
@@ -1944,6 +1949,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar는 175개국 App Store에서 이용할 수 있으며, 34개 언어를 지원합니다."
  },
  "ar": {
+  "Organisateur de ponts": "مخطط الجسور",
   "Les apps que Pulse remplace": "التطبيقات التي يغنيك عنها Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "ما يثبّته كثيرون ويدفعون ثمنه على حدة، وأين تجده في Pulse.",
   "Souvent :": "غالبًا:",
@@ -2340,6 +2346,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "يتوفر PulseCalendar في 175 دولة على App Store، بواجهة بـ34 لغة."
  },
  "ru": {
+  "Organisateur de ponts": "Планировщик длинных выходных",
   "Les apps que Pulse remplace": "Приложения, которые заменяет Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "То, что многие устанавливают и оплачивают отдельно, и где Вы найдёте это в Pulse.",
   "Souvent :": "Обычно:",
@@ -2734,6 +2741,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar доступен в 175 странах в App Store, интерфейс переведён на 34 языка."
  },
  "zh-Hans": {
+  "Organisateur de ponts": "拼假规划",
   "Les apps que Pulse remplace": "Pulse 能替代的 App",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "很多人另外安装、单独付费的 App，以及它们在 Pulse 里的位置。",
   "Souvent :": "通常用：",
@@ -3135,6 +3143,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar 已在 175 个国家和地区的 App Store 上架，界面支持 34 种语言。"
  },
  "en-US": {
+  "Organisateur de ponts": "Bridge Planner",
   "Prix relevés le 4 décembre 2026 sur les pages officielles et l'App Store français, en euros TTC. Ils changent selon le pays et dans le temps.": "Prices checked on December 4, 2026 on the official pages and the US App Store, in US dollars before tax. They vary by country and over time.",
   "Calendly, 10 € par mois facturés à l'année": "Calendly, $10 a month billed yearly",
   "Doodle Pro, 132 € par an": "Doodle Pro, $132 a year",
@@ -3174,6 +3183,7 @@ window.PC_I18N = {
   "Russie": "Russia"
  },
  "it": {
+  "Organisateur de ponts": "Pianificatore di ponti",
   "Les apps que Pulse remplace": "Le app che Pulse sostituisce",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Quello che molti installano e pagano a parte, e dove lo trovi in Pulse.",
   "Souvent :": "Spesso:",
@@ -3580,6 +3590,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar è disponibile in 175 paesi su App Store, con un'interfaccia in 34 lingue."
  },
  "pt-BR": {
+  "Organisateur de ponts": "Planejador de pontes",
   "Les apps que Pulse remplace": "Os apps que o Pulse substitui",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "O que muita gente instala e paga à parte, e onde você encontra isso no Pulse.",
   "Souvent :": "Muitas vezes:",
@@ -3986,6 +3997,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "O PulseCalendar está disponível em 175 países na App Store, com interface em 34 idiomas."
  },
  "pt-PT": {
+  "Organisateur de ponts": "Planeador de pontes",
   "Les apps que Pulse remplace": "As apps que o Pulse substitui",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "O que muitos instalam e pagam à parte, e onde o encontras no Pulse.",
   "Souvent :": "Muitas vezes:",
@@ -4392,6 +4404,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "O PulseCalendar está disponível em 175 países na App Store, com interface em 34 idiomas."
  },
  "tr": {
+  "Organisateur de ponts": "Köprü planlayıcı",
   "Les apps que Pulse remplace": "Pulse'ın yerini aldığı uygulamalar",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Birçok kişinin ayrıca kurup parasını ödediği şeyler ve bunları Pulse'ta nerede bulacağın.",
   "Souvent :": "Genelde:",
@@ -4798,6 +4811,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar App Store'da 175 ülkede mevcut, arayüzü 34 dilde."
  },
  "el": {
+  "Organisateur de ponts": "Σχεδιαστής γεφυρών",
   "Les apps que Pulse remplace": "Οι εφαρμογές που αντικαθιστά το Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Όσα πολλοί εγκαθιστούν και πληρώνουν χωριστά, και πού θα τα βρεις στο Pulse.",
   "Souvent :": "Συνήθως:",
@@ -5204,6 +5218,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "Το PulseCalendar είναι διαθέσιμο σε 175 χώρες στο App Store, με διεπαφή σε 34 γλώσσες."
  },
  "vi": {
+  "Organisateur de ponts": "Kế hoạch cầu nối",
   "Les apps que Pulse remplace": "Những app mà Pulse thay thế",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Những thứ nhiều người cài và trả tiền riêng, và nơi bạn tìm thấy chúng trong Pulse.",
   "Souvent :": "Thường dùng:",
@@ -5610,6 +5625,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar có mặt tại 175 quốc gia trên App Store, với giao diện 34 ngôn ngữ."
  },
  "da": {
+  "Organisateur de ponts": "Brodage-planlægger",
   "Les apps que Pulse remplace": "De apps, Pulse erstatter",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Det, mange installerer og betaler for separat, og hvor du finder det i Pulse.",
   "Souvent :": "Ofte:",
@@ -6016,6 +6032,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar findes i 175 lande i App Store, med en brugerflade på 34 sprog."
  },
  "nl": {
+  "Organisateur de ponts": "Bruggetjesplanner",
   "Les apps que Pulse remplace": "De apps die Pulse vervangt",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Wat veel mensen los installeren en betalen, en waar je het vindt in Pulse.",
   "Souvent :": "Vaak:",
@@ -6422,6 +6439,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar is beschikbaar in 175 landen in de App Store, met een interface in 34 talen."
  },
  "fi": {
+  "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
   "Les apps que Pulse remplace": "Sovellukset, jotka Pulse korvaa",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Mitä moni asentaa ja maksaa erikseen, ja mistä löydät sen Pulsesta.",
   "Souvent :": "Yleensä:",
@@ -6828,6 +6846,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar on saatavilla 175 maassa App Storessa, ja käyttöliittymä on 34 kielellä."
  },
  "he": {
+  "Organisateur de ponts": "תכנון גשרים",
   "Les apps que Pulse remplace": "האפליקציות ש-Pulse מחליפה",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "מה שרבים מתקינים ומשלמים עליו בנפרד, ואיפה תמצאו את זה ב-Pulse.",
   "Souvent :": "בדרך כלל:",
@@ -7234,6 +7253,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar זמין ב-175 מדינות ב-App Store, עם ממשק ב-34 שפות."
  },
  "hi": {
+  "Organisateur de ponts": "पुल छुट्टी प्लानर",
   "Les apps que Pulse remplace": "वे ऐप्स जिनकी जगह Pulse ले लेता है",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "जिन ऐप्स को बहुत से लोग अलग से इंस्टॉल करते हैं और जिनके लिए अलग से भुगतान करते हैं, और Pulse में आपको वे कहाँ मिलेंगे।",
   "Souvent :": "अक्सर:",
@@ -7640,6 +7660,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar App Store पर 175 देशों में उपलब्ध है, 34 भाषाओं के इंटरफ़ेस के साथ।"
  },
  "hu": {
+  "Organisateur de ponts": "Áthidaló napok tervezője",
   "Les apps que Pulse remplace": "Az appok, amelyeket a Pulse kivált",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Amit sokan külön telepítenek és fizetnek, és hogy hol találod meg a Pulse-ban.",
   "Souvent :": "Gyakran:",
@@ -8046,6 +8067,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "A PulseCalendar 175 országban elérhető az App Store-ban, 34 nyelvű felülettel."
  },
  "id": {
+  "Organisateur de ponts": "Perencana libur panjang",
   "Les apps que Pulse remplace": "Aplikasi yang digantikan Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Yang banyak orang pasang dan bayar terpisah, dan di mana kamu bisa menemukannya di Pulse.",
   "Souvent :": "Biasanya:",
@@ -8452,6 +8474,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar tersedia di 175 negara di App Store, dengan antarmuka dalam 34 bahasa."
  },
  "ms": {
+  "Organisateur de ponts": "Perancang hari sambung cuti",
   "Les apps que Pulse remplace": "Aplikasi yang digantikan oleh Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Apa yang ramai orang pasang dan bayar secara berasingan, dan di mana anda boleh menemuinya dalam Pulse.",
   "Souvent :": "Selalunya:",
@@ -8858,6 +8881,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar terdapat di 175 negara di App Store, dengan antara muka dalam 34 bahasa."
  },
  "nb": {
+  "Organisateur de ponts": "Brodager-planlegger",
   "Les apps que Pulse remplace": "Appene Pulse erstatter",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Det mange installerer og betaler for separat, og hvor du finner det i Pulse.",
   "Souvent :": "Ofte:",
@@ -9264,6 +9288,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar er tilgjengelig i 175 land i App Store, med grensesnitt på 34 språk."
  },
  "pl": {
+  "Organisateur de ponts": "Planer długich weekendów",
   "Les apps que Pulse remplace": "Aplikacje, które zastępuje Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "To, co wiele osób instaluje i opłaca osobno, oraz gdzie znajdziesz to w Pulse.",
   "Souvent :": "Często:",
@@ -9670,6 +9695,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar jest dostępny w 175 krajach w App Store, z interfejsem w 34 językach."
  },
  "ro": {
+  "Organisateur de ponts": "Planificator de punți",
   "Les apps que Pulse remplace": "Aplicațiile pe care le înlocuiește Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Ce instalează și plătesc mulți separat, și unde găsești asta în Pulse.",
   "Souvent :": "De obicei:",
@@ -10076,6 +10102,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar este disponibil în 175 de țări în App Store, cu interfața în 34 de limbi."
  },
  "sk": {
+  "Organisateur de ponts": "Plánovač mostov",
   "Les apps que Pulse remplace": "Aplikácie, ktoré Pulse nahradí",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Čo si mnohí inštalujú a platia zvlášť, a kde to nájdeš v Pulse.",
   "Souvent :": "Zvyčajne:",
@@ -10482,6 +10509,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar je dostupný v 175 krajinách v App Store, s rozhraním v 34 jazykoch."
  },
  "sv": {
+  "Organisateur de ponts": "Brygdagsplanerare",
   "Les apps que Pulse remplace": "Apparna som Pulse ersätter",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Det många installerar och betalar för separat, och var du hittar det i Pulse.",
   "Souvent :": "Ofta:",
@@ -10888,6 +10916,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar finns i 175 länder på App Store, med ett gränssnitt på 34 språk."
  },
  "th": {
+  "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
   "Les apps que Pulse remplace": "แอปที่ Pulse ใช้แทนได้",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "แอปที่หลายคนติดตั้งและจ่ายเงินแยกต่างหาก พร้อมบอกว่าคุณจะพบสิ่งนั้นได้ที่ไหนใน Pulse",
   "Souvent :": "ส่วนใหญ่ใช้:",
@@ -11294,6 +11323,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar มีให้ใช้ใน 175 ประเทศบน App Store พร้อมอินเทอร์เฟซ 34 ภาษา"
  },
  "uk": {
+  "Organisateur de ponts": "Планувальник мостів",
   "Les apps que Pulse remplace": "Застосунки, які замінює Pulse",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Те, що багато хто встановлює й оплачує окремо, і де ти знайдеш це в Pulse.",
   "Souvent :": "Зазвичай:",
@@ -11700,6 +11730,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar доступний у 175 країнах в App Store з інтерфейсом 34 мовами."
  },
  "zh-Hant": {
+  "Organisateur de ponts": "連假規劃",
   "Les apps que Pulse remplace": "Pulse 能取代的 App",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "很多人另外安裝、單獨付費的 App，以及它們在 Pulse 裡的位置。",
   "Souvent :": "通常用：",
@@ -12106,6 +12137,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar 在 App Store 的 175 個國家和地區上架，介面支援 34 種語言。"
  },
  "ca": {
+  "Organisateur de ponts": "Planificador de ponts",
   "Les apps que Pulse remplace": "Les apps que Pulse substitueix",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "El que molta gent instal·la i paga a part, i on ho trobes a Pulse.",
   "Souvent :": "Sovint:",
@@ -12512,6 +12544,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar està disponible a 175 països de l'App Store, amb una interfície en 34 llengües."
  },
  "hr": {
+  "Organisateur de ponts": "Planer produljenih vikenda",
   "Les apps que Pulse remplace": "Aplikacije koje Pulse zamjenjuje",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Ono što mnogi instaliraju i plaćaju zasebno, i gdje to nalaziš u Pulseu.",
   "Souvent :": "Obično:",
@@ -12918,6 +12951,7 @@ window.PC_I18N = {
   "PulseCalendar est disponible dans 175 pays sur l'App Store, avec une interface en 34 langues.": "PulseCalendar je dostupan u 175 zemalja na App Storeu, sa sučeljem na 34 jezika."
  },
  "cs": {
+  "Organisateur de ponts": "Plánovač mostů",
   "Les apps que Pulse remplace": "Aplikace, které Pulse nahradí",
   "Ce que beaucoup installent et paient à part, et où le trouver dans Pulse.": "Co si mnoho lidí instaluje a platí zvlášť, a kde to najdeš v Pulse.",
   "Souvent :": "Obvykle:",

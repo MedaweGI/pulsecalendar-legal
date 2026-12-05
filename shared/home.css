@@ -807,8 +807,11 @@
     overflow: hidden;
     position: relative;
     z-index: 3;
-    outline: 2px solid #0b0b0c; outline-offset: -2px;
+    outline: 5px solid #0b0b0c; outline-offset: -5px;
   }
+  /* Petits téléphones de la galerie (réduits à 0,55 ou 0,7) : liseré compensé pour paraître
+     aussi épais que sur les grands téléphones */
+  .gallery-phone-wrap .iphone-screen { outline-width: 9px; outline-offset: -9px; }
   /* Dynamic Island */
   .iphone-notch {
     position: absolute; top: 11px; left: 50%; transform: translateX(-50%);

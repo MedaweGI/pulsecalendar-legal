@@ -38,14 +38,14 @@
      lecture s'arrête sur chaque script bloquant. Donc préchargements et feuilles de style
      d'abord, theme.js ensuite (seul script bloquant : il pose le thème avant l'affichage).
      Mêmes ?v= que l'accueil : fichiers déjà en cache quand on arrive de l'accueil.
-     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple1 (à
+     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple2 (à
      changer ensemble, ?v= compris), sinon elle serait téléchargée deux fois. -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/screens/month.jpg?v=14" as="image" fetchpriority="high">
+<link rel="preload" href="/assets/screens/month.jpg?v=15" as="image" fetchpriority="high">
 <link rel="stylesheet" href="../shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="../shared/effects.css?v=apple1"/>
 <link rel="stylesheet" href="../shared/theme.css?v=apple2"/>
-<link rel="stylesheet" href="../shared/home.css?v=apple5"/>
+<link rel="stylesheet" href="../shared/home.css?v=apple7"/>
 <script src="../shared/theme.js?v=light1"></script>
 
 <!-- ===== PLAUSIBLE ANALYTICS (privacy-friendly, no cookies, no banner RGPD) ===== -->
@@ -295,7 +295,7 @@
 <script defer src="../shared/vendor/react-18.3.1.production.min.js"></script>
 <script defer src="../shared/vendor/react-dom-18.3.1.production.min.js"></script>
 <script defer src="../src/PulseLogo.js?v=apple1"></script>
-<script defer src="../src/PhoneFrame.js?v=apple1"></script>
+<script defer src="../src/PhoneFrame.js?v=apple2"></script>
 <script defer src="../src/Mount.js?v=6"></script>
 <script defer src="../shared/effects.js?v=apple1"></script>
 <script defer src="../shared/reveal.js"></script>
