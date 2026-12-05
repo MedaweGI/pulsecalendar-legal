@@ -1434,3 +1434,9 @@
   .pill:focus-visible { outline: 2px solid #2997ff; outline-offset: 3px; }
   .pill-note { font-size: 13px; line-height: 1.4; color: var(--text-3); }
   @media (prefers-reduced-motion: reduce) { .pill, .pill:hover { transition: none; transform: none; } }
+
+  /* Badge officiel App Store (05/12/2026) à la place du bouton dessiné */
+  .badge-appstore { display: inline-block; line-height: 0; transition: transform .2s; }
+  .badge-appstore:hover { transform: translateY(-2px); }
+  .badge-appstore img { height: 56px; width: auto; display: block; }
+  .badge-appstore:focus-visible { outline: 2px solid #2997ff; outline-offset: 4px; border-radius: 10px; }
