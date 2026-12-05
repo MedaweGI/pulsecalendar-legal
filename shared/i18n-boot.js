@@ -49,7 +49,7 @@
       var pl = document.createElement("link");
       pl.rel = "preload";
       pl.as = "image";
-      pl.href = (SCR[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + hero + ".jpg?v=12";
+      pl.href = (SCR[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + hero + ".jpg?v=13";
       pl.setAttribute("fetchpriority", "high");
       document.head.appendChild(pl);
     }

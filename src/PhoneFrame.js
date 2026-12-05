@@ -4,7 +4,7 @@
 var PCSrc = function (n) {
   var L = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
   var l = window.PC_I18N_WANTED;
-  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + ".jpg?v=12";
+  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + ".jpg?v=13";
 };
 function PhoneFrame({ children }) {
   return /* @__PURE__ */ React.createElement("div", { className: "iphone" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-left" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-volume2" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-right" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-screen" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-notch" }), children));
