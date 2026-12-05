@@ -1,12 +1,14 @@
 # Press release
 
-## Pulse Calendar 2.3.12: your appointments, nothing forgotten
+## Pulse Calendar 2.3.14: your appointments, nothing forgotten
 
-**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.3.12 is available now on the App Store.
+**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.3.14 is available now on the App Store.
 
 The day before, Pulse gets you ready: a checklist of the documents to take and your note from last time, right on the appointment. On the day, it tells you when to leave, by car, on foot or by transit, with a Live Activity on the Lock Screen. Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one.
 
-Version 2.3.12 also brings expense reports (snap a receipt, export your month as a PDF), a sports calendar that keeps your team's games up to date, and collections for subscriptions, warranties and documents, with every due date in your calendar. Reminders are rebuilt: type "call the garage tomorrow 10am" and the date and time are filled in, and they now show up in every calendar view. On iPad, Pulse opens on a Today screen that sums up your day.
+Version 2.3.14 brings richer reminders: subtasks, My Day to gather what you want to do today, repeats like "3 months after completion", and "@Name" to link a reminder to a person. The Month view is easier to read, with one colored pill per appointment, and you can try a theme live on your real calendar before applying it. On iPad and Mac, your modules sit in the left sidebar and search understands "dentist March". Notes can be dictated, transcribed on your device.
+
+It builds on 2.3.12, which brought expense reports (snap a receipt, export your month as a PDF), a sports calendar that keeps your team's games up to date, and collections for subscriptions, warranties and documents, with every due date in your calendar.
 
 ### What Pulse does
 - Turns a booking confirmation or a screenshot into an event, with what to bring.
