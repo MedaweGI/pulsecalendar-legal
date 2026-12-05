@@ -1,6 +1,6 @@
 # Pulse Calendar : fiche technique
 
-**En une phrase :** Ton agenda, enfin clair. Rendez-vous, suivis et focus au même endroit, avec la météo de chaque journée, sur iPhone, iPad, Mac et Apple Watch, et prêt pour l'iPhone Duo.
+**En une phrase :** Tes rendez-vous, sans rien oublier. Pulse lit ta convocation, te dit quand partir et quoi apporter, puis te rappelle de reprendre le suivant, sur iPhone, iPad, Mac et Apple Watch, et prêt pour l'iPhone Duo.
 
 ## En bref
 - **Nom :** Pulse Calendar
@@ -8,35 +8,36 @@
 - **Catégorie :** Productivité
 - **Plateformes :** iPhone · iPad · Mac · Apple Watch · iOS 16+ · macOS 13+ · watchOS 10+ · prêt pour l'iPhone Duo
 - **Technologies Apple :** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Raccourcis, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
-- **Prix :** Gratuit · Pulse Pro 4,99 €/mois ou 29,99 €/an, ou 44,99 € une fois pour toutes · essai gratuit de 7 jours
-- **Langues :** 14 : français, anglais, allemand, espagnol, italien, portugais, russe, turc, grec, japonais, coréen, chinois simplifié, arabe, vietnamien
-- **Dernière version :** 2.3.8, novembre 2026
-- **App Store :** https://apps.apple.com/fr/app/id6764295184
+- **Prix :** Gratuit · Pulse Pro 4,99 €/mois ou 29,99 €/an, ou 44,99 € une fois pour toutes · essai gratuit de 7 jours · Partage familial inclus · 16 modules complémentaires, inclus dans Pulse Pro ou à l'unité
+- **Langues :** 34
+- **Dernière version :** 2.3.12, décembre 2026
+- **App Store :** https://apps.apple.com/app/id6764295184
 - **Site :** https://pulsecalendar.app
 - **Contact presse :** contact@pulsecalendar.app
 
 ## Présentation (courte)
-Pulse Calendar est un agenda pour iPhone, iPad, Mac et Apple Watch qui aide à passer à l'action. Il met la météo dans chaque journée, rappelle ce qui revient, lance un minuteur en un geste et répond à tes questions sur ton agenda avec l'IA d'Apple. Sans compte ni pistage : tes événements restent sur tes appareils.
+Pulse Calendar est un agenda pour iPhone, iPad, Mac et Apple Watch pensé pour tes rendez-vous. Il lit ta convocation, te dit quand partir et quoi apporter, et te rappelle de reprendre le suivant. Sans compte, sans pistage : tes événements restent sur tes appareils.
 
 ## Présentation (longue)
-Pulse Calendar est conçu par un développeur indépendant en France autour d'une idée : un agenda doit aider à agir, pas seulement dire où être. Il lit tes calendriers iCloud, Google et Outlook existants, met la météo de chaque jour dans tes vues (WeatherKit), repère ce qui revient, comme le dentiste, le coiffeur ou la vidange, et te prévient quand c'est le moment. Quand tu repousses quelque chose, « Je m'y mets » lance un minuteur en un geste, avec une activité en direct sur l'écran verrouillé. Ask Pulse répond à tes questions sur ton agenda avec l'IA d'Apple : sur ton iPhone, ou pour les demandes longues sur Private Cloud Compute, sans que rien soit conservé. Pulse est prêt pour l'iPhone Duo : plié, l'essentiel ; déplié, toute ta semaine sur un écran. La version 2.3.8 ajoute les heures de prière et le Ramadan, le calendrier hégirien ou persan, les jours fériés du Golfe et du Benelux, une barre du bas en bulles et les thèmes Noir Absolu. Natif sur iPhone, iPad, Mac et Apple Watch, en 33 langues.
+Pulse Calendar est conçu par un développeur indépendant en France autour d'une idée : ne plus jamais rater ni oublier un rendez-vous. Il lit tes agendas iCloud, Google et Outlook existants. Partage une confirmation de réservation, ou sa capture d'écran, et Pulse en fait un événement avec la date, le lieu et ce qu'il faut apporter. La veille, il liste tes documents et ta note de la dernière fois. Le jour même, il te dit quand partir en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé. Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre rendez-vous. Pulse met aussi la météo dans chaque journée (WeatherKit), propose des rappels refaits, des suivis et le focus, et répond à tes questions sur ton agenda avec l'IA d'Apple, sur l'iPhone ou sur Private Cloud Compute, sans rien conserver. Seize modules complémentaires, des notes de frais au calendrier sportif, sont inclus dans Pulse Pro ou vendus à l'unité. Natif sur iPhone, iPad, Mac et Apple Watch, prêt pour l'iPhone Duo, en 34 langues.
 
-## Fonctions clés
-- **La météo dans ton agenda (WeatherKit) :** la température et les conditions de chaque jour, avec un rappel pour décaler les sorties les jours de pluie.
-- **Ce qui revient :** Pulse repère ce qui revient et te prévient quand c'est le moment.
-- **Je m'y mets :** un minuteur en un geste, avec une activité en direct sur l'écran verrouillé.
+## Fonctionnalités clés
+- **D'une capture à un rendez-vous :** partage une confirmation et Pulse lit la date, l'heure, le lieu et ce qu'il faut apporter.
+- **Savoir quoi apporter :** la veille, la liste de tes documents et ta note de la dernière fois.
+- **Partir à la bonne heure :** voiture, à pied ou transports, avec une activité en direct sur l'écran verrouillé.
+- **Ce qui revient :** Pulse repère les rendez-vous qui reviennent et te prévient quand il est temps de reprendre rendez-vous.
+- **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, avec un rappel pour décaler les sorties les jours de pluie.
+- **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels dans toutes les vues.
 - **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
-- **Ton pays :** jours fériés de 27 pays, vacances scolaires de 20 pays, week-end de ta région, calendrier hégirien ou persan.
-- **Heures de prière et Ramadan :** selon ta position, avec des rappels, le suhour et l'iftar, tout calculé sur l'appareil.
-- **Prêt pour l'iPhone Duo :** plié, l'essentiel ; déplié, toute ta semaine.
-- **Des notifications plus utiles :** un seul rappel par rendez-vous, une alerte quand il est l'heure de partir, ta journée le matin et le lendemain le soir.
-- **iPhone, iPad, Mac et Apple Watch :** des apps natives pour chaque écran.
-- **Privé par conception :** les événements restent sur l'appareil, synchronisés via l'iCloud de l'utilisateur. Zéro pistage, zéro pub.
+- **16 modules complémentaires :** notes de frais, calendrier sportif, collections, tournées et d'autres.
+- **Un vrai bureau sur iPad et Mac :** un écran Aujourd'hui qui résume ta journée, Organiser en colonnes, des panneaux qui se referment.
+- **Ton pays :** jours fériés de 27 pays, vacances scolaires de 20, week-end de ta région, calendrier hégirien ou persan, heures de prière en option.
+- **Privé par conception :** les événements restent sur l'appareil, synchronisés via l'iCloud de l'utilisateur. Sans compte, zéro pistage, zéro pub.
 
 ## Contenu du kit
 - Icône de l'app (1024×1024)
-- Image principale et visuels de l'écosystème (anglais et français)
+- Image de partage et images de l'écosystème (anglais et français)
 - Affiches des vidéos de lancement iPhone Duo (anglais et français) ; les vidéos de 20 secondes sont sur https://pulsecalendar.app/press
-- Captures App Store : iPhone, iPad et Mac
-- Cette fiche (EN / FR)
-- Communiqué (EN / FR)
+- Captures : iPhone, iPad et Mac
+- Cette fiche technique (EN / FR)
+- Communiqué de presse (EN / FR)

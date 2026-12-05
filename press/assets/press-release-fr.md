@@ -1,26 +1,28 @@
 # Communiqué de presse
 
-## Pulse Calendar est prêt pour l'iPhone Duo : toute la semaine sur un écran
+## Pulse Calendar 2.3.12 : tes rendez-vous, sans rien oublier
 
-**Paris, octobre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch qui aide à passer à l'action, est prêt pour l'iPhone Duo dès sa sortie le 23 octobre. La version 2.3.4 est disponible dès maintenant sur l'App Store.
+**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.3.12 est disponible dès maintenant sur l'App Store.
 
-Plié, Pulse respecte la nouvelle barre verticale et garde toute son interface sur l'écran extérieur. Déplié, la vue Semaine montre les sept jours d'un coup, le mois devient une grande grille avec la météo, et Focus passe sur deux colonnes, comme sur iPad.
+La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé. Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
 
-La même mise à jour rend les notifications plus utiles : un seul rappel par rendez-vous, une alerte quand il est l'heure de partir, un résumé de la journée le matin et un aperçu du lendemain le soir. La saisie redevient fluide en chinois, en japonais et en coréen.
+La version 2.3.12 apporte aussi les notes de frais (photographie un ticket, exporte ton mois en PDF), un calendrier sportif qui tient à jour les matchs de ton équipe, et des collections pour les abonnements, garanties et papiers, avec chaque échéance dans l'agenda. Les rappels sont refaits : écris « appeler le garage demain 10h », la date et l'heure se rangent toutes seules, et ils apparaissent dans toutes les vues de l'agenda. Sur iPad, Pulse s'ouvre sur un écran Aujourd'hui qui résume ta journée.
 
 ### Ce que fait Pulse
-- Il met la météo dans chaque journée, avec un rappel pour décaler les sorties les jours de pluie (WeatherKit).
-- Il repère ce qui revient, comme le dentiste ou le coiffeur, et prévient quand c'est le moment.
-- Il lance un minuteur en un geste quand on repousse quelque chose, avec une activité en direct sur l'écran verrouillé.
-- Il répond aux questions sur l'agenda avec l'IA d'Apple (Foundation Models, et Private Cloud Compute pour les demandes longues) : sans compte, et rien n'est conservé.
+- Transforme une confirmation de réservation ou une capture d'écran en rendez-vous, avec ce qu'il faut apporter.
+- Te dit quand partir et quoi prendre, la veille et le jour même.
+- Repère ce qui revient et te rappelle de reprendre rendez-vous.
+- Met la météo dans chaque journée (WeatherKit).
+- Répond à tes questions sur ton agenda avec l'IA d'Apple (Foundation Models, et Private Cloud Compute pour les demandes longues) : sans compte, et rien n'est conservé.
+- Propose 16 modules complémentaires, comme les notes de frais et le calendrier sportif, inclus dans Pulse Pro ou à l'unité.
 
 ### À propos de Pulse Calendar
-Pulse Calendar est développé par Mehdi Salmi, développeur indépendant à Paris, et édité par PULSE. Il est natif sur iPhone, iPad, Mac et Apple Watch, traduit en 33 langues et construit de bout en bout sur les frameworks Apple : Foundation Models, WeatherKit, HealthKit, WidgetKit et Live Activities, App Intents, SwiftUI, Mac Catalyst et StoreKit 2.
+Pulse Calendar est développé par Mehdi Salmi, développeur indépendant à Paris, et édité par PULSE. Il est natif sur iPhone, iPad, Mac et Apple Watch, prêt pour l'iPhone Duo, disponible en 34 langues, et construit de bout en bout sur les frameworks Apple : Foundation Models, WeatherKit, HealthKit, WidgetKit et Live Activities, App Intents, SwiftUI, Mac Catalyst et StoreKit 2.
 
 ### Disponibilité et prix
-Gratuit sur l'App Store dans 175 pays. Pulse Pro coûte 4,99 € par mois ou 29,99 € par an, ou 44,99 € une fois pour toutes, avec un essai gratuit de 7 jours.
-App Store : https://apps.apple.com/fr/app/id6764295184
-Vidéo de 20 secondes et visuels : https://pulsecalendar.app/press/#iphone-duo-fr
+Gratuit sur l'App Store dans 175 pays. Pulse Pro coûte 4,99 € par mois ou 29,99 € par an, ou 44,99 € une fois pour toutes, avec un essai gratuit de 7 jours et le Partage familial inclus.
+App Store : https://apps.apple.com/app/id6764295184
+Images et captures : https://pulsecalendar.app/press
 
 ---
 **Contact presse :** contact@pulsecalendar.app · **Site :** https://pulsecalendar.app
