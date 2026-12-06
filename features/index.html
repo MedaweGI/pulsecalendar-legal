@@ -2,265 +2,716 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io; form-action 'self'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Fonctionnalités de PulseCalendar — smart calendar, focus planner & coach anti-procrastination</title>
-<meta name="description" content="Toutes les fonctionnalités de PulseCalendar pour iPhone : smart calendar multi-comptes, coach IA on-device, anti-procrastination, focus planner, calendrier TDAH et optimiseur d'emploi du temps."/>
+<title>Toutes les fonctions de Pulse Calendar · iPhone, iPad, Mac et Apple Watch</title>
+<meta name="description" content="La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d&#x27;Apple, widgets, thèmes, iPad, Mac, Apple Watch et 16 modules."/>
 <link rel="canonical" href="https://pulsecalendar.app/features/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://pulsecalendar.app/features/"/>
-<meta property="og:site_name" content="PulseCalendar"/>
-<meta property="og:title" content="Fonctionnalités de PulseCalendar"/>
-<meta property="og:description" content="Smart calendar app, coach IA on-device, anti-procrastination, focus planner, calendrier TDAH et optimiseur d'emploi du temps — pour iPhone."/>
+<meta property="og:site_name" content="Pulse Calendar"/>
+<meta property="og:title" content="Tout ce que fait Pulse"/>
+<meta property="og:description" content="La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d&#x27;Apple, widgets, thèmes, iPad, Mac, Apple Watch et 16 modules."/>
 <meta property="og:image" content="https://pulsecalendar.app/og-cover-4.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:locale" content="fr_FR"/>
-
-<!-- ===== TWITTER ===== -->
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:site" content="@PulseCalendar"/>
-<meta name="twitter:title" content="Fonctionnalités de PulseCalendar"/>
-<meta name="twitter:description" content="Smart calendar, coach IA on-device, anti-procrastination, focus planner, calendrier TDAH, optimiseur d'emploi du temps."/>
 <meta name="twitter:image" content="https://pulsecalendar.app/og-cover-4.jpg"/>
-
-<!-- ===== iOS / APPLE ===== -->
 <meta name="theme-color" content="#ffffff"/>
 <meta name="apple-itunes-app" content="app-id=6764295184"/>
-
-<!-- Vitesse (01/12/2026), même traitement que l'accueil : polices hébergées sur le site
-     (shared/fonts.css, plus de Google Fonts) et React hébergé en version de production (fin de
-     page, plus d'unpkg.com). ORDRE IMPORTANT : la CSP en <meta> empêche Chrome de repérer les
-     fichiers à l'avance ; chacun n'est demandé que quand la lecture de la page l'atteint, et la
-     lecture s'arrête sur chaque script bloquant. Donc préchargements et feuilles de style
-     d'abord, theme.js ensuite (seul script bloquant : il pose le thème avant l'affichage).
-     Mêmes ?v= que l'accueil : fichiers déjà en cache quand on arrive de l'accueil.
-     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple2 (à
-     changer ensemble, ?v= compris), sinon elle serait téléchargée deux fois. -->
+<!-- Page « Toutes les fonctions » (05/12/2026), générée par scratchpad allfeat/build.py.
+     Ne montre QUE ce qui est dans une version en ligne (2.3.14, build 131). Traduite par le
+     dictionnaire du site (shared/i18n), captures dans la langue du visiteur (screens-i18n.js). -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/screens/month.jpg?v=15" as="image" fetchpriority="high">
-<link rel="stylesheet" href="../shared/fonts.css?v=1"/>
-<link rel="stylesheet" href="../shared/effects.css?v=apple1"/>
-<link rel="stylesheet" href="../shared/theme.css?v=apple2"/>
-<link rel="stylesheet" href="../shared/home.css?v=apple8"/>
-<script src="../shared/theme.js?v=light1"></script>
-
-<!-- ===== PLAUSIBLE ANALYTICS (privacy-friendly, no cookies, no banner RGPD) ===== -->
-<!-- async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
-     retarderait tous les scripts de la page. -->
+<link rel="preload" href="/shared/i18n-boot.js?v=9" as="script">
+<link rel="stylesheet" href="/shared/fonts.css?v=1"/>
+<link rel="stylesheet" href="/shared/effects.css?v=apple1"/>
+<link rel="stylesheet" href="/shared/theme.css?v=apple2"/>
+<link rel="stylesheet" href="/shared/home.css?v=apple8"/>
+<link rel="stylesheet" href="/shared/all-features.css?v=2"/>
+<script defer src="/shared/i18n.js?v=apple7"></script>
+<script defer src="/shared/screens-i18n.js?v=18"></script>
+<script src="/shared/theme.js?v=light1"></script>
+<script src="/shared/i18n-boot.js?v=9"></script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4"/>
 <script async data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
-
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Fonctionnalités de PulseCalendar",
-  "description": "Toutes les fonctionnalités de PulseCalendar pour iPhone : smart calendar, coach IA on-device, anti-procrastination, focus planner, calendrier TDAH et optimiseur d'emploi du temps.",
-  "url": "https://pulsecalendar.app/features",
-  "breadcrumb": {
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type":"ListItem","position":1,"name":"Accueil","item":"https://pulsecalendar.app/"},
-      {"@type":"ListItem","position":2,"name":"Fonctionnalités","item":"https://pulsecalendar.app/features"}
-    ]
-  },
-  "mainEntity": {
-    "@type": "ItemList",
-    "itemListElement": [
-      {"@type":"ListItem","position":1,"name":"Smart calendar app","url":"https://pulsecalendar.app/features/smart-calendar"},
-      {"@type":"ListItem","position":2,"name":"Coach intelligent (IA)","url":"https://pulsecalendar.app/features/ai-calendar"},
-      {"@type":"ListItem","position":3,"name":"Anti-procrastination","url":"https://pulsecalendar.app/features/anti-procrastination"},
-      {"@type":"ListItem","position":4,"name":"Focus planner iOS","url":"https://pulsecalendar.app/features/focus-planner"},
-      {"@type":"ListItem","position":5,"name":"Calendrier TDAH","url":"https://pulsecalendar.app/features/adhd-calendar"},
-      {"@type":"ListItem","position":6,"name":"Schedule optimizer","url":"https://pulsecalendar.app/features/schedule-optimizer"}
-    ]
-  }
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "Toutes les fonctions de Pulse Calendar",
+ "description": "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 16 modules.",
+ "url": "https://pulsecalendar.app/features/",
+ "breadcrumb": {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Accueil",
+    "item": "https://pulsecalendar.app/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Toutes les fonctions",
+    "item": "https://pulsecalendar.app/features/"
+   }
+  ]
+ },
+ "mainEntity": {
+  "@type": "ItemList",
+  "numberOfItems": 112,
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Partager vers Pulse"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Ce qu'il faut apporter"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "La veille"
+   },
+   {
+    "@type": "ListItem",
+    "position": 4,
+    "name": "Heure de départ"
+   },
+   {
+    "@type": "ListItem",
+    "position": 5,
+    "name": "Trajet en direct"
+   },
+   {
+    "@type": "ListItem",
+    "position": 6,
+    "name": "Rappel en arrivant"
+   },
+   {
+    "@type": "ListItem",
+    "position": 7,
+    "name": "Lieux nommés"
+   },
+   {
+    "@type": "ListItem",
+    "position": 8,
+    "name": "Visio en un geste"
+   },
+   {
+    "@type": "ListItem",
+    "position": 9,
+    "name": "Reprendre le suivant"
+   },
+   {
+    "@type": "ListItem",
+    "position": 10,
+    "name": "Photos jointes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 11,
+    "name": "Jour, Semaine, Mois, Liste et Flux"
+   },
+   {
+    "@type": "ListItem",
+    "position": 12,
+    "name": "Vues 3 jours et Année"
+   },
+   {
+    "@type": "ListItem",
+    "position": 13,
+    "name": "Tous tes comptes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 14,
+    "name": "Saisie en langage naturel"
+   },
+   {
+    "@type": "ListItem",
+    "position": 15,
+    "name": "Mois lisible"
+   },
+   {
+    "@type": "ListItem",
+    "position": 16,
+    "name": "Météo sur tes journées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 17,
+    "name": "Jours fériés de 27 pays"
+   },
+   {
+    "@type": "ListItem",
+    "position": 18,
+    "name": "Vacances scolaires de 20 pays"
+   },
+   {
+    "@type": "ListItem",
+    "position": 19,
+    "name": "Organisateur de ponts"
+   },
+   {
+    "@type": "ListItem",
+    "position": 20,
+    "name": "Deuxième fuseau horaire"
+   },
+   {
+    "@type": "ListItem",
+    "position": 21,
+    "name": "Calendriers hégirien et persan"
+   },
+   {
+    "@type": "ListItem",
+    "position": 22,
+    "name": "Semaine de ta région"
+   },
+   {
+    "@type": "ListItem",
+    "position": 23,
+    "name": "Anniversaires"
+   },
+   {
+    "@type": "ListItem",
+    "position": 24,
+    "name": "Calendriers partagés"
+   },
+   {
+    "@type": "ListItem",
+    "position": 25,
+    "name": "Sondages de dispos"
+   },
+   {
+    "@type": "ListItem",
+    "position": 26,
+    "name": "Page de réservation"
+   },
+   {
+    "@type": "ListItem",
+    "position": 27,
+    "name": "Dans toutes les vues"
+   },
+   {
+    "@type": "ListItem",
+    "position": 28,
+    "name": "« Rappelle-moi »"
+   },
+   {
+    "@type": "ListItem",
+    "position": 29,
+    "name": "Sous-tâches"
+   },
+   {
+    "@type": "ListItem",
+    "position": 30,
+    "name": "Ma journée"
+   },
+   {
+    "@type": "ListItem",
+    "position": 31,
+    "name": "Répéter après l'avoir fait"
+   },
+   {
+    "@type": "ListItem",
+    "position": 32,
+    "name": "Pour qui"
+   },
+   {
+    "@type": "ListItem",
+    "position": 33,
+    "name": "Étiquettes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 34,
+    "name": "Notes synchronisées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 35,
+    "name": "Notes de rendez-vous"
+   },
+   {
+    "@type": "ListItem",
+    "position": 36,
+    "name": "Notes dictées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 37,
+    "name": "Cases à cocher et dates"
+   },
+   {
+    "@type": "ListItem",
+    "position": 38,
+    "name": "Export PDF"
+   },
+   {
+    "@type": "ListItem",
+    "position": 39,
+    "name": "Récemment supprimées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 40,
+    "name": "Tes proches"
+   },
+   {
+    "@type": "ListItem",
+    "position": 41,
+    "name": "Remplir depuis Contacts"
+   },
+   {
+    "@type": "ListItem",
+    "position": 42,
+    "name": "Journal"
+   },
+   {
+    "@type": "ListItem",
+    "position": 43,
+    "name": "Organiser"
+   },
+   {
+    "@type": "ListItem",
+    "position": 44,
+    "name": "Proposer des créneaux"
+   },
+   {
+    "@type": "ListItem",
+    "position": 45,
+    "name": "Trois priorités par jour"
+   },
+   {
+    "@type": "ListItem",
+    "position": 46,
+    "name": "Pulse Brain"
+   },
+   {
+    "@type": "ListItem",
+    "position": 47,
+    "name": "Tournée habituelle"
+   },
+   {
+    "@type": "ListItem",
+    "position": 48,
+    "name": "Brain en congé"
+   },
+   {
+    "@type": "ListItem",
+    "position": 49,
+    "name": "« Je m'y mets »"
+   },
+   {
+    "@type": "ListItem",
+    "position": 50,
+    "name": "Chrono sur l'écran verrouillé"
+   },
+   {
+    "@type": "ListItem",
+    "position": 51,
+    "name": "Mode Focus"
+   },
+   {
+    "@type": "ListItem",
+    "position": 52,
+    "name": "Repousser moins souvent"
+   },
+   {
+    "@type": "ListItem",
+    "position": 53,
+    "name": "« Découpe-moi ça »"
+   },
+   {
+    "@type": "ListItem",
+    "position": 54,
+    "name": "Actions rapides"
+   },
+   {
+    "@type": "ListItem",
+    "position": 55,
+    "name": "Rendez-vous réguliers repérés"
+   },
+   {
+    "@type": "ListItem",
+    "position": 56,
+    "name": "Retards"
+   },
+   {
+    "@type": "ListItem",
+    "position": 57,
+    "name": "Pulse Score"
+   },
+   {
+    "@type": "ListItem",
+    "position": 58,
+    "name": "Habitudes et séries"
+   },
+   {
+    "@type": "ListItem",
+    "position": 59,
+    "name": "Suivis sans limite"
+   },
+   {
+    "@type": "ListItem",
+    "position": 60,
+    "name": "Historique d'un suivi"
+   },
+   {
+    "@type": "ListItem",
+    "position": 61,
+    "name": "30 derniers jours"
+   },
+   {
+    "@type": "ListItem",
+    "position": 62,
+    "name": "Pause sans casser la série"
+   },
+   {
+    "@type": "ListItem",
+    "position": 63,
+    "name": "Bilan du soir"
+   },
+   {
+    "@type": "ListItem",
+    "position": 64,
+    "name": "Cette semaine"
+   },
+   {
+    "@type": "ListItem",
+    "position": 65,
+    "name": "Analyses avancées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 66,
+    "name": "Life Replay"
+   },
+   {
+    "@type": "ListItem",
+    "position": 67,
+    "name": "Ton rythme au quotidien"
+   },
+   {
+    "@type": "ListItem",
+    "position": 68,
+    "name": "Ask Pulse"
+   },
+   {
+    "@type": "ListItem",
+    "position": 69,
+    "name": "Recherche intelligente"
+   },
+   {
+    "@type": "ListItem",
+    "position": 70,
+    "name": "Résumé des notes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 71,
+    "name": "Siri et Raccourcis"
+   },
+   {
+    "@type": "ListItem",
+    "position": 72,
+    "name": "Sans compte"
+   },
+   {
+    "@type": "ListItem",
+    "position": 73,
+    "name": "Demain, chaque soir"
+   },
+   {
+    "@type": "ListItem",
+    "position": 74,
+    "name": "Rappeler dans 10 minutes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 75,
+    "name": "Alertes du Calendrier"
+   },
+   {
+    "@type": "ListItem",
+    "position": 76,
+    "name": "Widgets"
+   },
+   {
+    "@type": "ListItem",
+    "position": 77,
+    "name": "Widgets exclusifs"
+   },
+   {
+    "@type": "ListItem",
+    "position": 78,
+    "name": "Plus de 50 thèmes"
+   },
+   {
+    "@type": "ListItem",
+    "position": 79,
+    "name": "Essayer en direct"
+   },
+   {
+    "@type": "ListItem",
+    "position": 80,
+    "name": "Icône de l'app"
+   },
+   {
+    "@type": "ListItem",
+    "position": 81,
+    "name": "Taille du texte"
+   },
+   {
+    "@type": "ListItem",
+    "position": 82,
+    "name": "Emoji automatiques"
+   },
+   {
+    "@type": "ListItem",
+    "position": 83,
+    "name": "Bureau iPad et Mac"
+   },
+   {
+    "@type": "ListItem",
+    "position": 84,
+    "name": "Recherche ⌘K"
+   },
+   {
+    "@type": "ListItem",
+    "position": 85,
+    "name": "Raccourcis clavier"
+   },
+   {
+    "@type": "ListItem",
+    "position": 86,
+    "name": "Plusieurs fenêtres"
+   },
+   {
+    "@type": "ListItem",
+    "position": 87,
+    "name": "Modules dans la barre latérale"
+   },
+   {
+    "@type": "ListItem",
+    "position": 88,
+    "name": "Barre des menus du Mac"
+   },
+   {
+    "@type": "ListItem",
+    "position": 89,
+    "name": "Apple Pencil"
+   },
+   {
+    "@type": "ListItem",
+    "position": 90,
+    "name": "iPhone Duo"
+   },
+   {
+    "@type": "ListItem",
+    "position": 91,
+    "name": "Apple Watch"
+   },
+   {
+    "@type": "ListItem",
+    "position": 92,
+    "name": "Complications"
+   },
+   {
+    "@type": "ListItem",
+    "position": 93,
+    "name": "Pulse Pilot"
+   },
+   {
+    "@type": "ListItem",
+    "position": 94,
+    "name": "Prières et Ramadan"
+   },
+   {
+    "@type": "ListItem",
+    "position": 95,
+    "name": "Horaires décalés"
+   },
+   {
+    "@type": "ListItem",
+    "position": 96,
+    "name": "Études"
+   },
+   {
+    "@type": "ListItem",
+    "position": 97,
+    "name": "Garde alternée"
+   },
+   {
+    "@type": "ListItem",
+    "position": 98,
+    "name": "Saisons"
+   },
+   {
+    "@type": "ListItem",
+    "position": 99,
+    "name": "Rétroplanning"
+   },
+   {
+    "@type": "ListItem",
+    "position": 100,
+    "name": "Plein air"
+   },
+   {
+    "@type": "ListItem",
+    "position": 101,
+    "name": "Ciel et photo"
+   },
+   {
+    "@type": "ListItem",
+    "position": 102,
+    "name": "Compagnons"
+   },
+   {
+    "@type": "ListItem",
+    "position": 103,
+    "name": "Carnet de séances"
+   },
+   {
+    "@type": "ListItem",
+    "position": 104,
+    "name": "Tournées"
+   },
+   {
+    "@type": "ListItem",
+    "position": 105,
+    "name": "Location saisonnière"
+   },
+   {
+    "@type": "ListItem",
+    "position": 106,
+    "name": "Notes de frais"
+   },
+   {
+    "@type": "ListItem",
+    "position": 107,
+    "name": "Fêtes du jour"
+   },
+   {
+    "@type": "ListItem",
+    "position": 108,
+    "name": "Échéances officielles"
+   },
+   {
+    "@type": "ListItem",
+    "position": 109,
+    "name": "Sans compte"
+   },
+   {
+    "@type": "ListItem",
+    "position": 110,
+    "name": "Sur ton appareil"
+   },
+   {
+    "@type": "ListItem",
+    "position": 111,
+    "name": "Aucun pistage"
+   },
+   {
+    "@type": "ListItem",
+    "position": 112,
+    "name": "Partage anonyme"
+   }
+  ]
+ }
 }
 </script>
-
-<style>
-/* Contenu SEO — mêmes tokens que l'accueil */
-.fp-breadcrumb { max-width: 1200px; margin: 0 auto; padding: 100px 32px 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--text-3); letter-spacing: .01em; }
-.fp-breadcrumb a { color: var(--text-3); text-decoration: none; }
-.fp-breadcrumb a:hover { color: var(--violet-300); }
-.fp-breadcrumb .sep { opacity: .5; margin: 0 6px; }
-.fp-main { max-width: 1000px; margin: 0 auto; padding: 40px 32px 40px; }
-.fp-block { padding: 44px 0; border-top: 1px solid var(--border); }
-.fp-block:first-child { border-top: 0; }
-.fp-block h2 { font-size: clamp(24px, 3vw, 34px); font-weight: 800; letter-spacing: -.02em; margin: 0 0 14px; color: var(--text); line-height: 1.15; }
-.fp-block p { font-size: 17px; line-height: 1.7; color: var(--text-2); margin: 0 0 14px; max-width: 68ch; }
-.fp-block p strong { color: var(--text); }
-.fp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
-.fp-stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg, 18px); padding: 24px; }
-.fp-stat strong { display: block; font-size: 40px; font-weight: 800; line-height: 1; background: var(--pulse-grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
-.fp-stat span { font-size: 14px; line-height: 1.5; color: var(--text-3); }
-.fp-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-.fp-pill { display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-2); }
-.fp-steps { counter-reset: step; list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; max-width: 720px; }
-.fp-steps li { counter-increment: step; position: relative; padding: 18px 20px 18px 60px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius, 14px); font-size: 16px; line-height: 1.55; color: var(--text-2); }
-.fp-steps li::before { content: counter(step); position: absolute; left: 16px; top: 16px; width: 30px; height: 30px; border-radius: 50%; background: var(--pulse-grad); color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
-.fp-steps li em { color: var(--text); font-style: normal; font-weight: 600; }
-.fp-related { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
-.fp-related a { display: block; padding: 20px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius, 14px); color: var(--text); font-weight: 600; text-decoration: none; transition: border-color .2s, transform .2s; }
-.fp-related a:hover { border-color: var(--violet-500); transform: translateY(-2px); }
-.fp-final { text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl, 24px); padding: 48px 32px; margin-top: 20px; }
-.fp-final h2 { border: 0; }
-.fp-final .btn-appstore { margin: 8px auto 0; }
-@media (max-width: 720px) {
-  .fp-stats, .fp-related { grid-template-columns: 1fr; }
-  .fp-breadcrumb { padding-top: 88px; }
-}
-.fp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
-.fp-card { display: block; padding: 26px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg, 18px); text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
-.fp-card:hover { border-color: var(--violet-500); transform: translateY(-3px); }
-.fp-card .card-eyebrow { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--violet-300); margin-bottom: 10px; }
-.fp-card h3 { font-size: 20px; font-weight: 700; margin: 0 0 8px; color: var(--text); }
-.fp-card p { font-size: 14.5px; line-height: 1.55; color: var(--text-3); margin: 0; }
-@media (max-width: 860px){ .fp-cards { grid-template-columns: 1fr; } }
-</style>
 </head>
-<body>
-<div class="fx-grain"></div>
-<div class="fx-progress" id="fx-progress"></div>
-
-<!-- ===== NAV ===== -->
+<body class="af-page">
 <nav class="nav">
   <div class="nav-inner">
-    <a href="../index.html" class="nav-brand">
+    <a href="/" class="nav-brand">
       <div id="nav-logo"></div>
       <span>PulseCalendar</span>
     </a>
-    <div class="nav-links">
-      <a href="../index.html#features">Fonctionnalités</a>
-      <a href="../index.html#themes">Thèmes</a>
-      <a href="../index.html#pricing">Premium</a>
-      <a href="../index.html#faq">FAQ</a>
-      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="../index.html"><img src="../assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="../family/"><img src="../family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="../depart/"><img src="../depart/depart-icon.png" alt="" width="24" height="24"/>Départ</a></div></details>
+    <div class="nav-links" id="nav-links">
+      <a href="/#features">Fonctionnalités</a>
+      <a href="/#themes">Thèmes</a>
+      <a href="/#pricing">Premium</a>
+      <a href="/#faq">FAQ</a>
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="/index.html" aria-current="page"><img src="/assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="/family/"><img src="/family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="/depart/"><img src="/depart/depart-icon.png" alt="" width="24" height="24"/>Départ</a></div></details>
     </div>
     <a href="https://apps.apple.com/app/pulsecalendar/id6764295184" class="nav-cta" target="_blank" rel="noopener">Télécharger</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<!-- ===== BREADCRUMB ===== -->
-<nav class="fp-breadcrumb" aria-label="Fil d'Ariane">
-  <a href="../index.html">Accueil</a><span class="sep">/</span><span>Fonctionnalités</span>
-</nav>
 
-<!-- ===== HERO ===== -->
-<header class="hero">
-  <div class="hero-left">
-    <div class="hero-eyebrow">
-      <span class="dot"></span>
-      <span>Vue d'ensemble</span>
-    </div>
-    <h1>
-      Toutes les <span class="gradient">fonctionnalités</span> de PulseCalendar.
-    </h1>
-    <p class="lede">
-      Un calendrier intelligent et un coach anti-procrastination réunis dans une seule app iPhone. Intelligence 100 % on-device, six vues fluides, jours fériés de 27 pays et vacances scolaires de 20 pays. Explore chaque fonctionnalité en détail.
-    </p>
-    <div class="hero-ctas">
-      <a href="https://apps.apple.com/app/pulsecalendar/id6764295184" target="_blank" rel="noopener" class="btn-appstore" aria-label="Télécharger PulseCalendar sur l'App Store">
-        <svg class="as-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.1l.01-.02zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
-        <div class="as-text">
-          <small>Télécharger sur l'</small>
-          <strong>App Store</strong>
-        </div>
-      </a>
-      <a href="../index.html" class="btn-secondary">Retour à l'accueil →</a>
-    </div>
-    <div class="hero-meta">
-      <div class="meta-row">
-        <strong>6 fonctionnalités</strong>
-        <span>Smart calendar · Coach · Focus · TDAH · Optimiseur</span>
-      </div>
-      <div class="meta-row">
-        <strong>5 protocoles</strong>
-        <span>iCloud · Google · Outlook · Exchange · CalDAV</span>
-      </div>
-      <div class="meta-row">
-        <strong>27 pays</strong>
-        <span>Jours fériés auto, vacances scolaires dans 20 pays</span>
-      </div>
-    </div>
+<header class="af-wrap af-head">
+  <div>
+    <p class="af-eyebrow">Toutes les fonctions</p>
+    <h1>Tout ce que fait Pulse.</h1>
+    <p class="af-lead">L&#x27;agenda qui s&#x27;occupe de tes rendez-vous, de la convocation reçue jusqu&#x27;au suivant à reprendre. Voici la liste complète, sur iPhone, iPad, Mac et Apple Watch.</p>
   </div>
-
-  <div class="hero-right">
-    <div class="iphone-glow"></div>
-    <div id="hero-phone" style="position: relative; z-index: 1;"></div>
-  </div>
+  <div class="af-tally"><strong>112</strong><span>fonctions sur iPhone, iPad, Mac et Apple Watch</span></div>
 </header>
 
-<!-- ===== CONTENU ===== -->
-<main class="fp-main">
-
-  <section class="fp-block reveal">
-    <h2>Six fonctionnalités, une seule app</h2>
-    <p>PulseCalendar ne se contente pas d'afficher tes rendez-vous. Il fusionne tous tes agendas, comprend le langage naturel, protège tes plages de concentration et t'aide à passer à l'action — le tout sans jamais envoyer tes données ailleurs que sur ton iPhone.</p>
-    <div class="fp-cards">
-      <a href="smart-calendar.html" class="fp-card">
-        <div class="card-eyebrow">Calendrier</div>
-        <h3>Smart calendar app</h3>
-        <p>Fusionne iCloud, Google, Outlook, Exchange et CalDAV. Création en langage naturel, détection des conflits, fériés + vacances scolaires multi-pays.</p>
-      </a>
-      <a href="ai-calendar.html" class="fp-card">
-        <div class="card-eyebrow">Intelligence</div>
-        <h3>Coach intelligent (IA)</h3>
-        <p>Un coach de productivité qui tourne en local sur ton iPhone. Suggestions de créneaux, priorisation et bilan de journée — sans cloud, sans traçage.</p>
-      </a>
-      <a href="anti-procrastination.html" class="fp-card">
-        <div class="card-eyebrow">Passage à l'action</div>
-        <h3>Anti-procrastination</h3>
-        <p>Friction réduite à zéro pour démarrer, feedback visuel immédiat (Pulse Score) et zéro culpabilisation. Conçu pour vaincre la procrastination.</p>
-      </a>
-      <a href="focus-planner.html" class="fp-card">
-        <div class="card-eyebrow">Concentration</div>
-        <h3>Focus planner iOS</h3>
-        <p>Bloque des plages de deep work, protège-les des réunions et suis ton énergie au fil de la journée. Le planificateur de concentration pour iPhone.</p>
-      </a>
-      <a href="adhd-calendar.html" class="fp-card">
-        <div class="card-eyebrow">TDAH-friendly</div>
-        <h3>Calendrier TDAH</h3>
-        <p>Externalisation totale, rappels visuels et structure sans surcharge. Pensé autour des principes d'un calendrier adapté au TDAH.</p>
-      </a>
-      <a href="schedule-optimizer.html" class="fp-card">
-        <div class="card-eyebrow">Optimisation</div>
-        <h3>Schedule optimizer</h3>
-        <p>Réorganise ta journée pour regrouper les tâches similaires, limiter les changements de contexte et libérer de vraies plages de temps.</p>
-      </a>
+<div class="af-tools">
+  <div class="af-wrap af-tools-in">
+    <label class="af-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="af-q" type="search" autocomplete="off" placeholder="Cherche une fonction : météo, garde, PDF…" aria-label="Chercher une fonction"/>
+    </label>
+    <div class="af-chips" role="group" aria-label="Filtrer">
+      <button class="af-chip" type="button" data-f="all" aria-pressed="true">Tout</button>
+      <button class="af-chip" type="button" data-f="free" aria-pressed="false">Gratuit</button>
+      <button class="af-chip" type="button" data-f="pro" aria-pressed="false">Pulse Pro</button>
+      <button class="af-chip" type="button" data-f="new" aria-pressed="false">Nouveau</button>
+      <button class="af-chip" type="button" data-f="desk" aria-pressed="false">iPad et Mac</button>
+      <button class="af-chip" type="button" data-f="watch" aria-pressed="false">Apple Watch</button>
     </div>
-  </section>
+    <span class="af-shown" id="af-shown" aria-live="polite"></span>
+  </div>
+</div>
 
-  <section class="fp-block reveal">
-    <h2>Pourquoi choisir PulseCalendar ?</h2>
-    <div class="fp-stats">
-      <div class="fp-stat"><strong>5</strong><span>protocoles fusionnés (iCloud, Google, Outlook, Exchange, CalDAV)</span></div>
-      <div class="fp-stat"><strong>6</strong><span>vues fluides : Jour, 3 jours, Semaine, Mois, Année, Liste</span></div>
-      <div class="fp-stat"><strong>12</strong><span>pays avec fériés + vacances scolaires automatiques</span></div>
-    </div>
-    <p>Apple Calendar est sobre mais limité. Google Calendar impose ton compte Google. Fantastical est puissant mais cher et ne fait pas de coaching. <strong>PulseCalendar combine la puissance d'un calendrier pro, la simplicité d'iOS et un coach de productivité qui reste 100 % sur ton appareil.</strong></p>
-  </section>
+<div class="af-wrap af-body">
+  <nav class="af-toc" aria-label="Sommaire"><ol><li><a href="#rendez-vous" data-id="rendez-vous"><span>Rendez-vous</span><span class="af-n">10</span></a></li><li><a href="#agenda" data-id="agenda"><span>Agenda</span><span class="af-n">16</span></a></li><li><a href="#rappels" data-id="rappels"><span>Rappels</span><span class="af-n">7</span></a></li><li><a href="#notes" data-id="notes"><span>Notes et proches</span><span class="af-n">9</span></a></li><li><a href="#organiser" data-id="organiser"><span>Organiser ta semaine</span><span class="af-n">6</span></a></li><li><a href="#focus" data-id="focus"><span>Focus</span><span class="af-n">6</span></a></li><li><a href="#suivis" data-id="suivis"><span>Suivis et habitudes</span><span class="af-n">8</span></a></li><li><a href="#analyses" data-id="analyses"><span>Analyses</span><span class="af-n">5</span></a></li><li><a href="#ia" data-id="ia"><span>IA privée</span><span class="af-n">5</span></a></li><li><a href="#widgets" data-id="widgets"><span>Notifications et widgets</span><span class="af-n">5</span></a></li><li><a href="#themes" data-id="themes"><span>Thèmes</span><span class="af-n">5</span></a></li><li><a href="#appareils" data-id="appareils"><span>iPad, Mac et Apple Watch</span><span class="af-n">10</span></a></li><li><a href="#modules" data-id="modules"><span>Modules</span><span class="af-n">16</span></a></li><li><a href="#confidentialite" data-id="confidentialite"><span>Confidentialité</span><span class="af-n">4</span></a></li></ol></nav>
+  <main id="af-main">
+<section class="af-cat" id="rendez-vous" aria-labelledby="h-rendez-vous"><div class="af-grid"><div><h2 id="h-rendez-vous">Rendez-vous</h2><p class="af-intro">Le cœur de Pulse : d&#x27;une convocation reçue à l&#x27;heure où il faut partir, puis au suivant à reprendre.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Partager vers Pulse</span></h3><p>Une photo, une capture, un PDF ou un message de confirmation devient un rendez-vous, avec la date, l&#x27;heure et le lieu.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Ce qu&#x27;il faut apporter</span></h3><p>Pulse lit la convocation et range la liste des documents à prendre sur le rendez-vous.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">La veille</span></h3><p>Un rappel le soir avec l&#x27;heure de départ, tes documents et ta note de la dernière fois.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Heure de départ</span></h3><p>Calculée selon le trafic et ton moyen de déplacement : voiture, à pied ou transports, au choix pour chaque rendez-vous.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Trajet en direct</span><span class="af-tag af-pro">Pro</span></h3><p>Sur l&#x27;écran verrouillé et dans la Dynamic Island : distance, heure d&#x27;arrivée et compte à rebours jusqu&#x27;au départ.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Rappel en arrivant</span></h3><p>Une alerte quand tu arrives sur place, pour ce qu&#x27;il faut faire en entrant.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Lieux nommés</span></h3><p>Cherche une clinique, un restaurant ou une gare par son nom, pas seulement par son adresse.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Visio en un geste</span></h3><p>Le lien Zoom, Teams ou Meet du rendez-vous s&#x27;ouvre d&#x27;un seul toucher.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Reprendre le suivant</span></h3><p>Après le dentiste ou la révision, Pulse te propose de reprendre le prochain rendez-vous au bon moment.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Photos jointes</span></h3><p>Une ordonnance, un ticket ou un plan restent attachés au rendez-vous, sur tous tes appareils.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/trajet.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="agenda" aria-labelledby="h-agenda"><div class="af-grid"><div><h2 id="h-agenda">Agenda</h2><p class="af-intro">Ton agenda Apple, Google ou Outlook reste la source. Pulse le rend plus lisible et plus utile.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Jour, Semaine, Mois, Liste et Flux</span></h3><p>Cinq vues pour lire ta journée, ta semaine ou ton mois d&#x27;un coup d&#x27;œil.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Vues 3 jours et Année</span><span class="af-tag af-pro">Pro</span></h3><p>Trois jours côte à côte, et toute l&#x27;année sur un écran, linéaire sur Mac.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Tous tes comptes</span></h3><p>Apple, Google, Outlook, Exchange et CalDAV dans le même agenda, sans compte Pulse.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Saisie en langage naturel</span></h3><p>Écris « dentiste mardi 9h » ou « réunion la semaine prochaine », dans 15 langues.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Mois lisible</span><span class="af-tag af-new">Nouveau</span></h3><p>Une pastille de la couleur du rendez-vous par ligne, trois par jour puis « +N », lisible dans tous les thèmes.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Météo sur tes journées</span><span class="af-tag af-pro">Pro</span></h3><p>Le temps prévu sur chaque jour et sur chaque rendez-vous en extérieur, en °C ou en °F.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Jours fériés de 27 pays</span></h3><p>Déjà dans l&#x27;agenda, nommés, selon ton pays.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Vacances scolaires de 20 pays</span></h3><p>Par zone ou par région, avec tes congés à toi en bande ambre nommée.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Organisateur de ponts</span></h3><p>Les meilleurs ponts de l&#x27;année et combien de jours de congé ils demandent.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Deuxième fuseau horaire</span></h3><p>L&#x27;heure d&#x27;une autre ville le long de la grille, pour les rendez-vous à distance.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Calendriers hégirien et persan</span></h3><p>Les dates de l&#x27;autre calendrier sous celles du calendrier grégorien.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Semaine de ta région</span></h3><p>Premier jour de la semaine et week-end selon ton pays, vendredi et samedi au Qatar par exemple.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Anniversaires</span><span class="af-tag af-new">Nouveau</span></h3><p>Un gâteau devant le prénom, partout dans l&#x27;agenda.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Calendriers partagés</span><span class="af-tag af-pro">Pro</span></h3><p>Un calendrier commun avec ta famille, ton couple ou ton équipe, mis à jour en direct.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Sondages de dispos</span></h3><p>Propose plusieurs créneaux, chacun vote, le rendez-vous se crée.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Page de réservation</span></h3><p>Un lien public où l&#x27;on réserve un créneau dans tes disponibilités.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/month.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="rappels" aria-labelledby="h-rappels"><div class="af-grid"><div><h2 id="h-rappels">Rappels</h2><p class="af-intro">Tes rappels dans l&#x27;agenda, avec ce qu&#x27;il faut pour vraiment les faire. Tes rappels Apple restent intacts.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Dans toutes les vues</span></h3><p>Les rappels datés apparaissent à leur heure, à côté de tes rendez-vous.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">« Rappelle-moi »</span><span class="af-tag af-new">Nouveau</span></h3><p>« Rappelle-moi d&#x27;appeler le garage demain 10h » crée un rappel, pas un événement.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Sous-tâches</span><span class="af-tag af-new">Nouveau</span></h3><p>Découpe un rappel en étapes à cocher une à une.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Ma journée</span><span class="af-tag af-new">Nouveau</span></h3><p>Réunis les rappels que tu veux faire aujourd&#x27;hui, quelle que soit leur date.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Répéter après l&#x27;avoir fait</span><span class="af-tag af-new">Nouveau</span></h3><p>« 3 mois après l&#x27;avoir fait » : le suivant part du jour où tu coches.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Pour qui</span><span class="af-tag af-new">Nouveau</span></h3><p>Un rappel peut concerner un proche, et « @Prénom » dans le titre l&#x27;y rattache.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Étiquettes</span><span class="af-tag af-new">Nouveau</span></h3><p>Des « #mots » pour regrouper tes rappels, synchronisés entre tes appareils.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/liste.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="notes" aria-labelledby="h-notes"><div class="af-grid af-noart"><div><h2 id="h-notes">Notes et proches</h2><p class="af-intro">Ce que tu retiens d&#x27;un rendez-vous, et les personnes qui vont avec.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Notes synchronisées</span></h3><p>Sur iPhone, iPad et Mac par ton iCloud privé.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Notes de rendez-vous</span></h3><p>Une note se rattache à un rendez-vous et ressort la prochaine fois.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Notes dictées</span><span class="af-tag af-new">Nouveau</span></h3><p>Parle, la note est transcrite sur ton appareil et l&#x27;enregistrement reste joint.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Cases à cocher et dates</span></h3><p>Des listes dans tes notes, et une date écrite devient un rendez-vous.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Export PDF</span></h3><p>Une note ou un compte rendu en PDF, prêt à envoyer.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Récemment supprimées</span></h3><p>Une note effacée se récupère pendant 30 jours.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Tes proches</span></h3><p>Une fiche par personne avec ses rendez-vous, ses rappels et vos notes.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Remplir depuis Contacts</span><span class="af-tag af-new">Nouveau</span></h3><p>Le téléphone, l&#x27;e-mail et l&#x27;adresse repris de la fiche Contacts.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Journal</span></h3><p>Quelques lignes sur ta journée, gardées dans ton iCloud privé.</p></article></div></div></div></section>
+<section class="af-cat" id="organiser" aria-labelledby="h-organiser"><div class="af-grid"><div><h2 id="h-organiser">Organiser ta semaine</h2><p class="af-intro">Ce qui attend trouve sa place, sans tout replanifier à la main.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Organiser</span></h3><p>Glisse ce qui attend sur un créneau libre de la semaine.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Proposer des créneaux</span></h3><p>Pulse place lui-même ce qui reste à caser.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Trois priorités par jour</span></h3><p>Ce qui compte vraiment aujourd&#x27;hui, en haut de ta journée.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Pulse Brain</span></h3><p>Optimise ta journée en un geste. Trois fois par jour sans abonnement, sans limite avec Pulse Pro.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Tournée habituelle</span><span class="af-tag af-new">Nouveau</span></h3><p>Les personnes que tu vois certains jours s&#x27;ajoutent seules aux visites à caser.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Brain en congé</span></h3><p>Pendant tes congés, Pulse se met en pause et ta série reste intacte.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/brain.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="focus" aria-labelledby="h-focus"><div class="af-grid"><div><h2 id="h-focus">Focus</h2><p class="af-intro">Pour s&#x27;y mettre, et pour arrêter de repousser.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">« Je m&#x27;y mets »</span></h3><p>Un chrono qui compte le temps passé, arrêté d&#x27;un geste.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Chrono sur l&#x27;écran verrouillé</span><span class="af-tag af-pro">Pro</span></h3><p>Le temps de ta séance dans une Live Activity.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Mode Focus</span></h3><p>Trois niveaux, du simple minuteur à la séance sans distraction.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Repousser moins souvent</span></h3><p>Au troisième report, Pulse demande ce qui bloque ; au cinquième, il propose de découper.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">« Découpe-moi ça »</span></h3><p>Une tâche trop grosse devient trois petites étapes.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Actions rapides</span></h3><p>Créer, chronométrer ou demander à Pulse depuis l&#x27;icône de l&#x27;app.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/quickactions.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="suivis" aria-labelledby="h-suivis"><div class="af-grid"><div><h2 id="h-suivis">Suivis et habitudes</h2><p class="af-intro">Ce qui revient, repéré tout seul, et ce qui a besoin de toi.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Rendez-vous réguliers repérés</span></h3><p>Dentiste, coiffeur, contrôle technique : dès trois fois à intervalle régulier, Pulse les suit.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Retards</span></h3><p>Pulse te prévient quand un suivi prend du retard et te propose un créneau.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Pulse Score</span></h3><p>Une note sur 100 de tes suivis respectés, semaine après semaine.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Habitudes et séries</span></h3><p>Des habitudes à cocher, avec ta série en cours et ta meilleure série.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Suivis sans limite</span><span class="af-tag af-pro">Pro</span></h3><p>Cinq suivis sans abonnement, autant que tu veux avec Pulse Pro.</p></article><article class="af-item" data-pro="1" data-new="1" data-dev=""><h3><span class="af-name">Historique d&#x27;un suivi</span><span class="af-tag af-pro">Pro</span><span class="af-tag af-new">Nouveau</span></h3><p>Deux mois en calendrier, ta meilleure série et le jour de la semaine le plus fragile.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">30 derniers jours</span><span class="af-tag af-new">Nouveau</span></h3><p>Une grille de tous tes suivis d&#x27;un coup d&#x27;œil.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Pause sans casser la série</span><span class="af-tag af-new">Nouveau</span></h3><p>Congés et Nouveau départ mettent un suivi en pause.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/suivi.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="analyses" aria-labelledby="h-analyses"><div class="af-grid"><div><h2 id="h-analyses">Analyses</h2><p class="af-intro">Où passe ton temps, sans tableau à remplir.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Bilan du soir</span></h3><p>Ta journée résumée et ce qui t&#x27;attend demain.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Cette semaine</span></h3><p>Le temps par catégorie et ce qui a changé depuis la semaine dernière.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Analyses avancées</span><span class="af-tag af-pro">Pro</span></h3><p>Carte de densité, personnes que tu vois le plus, productivité par heure et historique complet.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Life Replay</span><span class="af-tag af-pro">Pro</span></h3><p>Ta rétrospective animée, comme une story de ton année.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Ton rythme au quotidien</span><span class="af-tag af-pro">Pro</span></h3><p>Ton énergie et l&#x27;impact de tes journées, à partir de Santé.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/analyse.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="ia" aria-labelledby="h-ia"><div class="af-grid"><div><h2 id="h-ia">IA privée</h2><p class="af-intro">Uniquement les modèles d&#x27;Apple, sur ton appareil ou dans le Private Cloud Compute d&#x27;Apple, qui ne garde rien.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Ask Pulse</span></h3><p>Pose une question sur ton agenda : « quand ai-je vu le dentiste ? », « suis-je libre jeudi ? ». Sans limite avec Pulse Pro.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Recherche intelligente</span><span class="af-tag af-new">Nouveau</span></h3><p>« dentiste mars » ou « réunion la semaine prochaine » trouvent le bon rendez-vous.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Résumé des notes</span><span class="af-tag af-pro">Pro</span></h3><p>Ce qui a été décidé et ce qu&#x27;il reste à faire, tiré de ta note.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Siri et Raccourcis</span></h3><p>Crée un rendez-vous, un rappel ou lance un focus à la voix.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Sans compte</span></h3><p>Aucune donnée ne part vers un service d&#x27;IA tiers.</p></article></div></div><div class="af-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/askpulse.jpg?v=15" alt="" loading="lazy" decoding="async"/></div></div></div></div></div></section>
+<section class="af-cat" id="widgets" aria-labelledby="h-widgets"><div class="af-grid af-noart"><div><h2 id="h-widgets">Notifications et widgets</h2><p class="af-intro">L&#x27;essentiel sans ouvrir l&#x27;app.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Demain, chaque soir</span></h3><p>Un résumé de la journée du lendemain, activé dès l&#x27;installation.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Rappeler dans 10 minutes</span></h3><p>Depuis la notification, sans ouvrir l&#x27;app.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Alertes du Calendrier</span><span class="af-tag af-new">Nouveau</span></h3><p>Pulse peut envoyer lui-même les alertes de tes calendriers, répétitions comprises.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Widgets</span></h3><p>Agenda du jour en grille horaire et prochain rendez-vous, sur l&#x27;écran d&#x27;accueil.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Widgets exclusifs</span><span class="af-tag af-pro">Pro</span></h3><p>Mois, semaine, priorités et écran verrouillé.</p></article></div></div></div></section>
+<section class="af-cat" id="themes" aria-labelledby="h-themes"><div class="af-grid af-noart"><div><h2 id="h-themes">Thèmes</h2><p class="af-intro">Ton agenda à ton goût, jusqu&#x27;à l&#x27;icône.</p><div class="af-list"><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Plus de 50 thèmes</span><span class="af-tag af-pro">Pro</span></h3><p>Clairs, sombres et automatiques, qui suivent le jour et la nuit. Un thème offert, tous avec Pulse Pro.</p></article><article class="af-item" data-pro="" data-new="1" data-dev=""><h3><span class="af-name">Essayer en direct</span><span class="af-tag af-new">Nouveau</span></h3><p>Un thème s&#x27;applique sur ton vrai agenda, puis Appliquer ou Annuler.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Icône de l&#x27;app</span></h3><p>Plus de quinze icônes au choix pour ton écran d&#x27;accueil.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Taille du texte</span></h3><p>Plus grand ou plus petit partout, et la taille du texte d&#x27;iOS respectée.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Emoji automatiques</span></h3><p>Un emoji selon le titre du rendez-vous.</p></article></div></div></div></section>
+<section class="af-cat" id="appareils" aria-labelledby="h-appareils"><div class="af-grid af-wide"><div><h2 id="h-appareils">iPad, Mac et Apple Watch</h2><p class="af-intro">Un seul achat pour tous tes appareils, et un vrai bureau sur grand écran.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Bureau iPad et Mac</span><span class="af-dev">iPad · Mac</span></h3><p>Barre latérale, colonnes à droite, Aujourd&#x27;hui à l&#x27;ouverture.</p></article><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Recherche ⌘K</span><span class="af-dev">iPad · Mac</span></h3><p>Cherche ou crée depuis n&#x27;importe où.</p></article><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Raccourcis clavier</span><span class="af-dev">iPad · Mac</span></h3><p>⌘N pour créer, ⌘1 à ⌘7 pour les vues, ⌥⌘1 à ⌥⌘9 pour les modules.</p></article><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Plusieurs fenêtres</span><span class="af-dev">iPad · Mac</span></h3><p>Un module ou une fiche dans sa propre fenêtre.</p></article><article class="af-item" data-pro="" data-new="1" data-dev="desk"><h3><span class="af-name">Modules dans la barre latérale</span><span class="af-tag af-new">Nouveau</span><span class="af-dev">iPad · Mac</span></h3><p>Tes modules en service toujours sous la main.</p></article><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Barre des menus du Mac</span><span class="af-dev">iPad · Mac</span></h3><p>Ton agenda du jour depuis le haut de l&#x27;écran.</p></article><article class="af-item" data-pro="" data-new="" data-dev="desk"><h3><span class="af-name">Apple Pencil</span><span class="af-dev">iPad · Mac</span></h3><p>Écris directement dans l&#x27;agenda sur iPad.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">iPhone Duo</span></h3><p>Déplié, toute ta semaine à l&#x27;écran.</p></article><article class="af-item" data-pro="" data-new="" data-dev="watch"><h3><span class="af-name">Apple Watch</span><span class="af-dev">Apple Watch</span></h3><p>Agenda de 7 jours en couleur, Mois, rappels et saisie vocale au poignet.</p></article><article class="af-item" data-pro="" data-new="" data-dev="watch"><h3><span class="af-name">Complications</span><span class="af-dev">Apple Watch</span></h3><p>Ton prochain rendez-vous sur le cadran.</p></article></div></div><div class="af-art af-art-mac"><img class="dev-mac" src="/assets/screens/macbook-device.webp?v=8" alt="" loading="lazy" decoding="async"/></div></div></section>
+<section class="af-cat" id="modules" aria-labelledby="h-modules"><div class="af-grid af-noart"><div><h2 id="h-modules">Modules</h2><p class="af-intro">Seize modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l&#x27;unité.</p><div class="af-list"><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Pulse Pilot</span><span class="af-tag af-pro">Pro</span></h3><p>Papiers à renouveler, factures, colis à retourner, repérés dans un texte ou une capture. Gratuit jusqu&#x27;à 3 éléments.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Prières et Ramadan</span><span class="af-tag af-pro">Pro</span></h3><p>La prochaine prière, le Ramadan sur l&#x27;écran verrouillé, la Qibla et le rappel du vendredi.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Horaires décalés</span><span class="af-tag af-pro">Pro</span></h3><p>Tes postes en 3x8, en 2-2-3 ou en 12 h, écrits dans ton agenda.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Études</span><span class="af-tag af-pro">Pro</span></h3><p>Emploi du temps en semaine A et B, import Pronote ou ENT, contrôles et révisions à rebours.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Garde alternée</span><span class="af-tag af-pro">Pro</span></h3><p>Le rythme de garde, les échanges et les vacances selon les années paires et impaires.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Saisons</span><span class="af-tag af-pro">Pro</span></h3><p>Les fruits, légumes et fleurs de saison, avec la lune et le jardin.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Rétroplanning</span><span class="af-tag af-pro">Pro</span></h3><p>Mariage, déménagement, examen : tu donnes la date, Pulse place les étapes.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Plein air</span><span class="af-tag af-pro">Pro</span></h3><p>Les meilleurs créneaux de ta semaine selon la météo et la lumière.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Ciel et photo</span><span class="af-tag af-pro">Pro</span></h3><p>Heure dorée, heure bleue, lune, éclipses et étoiles filantes.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Compagnons</span><span class="af-tag af-pro">Pro</span></h3><p>Les soins, les vaccins et les croquettes de tes animaux.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Carnet de séances</span><span class="af-tag af-pro">Pro</span></h3><p>Pour les coachs, profs particuliers et praticiens : une fiche par client, les séances pointées et les forfaits suivis.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Tournées</span><span class="af-tag af-pro">Pro</span></h3><p>Ta journée chez tes clients : la route entre chaque rendez-vous et tes visites sans heure casées dans le meilleur ordre.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Location saisonnière</span><span class="af-tag af-pro">Pro</span></h3><p>Airbnb, Booking.com, Abritel et les autres dans un seul planning par logement, avec les ménages planifiés.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Notes de frais</span><span class="af-tag af-pro">Pro</span></h3><p>Photographie un ticket, ajoute les convives, exporte ton mois en PDF.</p></article><article class="af-item" data-pro="1" data-new="" data-dev=""><h3><span class="af-name">Fêtes du jour</span><span class="af-tag af-pro">Pro</span></h3><p>La fête du jour sous ton calendrier, et celle de tes proches pour ne plus l&#x27;oublier.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Échéances officielles</span></h3><p>Impôts, heure d&#x27;été, soldes et rentrée, selon ton pays. Gratuit pour tous.</p></article></div></div></div></section>
+<section class="af-cat" id="confidentialite" aria-labelledby="h-confidentialite"><div class="af-grid af-noart"><div><h2 id="h-confidentialite">Confidentialité</h2><p class="af-intro">Tes données sur ton appareil, par défaut.</p><div class="af-list"><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Sans compte</span></h3><p>Pas d&#x27;inscription, pas de mot de passe.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Sur ton appareil</span></h3><p>Agenda, notes et photos restent chez toi ou dans ton iCloud privé.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Aucun pistage</span></h3><p>Pas de publicité, pas de suivi publicitaire.</p></article><article class="af-item" data-pro="" data-new="" data-dev=""><h3><span class="af-name">Partage anonyme</span></h3><p>Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.</p></article></div></div></div></section>
+    <p class="af-none" id="af-none" hidden>Aucune fonction ne correspond. Essaie un autre mot, ou écris-nous à contact@pulsecalendar.app.</p>
+  </main>
+</div>
 
-  <section class="fp-final reveal">
-    <h2>Prêt à reprendre le contrôle de ton temps ?</h2>
-    <p style="max-width:52ch;margin:0 auto 22px;color:var(--text-2);">Télécharge PulseCalendar sur l'App Store. Pulse Pro à tarif early adopter pour les premiers inscrits.</p>
-    <a href="https://apps.apple.com/app/pulsecalendar/id6764295184" target="_blank" rel="noopener" class="btn-appstore" aria-label="Télécharger PulseCalendar sur l'App Store">
-      <svg class="as-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.1l.01-.02zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
-      <div class="as-text">
-        <small>Télécharger sur l'</small>
-        <strong>App Store</strong>
-      </div>
-    </a>
-  </section>
+<div class="af-wrap af-end">
+  <div>
+    <h2>Gratuit pour commencer.</h2>
+    <p>L&#x27;agenda, les rendez-vous, les rappels, les notes et les sondages sont gratuits. Pulse Pro débloque tout le reste, avec 7 jours d&#x27;essai et le Partage familial inclus.</p>
+  </div>
+  <a class="af-btn" href="https://apps.apple.com/app/pulsecalendar/id6764295184" target="_blank" rel="noopener">Télécharger sur l&#x27;App Store</a>
+</div>
 
-</main>
-
-<!-- ===== FOOTER ===== -->
 <footer>
-  <div class="foot-inner" style="grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr;">
+  <div class="foot-inner">
     <div class="foot-brand">
-      <a href="../index.html" class="nav-brand">
+      <a href="/" class="nav-brand">
         <div id="footer-logo"></div>
         <span>PulseCalendar</span>
       </a>
@@ -270,28 +721,34 @@
     <div class="foot-col">
       <h4>Fonctionnalités</h4>
       <ul>
-        <li><a href="smart-calendar.html">Agenda intelligent</a></li>
-        <li><a href="ai-calendar.html">Coach intelligent</a></li>
-        <li><a href="anti-procrastination.html">Anti-procrastination</a></li>
-        <li><a href="focus-planner.html">Planificateur focus</a></li>
-        <li><a href="adhd-calendar.html">ADHD calendar app</a></li>
-        <li><a href="schedule-optimizer.html">Schedule optimizer</a></li>
-        <li><a href="../index.html#themes">Thèmes</a></li>
-        <li><a href="../index.html#pricing">Pricing</a></li>
+        <li><a href="/features/">Toutes les fonctions</a></li>
+        <li><a href="/features/smart-calendar.html">Agenda intelligent</a></li>
+        <li><a href="/features/ai-calendar.html">Coach intelligent</a></li>
+        <li><a href="/features/anti-procrastination.html">Anti-procrastination</a></li>
+        <li><a href="/features/focus-planner.html">Planificateur focus</a></li>
+        <li><a href="/features/adhd-calendar.html">ADHD calendar app</a></li>
+        <li><a href="/features/schedule-optimizer.html">Schedule optimizer</a></li>
+        <li><a href="/compare/fantastical.html">vs Fantastical</a></li>
+        <li><a href="/compare/google-calendar.html">vs Google Agenda</a></li>
+        <li><a href="/#themes">Thèmes</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
       </ul>
     </div>
     <div class="foot-col">
       <h4>Ressources</h4>
       <ul>
-        <li><a href="../index.html#faq">FAQ</a></li>
-        <li><a href="../support/">Support</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/support/">Support</a></li>
         <li><a href="mailto:Contact@PulseCalendar.app">Contact</a></li>
-        <li><a href="../press/">Kit presse</a></li>
+        <li><a href="/press/">Kit presse</a></li>
         <li><a href="https://x.com/PulseCalendar" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><span class="foot-soon">Blog · bientôt</span></li>
+        <li><span class="foot-soon">Changelog · bientôt</span></li>
       </ul>
       <h4 style="margin-top: 24px;">Légal</h4>
       <ul>
-        <li><a href="../privacy.html">Confidentialité</a></li>
+        <li><a href="/privacy.html">Confidentialité</a></li>
+        <li><a href="/terms.html">Conditions</a></li>
       </ul>
     </div>
   </div>
@@ -301,19 +758,13 @@
   </div>
 </footer>
 
-<!-- ===== SCRIPTS ===== -->
-<!-- React hébergé sur le site, version de production (01/12/2026 ; avant : version de
-     développement depuis unpkg.com, bien plus lourde). Tout en defer : téléchargé sans bloquer la
-     lecture de la page, exécuté dans cet ordre une fois la page lue (effects.js avant reveal.js,
-     comme avant). Screens.js et Themes.js retirés : aucun composant de cette page ne s'en sert
-     (seuls le logo et le téléphone du haut sont montés par Mount.js). -->
-<script defer src="../shared/vendor/react-18.3.1.production.min.js"></script>
-<script defer src="../shared/vendor/react-dom-18.3.1.production.min.js"></script>
-<script defer src="../src/PulseLogo.js?v=apple1"></script>
-<script defer src="../src/PhoneFrame.js?v=apple2"></script>
-<script defer src="../src/Mount.js?v=6"></script>
-<script defer src="../shared/effects.js?v=apple1"></script>
-<script defer src="../shared/reveal.js"></script>
-<script defer src="../shared/nav-menu.js?v=2"></script>
+
+<script defer src="/shared/vendor/react-18.3.1.production.min.js"></script>
+<script defer src="/shared/vendor/react-dom-18.3.1.production.min.js"></script>
+<script defer src="/src/PulseLogo.js?v=apple1"></script>
+<script defer src="/src/PhoneFrame.js?v=apple2"></script>
+<script defer src="/src/Mount.js?v=6"></script>
+<script defer src="/shared/nav-menu.js?v=2"></script>
+<script defer src="/shared/all-features.js?v=1"></script>
 </body>
 </html>
