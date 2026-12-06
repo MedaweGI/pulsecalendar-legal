@@ -581,10 +581,13 @@
   .mobile-cta-bar .mc-label {
     display: flex; flex-direction: column;
     line-height: 1.2;
+    flex: 1 1 auto; min-width: 0;   /* le texte passe à la ligne, pas le bouton */
   }
   .mobile-cta-bar .mc-label strong { font-size: 14px; font-weight: 600; color: var(--text); }
   .mobile-cta-bar .mc-label small { font-size: 11px; color: var(--text-3); }
   .mobile-cta-bar .mc-cta {
+    /* « Télécharger → » sur une seule ligne, centré dans le bouton (06/12/2026) */
+    flex: none; white-space: nowrap; justify-content: center; text-align: center;
     display: inline-flex; align-items: center; gap: 6px;
     padding: 11px 16px;
     background: linear-gradient(135deg, #0071e3, #2997ff);

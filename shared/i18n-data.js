@@ -626,7 +626,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "No ads, no ad tracking.",
   "Partage anonyme": "Anonymous sharing",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Shared calendars, polls and bookings go through a secure server, with no identity attached.",
-  "Tes données sur ton appareil, par défaut.": "Your data on your device, by default."
+  "Tes données sur ton appareil, par défaut.": "Your data on your device, by default.",
+  "Plus de 50 thèmes · 17 icônes d'app": "50+ themes · 17 app icons"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1254,7 +1255,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Keine Werbung, kein Werbe-Tracking.",
   "Partage anonyme": "Anonymes Teilen",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Geteilte Kalender, Umfragen und Buchungen laufen über einen sicheren Server, ohne Identität.",
-  "Tes données sur ton appareil, par défaut.": "Deine Daten auf deinem Gerät, standardmäßig."
+  "Tes données sur ton appareil, par défaut.": "Deine Daten auf deinem Gerät, standardmäßig.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Über 50 Themes · 17 App-Icons"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -1881,7 +1883,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Sin publicidad, sin rastreo publicitario.",
   "Partage anonyme": "Uso compartido anónimo",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Los calendarios compartidos, las encuestas y las reservas pasan por un servidor seguro, sin identidad.",
-  "Tes données sur ton appareil, par défaut.": "Tus datos en tu dispositivo, por defecto."
+  "Tes données sur ton appareil, par défaut.": "Tus datos en tu dispositivo, por defecto.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Más de 50 temas · 17 iconos de app"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -2517,7 +2520,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "広告なし、広告目的の追跡もなし。",
   "Partage anonyme": "匿名で共有",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "共有カレンダー、投票、予約は、身元を明かさずに安全なサーバーを経由します。",
-  "Tes données sur ton appareil, par défaut.": "あなたのデータは、最初からあなたのデバイスに。"
+  "Tes données sur ton appareil, par défaut.": "あなたのデータは、最初からあなたのデバイスに。",
+  "Plus de 50 thèmes · 17 icônes d'app": "50種類以上のテーマ・17種類のアプリアイコン"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -3161,7 +3165,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "광고도, 광고 추적도 없어요.",
   "Partage anonyme": "익명 공유",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "공유 캘린더, 투표, 예약은 신원 정보 없이 안전한 서버를 거쳐요.",
-  "Tes données sur ton appareil, par défaut.": "내 데이터는 기본적으로 내 기기에."
+  "Tes données sur ton appareil, par défaut.": "내 데이터는 기본적으로 내 기기에.",
+  "Plus de 50 thèmes · 17 icônes d'app": "50가지 이상의 테마 · 17가지 앱 아이콘"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -3801,7 +3806,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "لا إعلانات، ولا تتبّع إعلاني.",
   "Partage anonyme": "مشاركة مجهولة",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "التقويمات المشتركة والاستطلاعات والحجوزات تمر عبر خادم آمن، دون هوية.",
-  "Tes données sur ton appareil, par défaut.": "بياناتك على جهازك، افتراضيًا."
+  "Tes données sur ton appareil, par défaut.": "بياناتك على جهازك، افتراضيًا.",
+  "Plus de 50 thèmes · 17 icônes d'app": "أكثر من 50 سمة · 17 أيقونة للتطبيق"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -4439,7 +4445,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Без рекламы и рекламной слежки.",
   "Partage anonyme": "Анонимный обмен",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Общие календари, опросы и бронирования проходят через защищённый сервер, без личных данных.",
-  "Tes données sur ton appareil, par défaut.": "Ваши данные на Вашем устройстве по умолчанию."
+  "Tes données sur ton appareil, par défaut.": "Ваши данные на Вашем устройстве по умолчанию.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Более 50 тем · 17 иконок приложения"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -5084,7 +5091,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "没有广告，也没有广告追踪。",
   "Partage anonyme": "匿名共享",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "共享日历、投票和预约通过安全的服务器传输，不涉及身份信息。",
-  "Tes données sur ton appareil, par défaut.": "你的数据默认保存在你的设备上。"
+  "Tes données sur ton appareil, par défaut.": "你的数据默认保存在你的设备上。",
+  "Plus de 50 thèmes · 17 icônes d'app": "50 多款主题 · 17 款应用图标"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -5774,7 +5782,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Niente pubblicità, nessun tracciamento pubblicitario.",
   "Partage anonyme": "Condivisione anonima",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Calendari condivisi, sondaggi e prenotazioni passano da un server sicuro, senza identità.",
-  "Tes données sur ton appareil, par défaut.": "I tuoi dati sul tuo dispositivo, per impostazione predefinita."
+  "Tes données sur ton appareil, par défaut.": "I tuoi dati sul tuo dispositivo, per impostazione predefinita.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Più di 50 temi · 17 icone dell'app"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -6424,7 +6433,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Sem publicidade, sem rastreamento publicitário.",
   "Partage anonyme": "Compartilhamento anônimo",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Calendários compartilhados, enquetes e reservas passam por um servidor seguro, sem identidade.",
-  "Tes données sur ton appareil, par défaut.": "Seus dados no seu aparelho, por padrão."
+  "Tes données sur ton appareil, par défaut.": "Seus dados no seu aparelho, por padrão.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Mais de 50 temas · 17 ícones do app"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -7074,7 +7084,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Sem publicidade, sem rastreamento publicitário.",
   "Partage anonyme": "Partilha anónima",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Calendários partilhados, sondagens e reservas passam por um servidor seguro, sem identidade.",
-  "Tes données sur ton appareil, par défaut.": "Os teus dados no teu dispositivo, por predefinição."
+  "Tes données sur ton appareil, par défaut.": "Os teus dados no teu dispositivo, por predefinição.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Mais de 50 temas · 17 ícones da app"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -7724,7 +7735,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Reklam yok, reklam amaçlı izleme yok.",
   "Partage anonyme": "Anonim paylaşım",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Paylaşılan takvimler, anketler ve rezervasyonlar kimlik olmadan güvenli bir sunucudan geçer.",
-  "Tes données sur ton appareil, par défaut.": "Verilerin varsayılan olarak cihazında."
+  "Tes données sur ton appareil, par défaut.": "Verilerin varsayılan olarak cihazında.",
+  "Plus de 50 thèmes · 17 icônes d'app": "50'den fazla tema · 17 uygulama simgesi"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -8374,7 +8386,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Χωρίς διαφημίσεις, χωρίς διαφημιστική παρακολούθηση.",
   "Partage anonyme": "Ανώνυμη κοινή χρήση",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Κοινόχρηστα ημερολόγια, ψηφοφορίες και κρατήσεις περνούν από ασφαλή διακομιστή, χωρίς ταυτότητα.",
-  "Tes données sur ton appareil, par défaut.": "Τα δεδομένα σου στη συσκευή σου, από προεπιλογή."
+  "Tes données sur ton appareil, par défaut.": "Τα δεδομένα σου στη συσκευή σου, από προεπιλογή.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Πάνω από 50 θέματα · 17 εικονίδια εφαρμογής"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -9024,7 +9037,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Không quảng cáo, không theo dõi quảng cáo.",
   "Partage anonyme": "Chia sẻ ẩn danh",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Lịch chia sẻ, bình chọn và lượt đặt lịch đi qua một máy chủ bảo mật, không kèm danh tính.",
-  "Tes données sur ton appareil, par défaut.": "Dữ liệu của bạn ở trên thiết bị của bạn, theo mặc định."
+  "Tes données sur ton appareil, par défaut.": "Dữ liệu của bạn ở trên thiết bị của bạn, theo mặc định.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Hơn 50 chủ đề · 17 biểu tượng ứng dụng"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -9674,7 +9688,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Ingen reklamer, ingen annoncesporing.",
   "Partage anonyme": "Anonym deling",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Delte kalendere, afstemninger og bookinger går gennem en sikker server, uden identitet.",
-  "Tes données sur ton appareil, par défaut.": "Dine data på din enhed, som standard."
+  "Tes données sur ton appareil, par défaut.": "Dine data på din enhed, som standard.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Over 50 temaer · 17 appikoner"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -10324,7 +10339,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Geen advertenties, geen advertentietracking.",
   "Partage anonyme": "Anoniem delen",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Gedeelde agenda's, polls en boekingen lopen via een beveiligde server, zonder identiteit.",
-  "Tes données sur ton appareil, par défaut.": "Je gegevens op je apparaat, standaard."
+  "Tes données sur ton appareil, par défaut.": "Je gegevens op je apparaat, standaard.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Meer dan 50 thema's · 17 app-iconen"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -10974,7 +10990,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Ei mainoksia, ei mainosjäljitystä.",
   "Partage anonyme": "Anonyymi jakaminen",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Jaetut kalenterit, kyselyt ja varaukset kulkevat suojatun palvelimen kautta ilman henkilöllisyyttä.",
-  "Tes données sur ton appareil, par défaut.": "Tietosi laitteellasi oletuksena."
+  "Tes données sur ton appareil, par défaut.": "Tietosi laitteellasi oletuksena.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Yli 50 teemaa · 17 sovelluskuvaketta"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -11624,7 +11641,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "בלי פרסומות, בלי מעקב פרסומי.",
   "Partage anonyme": "שיתוף אנונימי",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "יומנים משותפים, סקרים והזמנות עוברים דרך שרת מאובטח, בלי זהות.",
-  "Tes données sur ton appareil, par défaut.": "הנתונים שלך במכשיר שלך, כברירת מחדל."
+  "Tes données sur ton appareil, par défaut.": "הנתונים שלך במכשיר שלך, כברירת מחדל.",
+  "Plus de 50 thèmes · 17 icônes d'app": "מעל 50 ערכות נושא · 17 אייקונים לאפליקציה"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -12274,7 +12292,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "न विज्ञापन, न विज्ञापन ट्रैकिंग।",
   "Partage anonyme": "गुमनाम शेयरिंग",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "साझा कैलेंडर, पोल और बुकिंग एक सुरक्षित सर्वर से होकर जाते हैं, बिना पहचान के।",
-  "Tes données sur ton appareil, par défaut.": "आपका डेटा, डिफ़ॉल्ट रूप से आपके डिवाइस पर।"
+  "Tes données sur ton appareil, par défaut.": "आपका डेटा, डिफ़ॉल्ट रूप से आपके डिवाइस पर।",
+  "Plus de 50 thèmes · 17 icônes d'app": "50 से ज़्यादा थीम · 17 ऐप आइकन"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -12924,7 +12943,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Nincs reklám, nincs hirdetési célú követés.",
   "Partage anonyme": "Névtelen megosztás",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "A megosztott naptárak, szavazások és foglalások biztonságos szerveren mennek át, személyazonosság nélkül.",
-  "Tes données sur ton appareil, par défaut.": "Adataid alapból az eszközödön."
+  "Tes données sur ton appareil, par défaut.": "Adataid alapból az eszközödön.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Több mint 50 téma · 17 appikon"
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -13574,7 +13594,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Tanpa iklan, tanpa pelacakan iklan.",
   "Partage anonyme": "Berbagi anonim",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Kalender bersama, jajak pendapat, dan pemesanan lewat server yang aman, tanpa identitas.",
-  "Tes données sur ton appareil, par défaut.": "Datamu di perangkatmu, secara default."
+  "Tes données sur ton appareil, par défaut.": "Datamu di perangkatmu, secara default.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Lebih dari 50 tema · 17 ikon app"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -14224,7 +14245,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Tiada iklan, tiada penjejakan iklan.",
   "Partage anonyme": "Perkongsian tanpa nama",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Kalendar kongsi, undian dan tempahan melalui pelayan selamat, tanpa identiti.",
-  "Tes données sur ton appareil, par défaut.": "Data anda pada peranti anda, secara lalai."
+  "Tes données sur ton appareil, par défaut.": "Data anda pada peranti anda, secara lalai.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Lebih 50 tema · 17 ikon app"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -14874,7 +14896,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Ingen reklame, ingen annonsesporing.",
   "Partage anonyme": "Anonym deling",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Delte kalendere, avstemninger og bestillinger går via en sikker server, uten identitet.",
-  "Tes données sur ton appareil, par défaut.": "Dataene dine på enheten din, som standard."
+  "Tes données sur ton appareil, par défaut.": "Dataene dine på enheten din, som standard.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Over 50 temaer · 17 appikoner"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -15524,7 +15547,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Bez reklam i bez śledzenia reklamowego.",
   "Partage anonyme": "Anonimowe udostępnianie",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Wspólne kalendarze, ankiety i rezerwacje przechodzą przez bezpieczny serwer, bez danych osobowych.",
-  "Tes données sur ton appareil, par défaut.": "Twoje dane na Twoim urządzeniu, domyślnie."
+  "Tes données sur ton appareil, par défaut.": "Twoje dane na Twoim urządzeniu, domyślnie.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Ponad 50 motywów · 17 ikon aplikacji"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -16174,7 +16198,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Fără reclame, fără urmărire publicitară.",
   "Partage anonyme": "Partajare anonimă",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Calendarele partajate, sondajele și rezervările trec printr-un server securizat, fără identitate.",
-  "Tes données sur ton appareil, par défaut.": "Datele tale pe dispozitivul tău, implicit."
+  "Tes données sur ton appareil, par défaut.": "Datele tale pe dispozitivul tău, implicit.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Peste 50 de teme · 17 pictograme de aplicație"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -16824,7 +16849,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Žiadne reklamy, žiadne reklamné sledovanie.",
   "Partage anonyme": "Anonymné zdieľanie",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Zdieľané kalendáre, ankety a rezervácie idú cez zabezpečený server, bez identity.",
-  "Tes données sur ton appareil, par défaut.": "Tvoje dáta v tvojom zariadení, predvolene."
+  "Tes données sur ton appareil, par défaut.": "Tvoje dáta v tvojom zariadení, predvolene.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Viac ako 50 tém · 17 ikon appky"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -17474,7 +17500,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Ingen reklam, ingen annonsspårning.",
   "Partage anonyme": "Anonym delning",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Delade kalendrar, omröstningar och bokningar går via en säker server, utan identitet.",
-  "Tes données sur ton appareil, par défaut.": "Dina data på din enhet, som standard."
+  "Tes données sur ton appareil, par défaut.": "Dina data på din enhet, som standard.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Över 50 teman · 17 appikoner"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -18124,7 +18151,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "ไม่มีโฆษณา ไม่มีการติดตามเพื่อโฆษณา",
   "Partage anonyme": "การแชร์แบบไม่ระบุตัวตน",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "ปฏิทินที่แชร์ โพล และการจอง ผ่านเซิร์ฟเวอร์ที่ปลอดภัย โดยไม่ระบุตัวตน",
-  "Tes données sur ton appareil, par défaut.": "ข้อมูลของคุณอยู่บนอุปกรณ์ของคุณ โดยค่าเริ่มต้น"
+  "Tes données sur ton appareil, par défaut.": "ข้อมูลของคุณอยู่บนอุปกรณ์ของคุณ โดยค่าเริ่มต้น",
+  "Plus de 50 thèmes · 17 icônes d'app": "50+ ธีม · ไอคอนแอป 17 แบบ"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -18774,7 +18802,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Без реклами і рекламного стеження.",
   "Partage anonyme": "Анонімний обмін",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Спільні календарі, опитування і бронювання проходять через захищений сервер, без особистих даних.",
-  "Tes données sur ton appareil, par défaut.": "Твої дані на твоєму пристрої за замовчуванням."
+  "Tes données sur ton appareil, par défaut.": "Твої дані на твоєму пристрої за замовчуванням.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Понад 50 тем · 17 іконок застосунку"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -19424,7 +19453,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "沒有廣告，也沒有廣告追蹤。",
   "Partage anonyme": "匿名分享",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "共享行事曆、投票和預約都經由安全的伺服器傳送，不帶任何身分資訊。",
-  "Tes données sur ton appareil, par défaut.": "你的資料，預設就在你的裝置上。"
+  "Tes données sur ton appareil, par défaut.": "你的資料，預設就在你的裝置上。",
+  "Plus de 50 thèmes · 17 icônes d'app": "50 款以上主題 · 17 款 App 圖示"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -20074,7 +20104,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Sense publicitat, sense rastreig publicitari.",
   "Partage anonyme": "Compartició anònima",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Els calendaris compartits, les enquestes i les reserves passen per un servidor segur, sense identitat.",
-  "Tes données sur ton appareil, par défaut.": "Les teves dades al teu dispositiu, per defecte."
+  "Tes données sur ton appareil, par défaut.": "Les teves dades al teu dispositiu, per defecte.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Més de 50 temes · 17 icones d'app"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -20724,7 +20755,8 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Bez oglasa, bez oglašivačkog praćenja.",
   "Partage anonyme": "Anonimno dijeljenje",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Dijeljeni kalendari, ankete i rezervacije idu preko sigurnog poslužitelja, bez identiteta.",
-  "Tes données sur ton appareil, par défaut.": "Tvoji podaci na tvom uređaju, prema zadanim postavkama."
+  "Tes données sur ton appareil, par défaut.": "Tvoji podaci na tvom uređaju, prema zadanim postavkama.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Više od 50 tema · 17 ikona aplikacije"
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -21374,6 +21406,7 @@ window.PC_I18N = {
   "Pas de publicité, pas de suivi publicitaire.": "Žádné reklamy, žádné reklamní sledování.",
   "Partage anonyme": "Anonymní sdílení",
   "Calendriers partagés, sondages et réservations passent par un serveur sécurisé, sans identité.": "Sdílené kalendáře, ankety a rezervace jdou přes zabezpečený server, bez identity.",
-  "Tes données sur ton appareil, par défaut.": "Tvoje data ve tvém zařízení, ve výchozím nastavení."
+  "Tes données sur ton appareil, par défaut.": "Tvoje data ve tvém zařízení, ve výchozím nastavení.",
+  "Plus de 50 thèmes · 17 icônes d'app": "Přes 50 motivů · 17 ikon aplikace"
  }
 };
