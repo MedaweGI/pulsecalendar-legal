@@ -1300,6 +1300,11 @@
             mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center/contain no-repeat;
   }
   @media (max-width: 860px) { .families-grid { grid-template-columns: 1fr; } }
+  /* Lien vers la page « Toutes les fonctions » sous les trois familles (07/12/2026). */
+  .families-more { text-align: center; margin-top: 28px; }
+  .families-more a { color: var(--violet-400, #0071e3); font-size: 17px; font-weight: 500; text-decoration: none; }
+  .families-more a::after { content: " ›"; }
+  .families-more a:hover { text-decoration: underline; }
 
   /* ==========================================================================
      MODULES COMPLÉMENTAIRES (section #modules, 2.3.9).

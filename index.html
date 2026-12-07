@@ -149,20 +149,20 @@
      (ils partent tous ensemble), scripts bloquants ensuite. home.css garde sa place dans la
      cascade (après theme.css). -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="shared/i18n-boot.js?v=10" as="script">
+<link rel="preload" href="shared/i18n-boot.js?v=11" as="script">
 <link rel="stylesheet" href="shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="shared/effects.css?v=apple1"/>
 <link rel="stylesheet" href="shared/theme.css?v=apple2"/>
-<link rel="stylesheet" href="shared/home.css?v=apple9"/>
+<link rel="stylesheet" href="shared/home.css?v=apple10"/>
 
 <!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
-<script defer src="shared/i18n.js?v=apple8"></script>
+<script defer src="shared/i18n.js?v=apple9"></script>
 <script defer src="shared/screens-i18n.js?v=18"></script>
 
 <script src="shared/theme.js?v=light1"></script>
 <!-- data-hero : i18n-boot.js précharge tout de suite la capture du téléphone du haut, dans la
      langue du visiteur (sinon elle n'arrivait qu'après React). -->
-<script src="shared/i18n-boot.js?v=10" data-hero="month"></script>
+<script src="shared/i18n-boot.js?v=11" data-hero="month"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5"/>
@@ -411,39 +411,40 @@
       <div class="family-num">01</div>
       <h3>Voir clair</h3>
       <ul class="family-list">
-        <li>Vues jour, semaine, mois et année</li>
-        <li>Météo sur tes journées</li>
-        <li>Jours fériés et vacances scolaires</li>
-        <li>Heures de prière et Ramadan</li>
-        <li>Calendrier hégirien ou persan</li>
-        <li>Anniversaires</li>
-        <li>Widgets écran d'accueil et écran verrouillé</li>
+        <li>Voir le jour, la semaine, le mois, l'année</li>
+        <li>Connaître la météo de tes rendez-vous</li>
+        <li>Repérer les jours fériés et les vacances scolaires</li>
+        <li>Suivre les heures de prière et le Ramadan</li>
+        <li>Lire aussi le calendrier hégirien ou persan</li>
+        <li>Glisser ton agenda dans un widget</li>
       </ul>
     </div>
     <div class="family-card reveal">
       <div class="family-num">02</div>
       <h3>Rester concentré</h3>
       <ul class="family-list">
-        <li>Mode Focus</li>
-        <li>Pulse Score</li>
-        <li>Suivis et habitudes</li>
-        <li>Rappels</li>
-        <li>Journal</li>
+        <li>Te mettre au travail avec le mode Focus</li>
+        <li>Mesurer ta journée avec le Pulse Score</li>
+        <li>Tenir tes suivis et tes habitudes</li>
+        <li>Cocher tes rappels et leurs sous-tâches</li>
+        <li>Écrire ton journal, pour toi seul</li>
+        <li>Souhaiter les anniversaires à temps</li>
       </ul>
     </div>
     <div class="family-card reveal">
       <div class="family-num">03</div>
       <h3>Gagner du temps</h3>
       <ul class="family-list">
-        <li>Saisie en langage naturel</li>
-        <li>Scan photo pour créer un événement</li>
-        <li>Notes</li>
-        <li>Sondages de dispos</li>
-        <li>Page de réservation</li>
-        <li>Calcul des trajets</li>
+        <li>Créer un rendez-vous en une phrase</li>
+        <li>Photographier une convocation pour l'ajouter</li>
+        <li>Savoir quand partir, trajet compris</li>
+        <li>Prendre des notes à chaque rendez-vous</li>
+        <li>Proposer des créneaux par sondage</li>
+        <li>Partager ta page de réservation</li>
       </ul>
     </div>
   </div>
+  <p class="families-more reveal"><a href="features/">Voir les 112 fonctions</a></p>
 </section>
 
 <!-- ===== SCROLLYTELLING ===== -->
