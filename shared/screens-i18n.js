@@ -17,20 +17,30 @@
   var DV = 6;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
   var MACV = 8; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
   var DUOV = 3; // version de cache de duo-device (iPhone Duo déplié)
+  // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise garde V).
+  // Exemple : { brain: 16 } quand l'écran Brain des 25 langues aura été refait de jour.
+  var PV = {};
 
+  var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
   function curLang() {
     // Avant l'init de i18n.js, PCI18n.current vaut encore « fr » : la langue voulue
     // est déjà connue par i18n-boot.js.
-    if (window.PCI18n && window.PCI18n.current && (window.PCI18n.current !== "fr" || !window.PC_I18N_WANTED)) return window.PCI18n.current;
-    if (window.PC_I18N_WANTED) return window.PC_I18N_WANTED;
+    // Ce repli ne vaut que pendant le démarrage : une fois i18n.js arrivé à la langue voulue, on suit
+    // PCI18n.current (avant le 08/12/2026, repasser au français gardait les captures de la langue de départ).
+    var p = window.PCI18n, w = window.PC_I18N_WANTED;
+    if (p && p.current) {
+      if (!w || p.current !== "fr" || w === "fr") started = true;
+      if (started) return p.current;
+    }
+    if (w) return w;
     try { return localStorage.getItem("pc_lang") || "en"; } catch (e) { return "en"; }
   }
 
   // swap générique : list = NodeList d'<img>, re = regex capturant le <nom>, ver = version cache.
   // Une <img> sans src mais avec data-scr (vitrine des appareils de l'accueil, 01/12/2026) reçoit
   // directement l'image de la bonne langue : un seul téléchargement au lieu de deux.
-  function swapList(list, re, ver, lang, ext, langs) {
-    ext = ext || "webp"; langs = langs || LANGS;
+  function swapList(list, re, ver, lang, ext, langs, per) {
+    ext = ext || "webp"; langs = langs || LANGS; per = per || {};
     for (var i = 0; i < list.length; i++) {
       var img = list[i];
       var m = (img.getAttribute("src") || img.getAttribute("data-scr") || "").match(re);
@@ -38,7 +48,7 @@
       var name = m[1];
       var root = "/assets/screens/" + name + "." + ext + "?v=" + ver;
       var useLang = !!langs[lang] && img.getAttribute("data-scr-fb") !== "1";
-      var want = useLang ? ("/assets/screens/" + lang + "/" + name + "." + ext + "?v=" + ver) : root;
+      var want = useLang ? ("/assets/screens/" + lang + "/" + name + "." + ext + "?v=" + (per[name] || ver)) : root;
       if (useLang) {
         (function (im, rt) {                       // repli anglais une fois si la loc échoue
           im.onerror = function () {
@@ -57,7 +67,14 @@
     // directement la version de base pour ceux-ci (avant : quatre 404 puis repli, 01/12/2026).
     var devLang = lang === "en-US" ? "en" : lang;
     swapList(document.querySelectorAll("img.screen-photo"),
-             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg");
+             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg", LANGS, PV);
+    // Badge App Store : français pour le français, anglais pour toutes les autres langues
+    // (avant : script dans la page, bloqué par la politique de sécurité, le badge restait en français).
+    var badges = document.querySelectorAll("img.as-badge"), fr = lang.slice(0, 2) === "fr";
+    for (var b = 0; b < badges.length; b++) {
+      var bs = badges[b].getAttribute(fr ? "data-fr" : "data-en");
+      if (bs && badges[b].getAttribute("src") !== bs) badges[b].setAttribute("src", bs);
+    }
     swapList(document.querySelectorAll("img.dev-ipad, img.dev-iphone"),
              /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, devLang, "webp", DEV_LANGS);
     swapList(document.querySelectorAll("img.dev-mac"),                 // MacBook : WebP plein écran
@@ -70,7 +87,8 @@
   // télécharger la version anglaise puis la version localisée (24/11/2026).
   window.PCScreenSrc = function (name) {
     var lang = curLang();
-    return (LANGS[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + name + ".jpg?v=" + V;
+    return LANGS[lang] ? "/assets/screens/" + lang + "/" + name + ".jpg?v=" + (PV[name] || V)
+                       : "/assets/screens/" + name + ".jpg?v=" + V;
   };
 
   var lastLang = " ";
