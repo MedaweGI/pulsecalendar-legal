@@ -8,7 +8,7 @@
 - **Category:** Productivity
 - **Platforms:** iPhone · iPad · Mac · Apple Watch · iOS 16+ · macOS 13+ · watchOS 10+ · ready for iPhone Duo
 - **Apple technologies:** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Shortcuts, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
-- **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 16 add-on modules, included in Pulse Pro or sold one by one
+- **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 21 add-on modules, included in Pulse Pro or sold one by one
 - **Languages:** 34
 - **Latest version:** 2.3.14, December 2026
 - **App Store:** https://apps.apple.com/app/id6764295184
@@ -19,7 +19,7 @@
 Pulse Calendar is a calendar for iPhone, iPad, Mac and Apple Watch built around your appointments. It reads your booking, tells you when to leave and what to bring, and reminds you to book the next one. No account, no tracking: your events stay on your devices.
 
 ## Boilerplate (long)
-Pulse Calendar is built by a solo developer in France around one idea: never miss or forget an appointment. It reads your existing iCloud, Google and Outlook calendars. Share a booking confirmation, or a screenshot of it, and Pulse turns it into an event with the date, the place and what to bring. The day before, it lists your documents and your note from last time. On the day, it tells you when to leave by car, on foot or by transit, with a Live Activity on the Lock Screen. Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one. Pulse also puts the weather inside every day (WeatherKit), offers rebuilt reminders, habits and focus, and answers questions about your schedule with Apple's AI, on the iPhone or on Private Cloud Compute, with nothing kept. Sixteen add-on modules, from expense reports to a sports calendar, are included in Pulse Pro or sold one by one. Native on iPhone, iPad, Mac and Apple Watch, ready for iPhone Duo, in 34 languages.
+Pulse Calendar is built by a solo developer in France around one idea: never miss or forget an appointment. It reads your existing iCloud, Google and Outlook calendars. Share a booking confirmation, or a screenshot of it, and Pulse turns it into an event with the date, the place and what to bring. The day before, it lists your documents and your note from last time. On the day, it tells you when to leave by car, on foot or by transit, with a Live Activity on the Lock Screen. Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one. Pulse also puts the weather inside every day (WeatherKit), offers rebuilt reminders, habits and focus, and answers questions about your schedule with Apple's AI, on the iPhone or on Private Cloud Compute, with nothing kept. Twenty-one add-on modules, from expense reports to trips, are included in Pulse Pro or sold one by one. Native on iPhone, iPad, Mac and Apple Watch, ready for iPhone Duo, in 34 languages.
 
 ## Key features
 - **From a screenshot to an event:** share a booking confirmation and Pulse reads the date, the time, the place and what to bring.
@@ -29,7 +29,7 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **Weather in your calendar (WeatherKit):** each day's temperature and conditions, plus a nudge to move outdoor plans away from the rain.
 - **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders in every calendar view.
 - **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.
-- **16 add-on modules:** expense reports, sports calendar, collections, rounds and more.
+- **21 add-on modules:** expense reports, sports calendar, trips, health appointments, classroom and more.
 - **A real desk on iPad and Mac:** a Today screen that sums up your day, Organize in columns, panels you can close.
 - **Your country:** public holidays for 27 countries, school holidays for 20, your region's weekend, Hijri or Persian calendar, optional prayer times.
 - **Private by design:** events stay on the device, synced through the user's own iCloud. No account, no tracking, no ads.

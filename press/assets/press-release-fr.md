@@ -16,7 +16,7 @@ Elle s'ajoute à la 2.3.12, qui a apporté les notes de frais (photographie un t
 - Repère ce qui revient et te rappelle de reprendre rendez-vous.
 - Met la météo dans chaque journée (WeatherKit).
 - Répond à tes questions sur ton agenda avec l'IA d'Apple (Foundation Models, et Private Cloud Compute pour les demandes longues) : sans compte, et rien n'est conservé.
-- Propose 16 modules complémentaires, comme les notes de frais et le calendrier sportif, inclus dans Pulse Pro ou à l'unité.
+- Propose 21 modules complémentaires, comme les notes de frais et le calendrier sportif, inclus dans Pulse Pro ou à l'unité.
 
 ### À propos de Pulse Calendar
 Pulse Calendar est développé par Mehdi Salmi, développeur indépendant à Paris, et édité par PULSE. Il est natif sur iPhone, iPad, Mac et Apple Watch, prêt pour l'iPhone Duo, disponible en 34 langues, et construit de bout en bout sur les frameworks Apple : Foundation Models, WeatherKit, HealthKit, WidgetKit et Live Activities, App Intents, SwiftUI, Mac Catalyst et StoreKit 2.

@@ -16,7 +16,7 @@ It builds on 2.3.12, which brought expense reports (snap a receipt, export your 
 - Notices what comes back and reminds you to book the next appointment.
 - Puts the weather inside every day (WeatherKit).
 - Answers questions about your schedule with Apple's AI (Foundation Models, plus Private Cloud Compute for longer requests): no account, and nothing is kept.
-- Offers 16 add-on modules, such as expense reports and a sports calendar, included in Pulse Pro or sold one by one.
+- Offers 21 add-on modules, such as expense reports and a sports calendar, included in Pulse Pro or sold one by one.
 
 ### About Pulse Calendar
 Pulse Calendar is developed by Mehdi Salmi, a solo developer in Paris, and published by PULSE. It is native on iPhone, iPad, Mac and Apple Watch, ready for iPhone Duo, available in 34 languages, and built on Apple frameworks end to end: Foundation Models, WeatherKit, HealthKit, WidgetKit and Live Activities, App Intents, SwiftUI, Mac Catalyst and StoreKit 2.
