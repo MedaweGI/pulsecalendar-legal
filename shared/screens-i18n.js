@@ -6,7 +6,13 @@
    On DÉTECTE le changement par POLLING de PCI18n.current (fiable, quel que soit le
    déclencheur). CSP-safe (fichier externe). */
 (function () {
-  var LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1, "en-US":1 }; // langues avec jeu localisé (en-US = captures °F, repli racine)
+  // Langues qui ont leurs captures TÉLÉPHONE (en-US = captures °F). 08/12/2026 : 24 langues ajoutées,
+  // téléphone seulement ; pour elles les appareils (iPad, Mac, Duo, iPhone de la vitrine) restent en anglais.
+  var LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1, "en-US":1,
+                it:1, "pt-BR":1, "pt-PT":1, tr:1, el:1, vi:1, nl:1, pl:1, sv:1, da:1, nb:1, fi:1, cs:1, sk:1,
+                hu:1, ro:1, hr:1, uk:1, ca:1, he:1, hi:1, th:1, id:1, ms:1, "zh-Hant":1 };
+  // Langues qui ont aussi les images des APPAREILS (ipad-device, iphone-device, macbook-device, duo-device).
+  var DEV_LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1 };
   var V = 15;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
   var DV = 6;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
   var MACV = 8; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
@@ -23,15 +29,15 @@
   // swap générique : list = NodeList d'<img>, re = regex capturant le <nom>, ver = version cache.
   // Une <img> sans src mais avec data-scr (vitrine des appareils de l'accueil, 01/12/2026) reçoit
   // directement l'image de la bonne langue : un seul téléchargement au lieu de deux.
-  function swapList(list, re, ver, lang, ext) {
-    ext = ext || "webp";
+  function swapList(list, re, ver, lang, ext, langs) {
+    ext = ext || "webp"; langs = langs || LANGS;
     for (var i = 0; i < list.length; i++) {
       var img = list[i];
       var m = (img.getAttribute("src") || img.getAttribute("data-scr") || "").match(re);
       if (!m) continue;
       var name = m[1];
       var root = "/assets/screens/" + name + "." + ext + "?v=" + ver;
-      var useLang = !!LANGS[lang] && img.getAttribute("data-scr-fb") !== "1";
+      var useLang = !!langs[lang] && img.getAttribute("data-scr-fb") !== "1";
       var want = useLang ? ("/assets/screens/" + lang + "/" + name + "." + ext + "?v=" + ver) : root;
       if (useLang) {
         (function (im, rt) {                       // repli anglais une fois si la loc échoue
@@ -53,11 +59,11 @@
     swapList(document.querySelectorAll("img.screen-photo"),
              /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg");
     swapList(document.querySelectorAll("img.dev-ipad, img.dev-iphone"),
-             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, devLang);
+             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, devLang, "webp", DEV_LANGS);
     swapList(document.querySelectorAll("img.dev-mac"),                 // MacBook : WebP plein écran
-             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)\.(?:webp|png)/, MACV, devLang, "webp");
+             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)\.(?:webp|png)/, MACV, devLang, "webp", DEV_LANGS);
     swapList(document.querySelectorAll("img.dev-duo"),            // iPhone Duo (10/2026)
-             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)\.webp/, DUOV, devLang);
+             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)\.webp/, DUOV, devLang, "webp", DEV_LANGS);
   }
 
   // Chemin INITIAL d'une capture téléphone, déjà dans la langue du visiteur : évite de

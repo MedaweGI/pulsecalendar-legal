@@ -45,7 +45,9 @@
   try {
     var hero = document.currentScript && document.currentScript.getAttribute("data-hero");
     if (hero) {
-      var SCR = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
+      var SCR = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1,
+                  it: 1, "pt-BR": 1, "pt-PT": 1, tr: 1, el: 1, vi: 1, nl: 1, pl: 1, sv: 1, da: 1, nb: 1, fi: 1, cs: 1, sk: 1,
+                  hu: 1, ro: 1, hr: 1, uk: 1, ca: 1, he: 1, hi: 1, th: 1, id: 1, ms: 1, "zh-Hant": 1 };  // = LANGS de screens-i18n.js
       var pl = document.createElement("link");
       pl.rel = "preload";
       pl.as = "image";
