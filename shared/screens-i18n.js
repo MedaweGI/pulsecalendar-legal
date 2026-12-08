@@ -18,8 +18,8 @@
   var MACV = 8; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
   var DUOV = 3; // version de cache de duo-device (iPhone Duo déplié)
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise garde V).
-  // Exemple : { brain: 16 } quand l'écran Brain des 25 langues aura été refait de jour.
-  var PV = {};
+  // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
+  var PV = { brain: 16 };
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
   function curLang() {
