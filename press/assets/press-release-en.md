@@ -1,14 +1,14 @@
 # Press release
 
-## Pulse Calendar 2.3.14: your appointments, nothing forgotten
+## Pulse Calendar 2.3.15: your appointments, nothing forgotten
 
-**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.3.14 is available now on the App Store.
+**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.3.15 is available now on the App Store.
 
 The day before, Pulse gets you ready: a checklist of the documents to take and your note from last time, right on the appointment. On the day, it tells you when to leave, by car, on foot or by transit, with a Live Activity on the Lock Screen. Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one.
 
-Version 2.3.14 brings richer reminders: subtasks, My Day to gather what you want to do today, repeats like "3 months after completion", and "@Name" to link a reminder to a person. The Month view is easier to read, with one colored pill per appointment, and you can try a theme live on your real calendar before applying it. On iPad and Mac, your modules sit in the left sidebar and search understands "dentist March". Notes can be dictated, transcribed on your device.
+Version 2.3.15 adds Block my time slots: your work events show up as "Busy" in a calendar you share with your family, with no title or location, for the next 30 days, so they know when you're not free. An appointment can now be private, hidden in widgets, notifications and on your watch, or cancelled without being deleted, and Pulse can alert you 5 to 30 minutes before it's time to leave. A new Lock Screen widget shows this week and the next two, Siri learns "Postpone a task", "Block time" and "Plan my week", and the Pro theme Charcoal and White arrives with four new app icons. On iPad and Mac, Favorites arrive, the Month view shows one line per event, the Year view fills the window and working days are counted for you. Five new modules join: Trips, Health appointments (organisation only, no medical advice), Maintenance, Classroom and Documents, which is free. Public holidays now cover 39 countries.
 
-It builds on 2.3.12, which brought expense reports (snap a receipt, export your month as a PDF), a sports calendar that keeps your team's games up to date, and collections for subscriptions, warranties and documents, with every due date in your calendar.
+It builds on 2.3.14, which brought subtasks, My Day, repeats like "3 months after completion" and "@Name" to reminders, a more readable Month view and live theme previews.
 
 ### What Pulse does
 - Turns a booking confirmation or a screenshot into an event, with what to bring.

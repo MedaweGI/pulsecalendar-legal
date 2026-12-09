@@ -23,7 +23,7 @@ const SCROLLY_STEPS = [
     bullets: [
       "Cr\xE9ation en langage naturel (\xAB d\xE9jeuner avec Marc demain 13h \xBB)",
       "D\xE9tection auto des conflits",
-      "Jours f\xE9ri\xE9s de 27 pays, cong\xE9s scolaires de 20 pays",
+      "Jours f\xE9ri\xE9s de 39 pays, cong\xE9s scolaires de 20 pays",
       "Ne d\xE9place jamais tes matchs en direct ni ce que tu regardes \xE0 la t\xE9l\xE9"
     ],
     img: PCSrc("month")

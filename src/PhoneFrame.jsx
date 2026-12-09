@@ -32,7 +32,7 @@ const SCROLLY_STEPS = [
     bullets: [
       'Création en langage naturel (« déjeuner avec Marc demain 13h »)',
       'Détection auto des conflits',
-      'Jours fériés de 27 pays, congés scolaires de 20 pays',
+      'Jours fériés de 39 pays, congés scolaires de 20 pays',
       'Ne déplace jamais tes matchs en direct ni ce que tu regardes à la télé',
     ],
     img: '/assets/screens/month.jpg?v=15',

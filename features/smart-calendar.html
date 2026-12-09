@@ -36,7 +36,7 @@
      lecture s'arrête sur chaque script bloquant. Donc préchargements et feuilles de style
      d'abord, theme.js ensuite (seul script bloquant : il pose le thème avant l'affichage).
      Mêmes ?v= que l'accueil : fichiers déjà en cache quand on arrive de l'accueil.
-     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple2 (à
+     Capture du téléphone préchargée : même URL que PCSrc("month") de src/PhoneFrame.js?v=apple3 (à
      changer ensemble, ?v= compris), sinon elle serait téléchargée deux fois. -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/screens/month.jpg?v=15" as="image" fetchpriority="high">
@@ -162,7 +162,7 @@
         <span>« déjeuner Marc demain 13h »</span>
       </div>
       <div class="meta-row">
-        <strong>27 pays</strong>
+        <strong>39 pays</strong>
         <span>Jours fériés auto, vacances scolaires dans 20 pays</span>
       </div>
     </div>
@@ -199,7 +199,7 @@
 
   <section class="fp-block reveal">
     <h2>Jours fériés + vacances scolaires multi-pays</h2>
-    <p>PulseCalendar gère <strong>les jours fériés de 27 pays et les vacances scolaires de 20 pays</strong> nativement, dont la France (zones A, B, C). Active plusieurs pays à la fois — utile pour les familles internationales ou les freelances qui bossent avec des clients à l'étranger.</p>
+    <p>PulseCalendar gère <strong>les jours fériés de 39 pays et les vacances scolaires de 20 pays</strong> nativement, dont la France (zones A, B, C). Active plusieurs pays à la fois, utile pour les familles internationales ou les freelances qui bossent avec des clients à l'étranger.</p>
     <div class="fp-pills">
       <span class="fp-pill">🇫🇷 France (A/B/C)</span>
       <span class="fp-pill">🇨🇦 Canada</span>
@@ -304,7 +304,7 @@
 <script defer src="../shared/vendor/react-18.3.1.production.min.js"></script>
 <script defer src="../shared/vendor/react-dom-18.3.1.production.min.js"></script>
 <script defer src="../src/PulseLogo.js?v=apple1"></script>
-<script defer src="../src/PhoneFrame.js?v=apple2"></script>
+<script defer src="../src/PhoneFrame.js?v=apple3"></script>
 <script defer src="../src/Mount.js?v=6"></script>
 <script defer src="../shared/effects.js?v=apple1"></script>
 <script defer src="../shared/reveal.js"></script>

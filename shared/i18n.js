@@ -52,7 +52,7 @@
   // Un fichier par langue (shared/i18n/<langue>.js, généré par tools/split_i18n.py
   // depuis i18n-data.js). i18n-boot.js lance déjà celui du visiteur ; ici on attend
   // qu'il soit là, ou on le charge au changement de langue.
-  var DICT_V = "15";
+  var DICT_V = "16";
   var DICT_BASE = (function () {
     try { var s = document.currentScript && document.currentScript.src; if (s) return s.replace(/i18n\.js(\?.*)?$/, "i18n/"); } catch (e) {}
     return "shared/i18n/";

@@ -126,11 +126,12 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"Is PulseCalendar a good Apple Calendar alternative?","acceptedAnswer":{"@type":"Answer","text":"Yes. PulseCalendar reads your existing iCloud, Google, Outlook and Exchange calendars and adds on-device planning, focus modes, holiday optimization and more than 60+ themes. It's designed to be the best calendar app for iPhone users who outgrew Apple Calendar."}},
+    {"@type":"Question","name":"Is PulseCalendar a good Apple Calendar alternative?","acceptedAnswer":{"@type":"Answer","text":"Yes. PulseCalendar reads your existing iCloud, Google, Outlook and Exchange calendars and adds on-device planning, focus modes, holiday optimization and more than 50 themes. It's designed to be the best calendar app for iPhone users who outgrew Apple Calendar."}},
     {"@type":"Question","name":"Can I talk to my calendar in PulseCalendar?","acceptedAnswer":{"@type":"Answer","text":"Yes. Type what you want — \"find me 2h for the gym this week\", \"move my meeting to Thursday\", \"recap my week\" — and Pulse understands, proposes options, you confirm. What you ask it is processed on your iPhone."}},
+    {"@type":"Question","name":"Can my family see when I'm busy at work?","acceptedAnswer":{"@type":"Answer","text":"Yes, with Block my time slots, which is free. Your work events, for example from a work Google calendar, are copied as \"Busy\" into a calendar you share with your family, with no title, location or notes, for the next 30 days. They follow when you move or cancel them."}},
     {"@type":"Question","name":"Does PulseCalendar use intelligence? Is it private?","acceptedAnswer":{"@type":"Answer","text":"Pulse Brain runs on your iPhone and most Ask Pulse requests are handled on device. Longer ones can use Apple's Private Cloud Compute, which keeps nothing, and nothing is ever sent to a third-party AI. Where your data lives depends on the feature: your linked calendar accounts, your device, or your private iCloud. No ads, no ad-tracking, no training on your data. Optional features like calendar sharing and booking use a secure Firebase server."}},
     {"@type":"Question","name":"Is PulseCalendar good for ADHD?","acceptedAnswer":{"@type":"Answer","text":"PulseCalendar is built as an ADHD calendar app: 3-priorities focus, Eat-the-Frog mode, a recovery mode that simplifies a tough day, gentle visual cues and streaks. It replaces rigid time-blocking with a flexible focus planner for iOS."}},
-    {"@type":"Question","name":"Does it support school holidays automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public holidays for 27 countries and school holidays for 20 countries are auto-loaded, including France with zones A, B, C. The Bridge Planner shows the best public-holiday bridges for each country to maximize time off."}},
+    {"@type":"Question","name":"Does it support school holidays automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public holidays for 39 countries and school holidays for 20 countries are auto-loaded, including France with zones A, B, C. The Bridge Planner shows the best public-holiday bridges for each country to maximize time off."}},
     {"@type":"Question","name":"Is PulseCalendar a good calendar app for students?","acceptedAnswer":{"@type":"Answer","text":"Yes. It's the calendar app for students that handles assignments, exams, school holidays, group plans and ADHD-friendly focus modes — with a free plan and student-friendly pricing."}},
     {"@type":"Question","name":"Which countries support PulseCalendar?","acceptedAnswer":{"@type":"Answer","text":"PulseCalendar is available in 175 countries on the App Store worldwide. The app interface is localized in 34 languages including French, English, Spanish, German, Italian, Portuguese, Dutch, Polish, Japanese, Korean, Chinese, Arabic, Hebrew, Hindi and Thai, and the smart calendar engine works in every supported region."}},
     {"@type":"Question","name":"What is the best alternative to Fantastical?","acceptedAnswer":{"@type":"Answer","text":"PulseCalendar costs about half as much as Fantastical per year (29.99 euros versus 56.99 dollars) and also offers a one-time lifetime purchase, which Fantastical does not. Both apps read the same iCloud, Google and Outlook accounts, so there is nothing to migrate."}},
@@ -149,20 +150,20 @@
      (ils partent tous ensemble), scripts bloquants ensuite. home.css garde sa place dans la
      cascade (après theme.css). -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="shared/i18n-boot.js?v=15" as="script">
+<link rel="preload" href="shared/i18n-boot.js?v=16" as="script">
 <link rel="stylesheet" href="shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="shared/effects.css?v=apple1"/>
 <link rel="stylesheet" href="shared/theme.css?v=apple2"/>
 <link rel="stylesheet" href="shared/home.css?v=apple10"/>
 
 <!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
-<script defer src="shared/i18n.js?v=apple12"></script>
+<script defer src="shared/i18n.js?v=apple13"></script>
 <script defer src="shared/screens-i18n.js?v=21"></script>
 
 <script src="shared/theme.js?v=light1"></script>
 <!-- data-hero : i18n-boot.js précharge tout de suite la capture du téléphone du haut, dans la
      langue du visiteur (sinon elle n'arrivait qu'après React). -->
-<script src="shared/i18n-boot.js?v=15" data-hero="month"></script>
+<script src="shared/i18n-boot.js?v=16" data-hero="month"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5"/>
@@ -444,7 +445,7 @@
       </ul>
     </div>
   </div>
-  <p class="families-more reveal"><a href="features/">Voir les 117 fonctions</a></p>
+  <p class="families-more reveal"><a href="features/">Voir les 133 fonctions</a></p>
 </section>
 
 <!-- ===== SCROLLYTELLING ===== -->
@@ -472,7 +473,7 @@
 <!-- ===== THEMES ===== -->
 <section class="block" id="themes">
   <div class="reveal">
-    <span class="section-eyebrow">Plus de 50 thèmes · 17 icônes d'app</span>
+    <span class="section-eyebrow">Plus de 50 thèmes · 21 icônes d'app</span>
     <h2 class="section-title">Choisis l'ambiance qui te <span class="gradient">ressemble.</span></h2>
     <p class="section-sub">Noir Absolu, Blanc Absolu, Onyx, Aurora, Saphir, Tropical Mango, Caraïbe, Crépuscule, Miami… L'app s'adapte au mode système et change de tête quand tu veux.</p>
   </div>
@@ -790,6 +791,10 @@
       <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui. PulseCalendar lit tes calendriers iCloud, Google, Outlook et Exchange existants et y ajoute une intelligence qui tourne sur l'iPhone, des modes focus contre la procrastination, l'optimisation des congés et plus de 50 thèmes.</p>
     </details>
     <details style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px;">
+      <summary style="font-size: 17px; font-weight: 600; cursor: pointer; list-style: none;">Ma famille peut-elle voir quand je suis pris au travail ?</summary>
+      <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui, avec Bloquer mes créneaux, gratuit. Tes rendez-vous pro, par exemple ceux d'un agenda Google du travail, sont recopiés en « Occupé » dans un calendrier que tu partages avec tes proches, sans titre, lieu ni notes, sur les 30 prochains jours. Ils suivent si tu les déplaces ou les annules.</p>
+    </details>
+    <details style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px;">
       <summary style="font-size: 17px; font-weight: 600; cursor: pointer; list-style: none;">Comment fonctionne le coach intelligent ? Mes données sont-elles privées ?</summary>
       <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Pulse Brain, le coach intelligent, tourne en local sur ton iPhone. Pas de pub, pas de tracking publicitaire, aucun entraînement sur tes données. Le partage de calendriers et les réservations (optionnels) passent par un serveur Firebase sécurisé.</p>
     </details>
@@ -799,7 +804,7 @@
     </details>
     <details style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px;">
       <summary style="font-size: 17px; font-weight: 600; cursor: pointer; list-style: none;">Les vacances scolaires et jours fériés sont-ils gérés automatiquement ?</summary>
-      <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui. Les jours fériés de 27 pays et les vacances scolaires de 20 pays se chargent tout seuls, dont les zones A, B et C pour la France. Pulse repère aussi les meilleurs ponts de chaque pays pour profiter au mieux de tes jours de congé.</p>
+      <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui. Les jours fériés de 39 pays et les vacances scolaires de 20 pays se chargent tout seuls, dont les zones A, B et C pour la France. Pulse repère aussi les meilleurs ponts de chaque pays pour profiter au mieux de tes jours de congé.</p>
     </details>
     <details style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px;">
       <summary style="font-size: 17px; font-weight: 600; cursor: pointer; list-style: none;">Est-ce un bon agenda pour les étudiants ?</summary>
@@ -921,7 +926,7 @@
 <script defer src="shared/vendor/react-dom-18.3.1.production.min.js"></script>
 
 <script defer src="src/PulseLogo.js?v=apple1"></script>
-<script defer src="src/PhoneFrame.js?v=apple2"></script>
+<script defer src="src/PhoneFrame.js?v=apple3"></script>
 <script defer src="src/Themes.js?v=5"></script>
 <script defer src="src/Mount.js?v=6"></script>
 

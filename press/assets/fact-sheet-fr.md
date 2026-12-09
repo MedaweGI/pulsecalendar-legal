@@ -10,7 +10,7 @@
 - **Technologies Apple :** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Raccourcis, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Prix :** Gratuit · Pulse Pro 4,99 €/mois ou 29,99 €/an, ou 44,99 € une fois pour toutes · essai gratuit de 7 jours · Partage familial inclus · 21 modules complémentaires, inclus dans Pulse Pro ou à l'unité
 - **Langues :** 34
-- **Dernière version :** 2.3.14, décembre 2026
+- **Dernière version :** 2.3.15, décembre 2026
 - **App Store :** https://apps.apple.com/app/id6764295184
 - **Site :** https://pulsecalendar.app
 - **Contact presse :** contact@pulsecalendar.app
@@ -30,8 +30,9 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 - **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels dans toutes les vues.
 - **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
 - **21 modules complémentaires :** notes de frais, calendrier sportif, voyages, rendez-vous santé, classe et d'autres.
+- **Bloquer mes créneaux :** tes rendez-vous pro apparaissent en « Occupé » dans un calendrier partagé avec tes proches, sans titre ni lieu, sur les 30 prochains jours.
 - **Un vrai bureau sur iPad et Mac :** un écran Aujourd'hui qui résume ta journée, Organiser en colonnes, des panneaux qui se referment.
-- **Ton pays :** jours fériés de 27 pays, vacances scolaires de 20, week-end de ta région, calendrier hégirien ou persan, heures de prière en option.
+- **Ton pays :** jours fériés de 39 pays, vacances scolaires de 20, week-end de ta région, calendrier hégirien ou persan, heures de prière en option.
 - **Privé par conception :** les événements restent sur l'appareil, synchronisés via l'iCloud de l'utilisateur. Sans compte, zéro pistage, zéro pub.
 
 ## Contenu du kit

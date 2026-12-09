@@ -10,7 +10,7 @@
 - **Apple technologies:** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Shortcuts, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 21 add-on modules, included in Pulse Pro or sold one by one
 - **Languages:** 34
-- **Latest version:** 2.3.14, December 2026
+- **Latest version:** 2.3.15, December 2026
 - **App Store:** https://apps.apple.com/app/id6764295184
 - **Website:** https://pulsecalendar.app
 - **Press contact:** contact@pulsecalendar.app
@@ -30,8 +30,9 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders in every calendar view.
 - **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.
 - **21 add-on modules:** expense reports, sports calendar, trips, health appointments, classroom and more.
+- **Block my time slots:** your work events show up as “Busy” in a calendar shared with your family, with no title or location, for the next 30 days.
 - **A real desk on iPad and Mac:** a Today screen that sums up your day, Organize in columns, panels you can close.
-- **Your country:** public holidays for 27 countries, school holidays for 20, your region's weekend, Hijri or Persian calendar, optional prayer times.
+- **Your country:** public holidays for 39 countries, school holidays for 20, your region's weekend, Hijri or Persian calendar, optional prayer times.
 - **Private by design:** events stay on the device, synced through the user's own iCloud. No account, no tracking, no ads.
 
 ## Assets in this kit
