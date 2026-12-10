@@ -132,7 +132,7 @@
     {"@type":"Question","name":"Is Pulse Calendar a good calendar app for students?","acceptedAnswer":{"@type":"Answer","text":"Yes. It's the calendar app for students that handles assignments, exams, school holidays, group plans and ADHD-friendly focus modes — with a free plan and student-friendly pricing."}},
     {"@type":"Question","name":"Which countries support Pulse Calendar?","acceptedAnswer":{"@type":"Answer","text":"Pulse Calendar is available in 175 countries on the App Store worldwide. The app interface is localized in 34 languages including French, English, Spanish, German, Italian, Portuguese, Dutch, Polish, Japanese, Korean, Chinese, Arabic, Hebrew, Hindi and Thai, and the smart calendar engine works in every supported region."}},
     {"@type":"Question","name":"What is the best alternative to Fantastical?","acceptedAnswer":{"@type":"Answer","text":"Pulse Calendar costs about half as much as Fantastical per year (29.99 euros versus 56.99 dollars) and also offers a one-time lifetime purchase, which Fantastical does not. Both apps read the same iCloud, Google and Outlook accounts, so there is nothing to migrate."}},
-    {"@type":"Question","name":"Can Pulse Calendar replace Google Calendar on iPhone and Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pulse Calendar reads and edits your Google Calendar account natively: Google stays the sync engine, and Pulse Calendar provides the app on iPhone, iPad, Mac and Apple Watch. Google offers neither a native Mac app nor an Apple Watch app."}}
+    {"@type":"Question","name":"Can Pulse Calendar replace Google Calendar on iPhone and Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pulse Calendar reads and edits your Google Calendar account natively: Google stays the sync engine, and Pulse Calendar provides the app on iPhone, iPad, Mac and Apple Watch. Google offers no native Mac app."}}
   ]
 }
 </script>
@@ -147,20 +147,20 @@
      (ils partent tous ensemble), scripts bloquants ensuite. home.css garde sa place dans la
      cascade (après theme.css). -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="shared/i18n-boot.js?v=17" as="script">
+<link rel="preload" href="shared/i18n-boot.js?v=18" as="script">
 <link rel="stylesheet" href="shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="shared/effects.css?v=apple1"/>
 <link rel="stylesheet" href="shared/theme.css?v=apple2"/>
 <link rel="stylesheet" href="shared/home.css?v=apple10"/>
 
 <!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
-<script defer src="shared/i18n.js?v=apple14"></script>
+<script defer src="shared/i18n.js?v=apple15"></script>
 <script defer src="shared/screens-i18n.js?v=21"></script>
 
 <script src="shared/theme.js?v=light1"></script>
 <!-- data-hero : i18n-boot.js précharge tout de suite la capture du téléphone du haut, dans la
      langue du visiteur (sinon elle n'arrivait qu'après React). -->
-<script src="shared/i18n-boot.js?v=17" data-hero="month"></script>
+<script src="shared/i18n-boot.js?v=18" data-hero="month"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5"/>
@@ -817,7 +817,7 @@
     </details>
     <details style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px;">
       <summary style="font-size: 17px; font-weight: 600; cursor: pointer; list-style: none;">Pulse Calendar peut-il remplacer Google Agenda sur iPhone et Mac ?</summary>
-      <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui. Ton compte Google reste le moteur de synchronisation, et Pulse Calendar fournit l'app : iPhone, iPad, une vraie app Mac et une app Apple Watch, deux choses que Google Agenda n'a pas. <a href="compare/google-calendar.html">Voir le comparatif complet.</a></p>
+      <p style="color: var(--text-2); margin-top: 12px; line-height: 1.7;">Oui. Ton compte Google reste le moteur de synchronisation, et Pulse Calendar fournit l'app : iPhone, iPad, Apple Watch et une vraie app Mac, que Google Agenda n'a pas. <a href="compare/google-calendar.html">Voir le comparatif complet.</a></p>
     </details>
   </div>
 </section>
