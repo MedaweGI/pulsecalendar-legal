@@ -5,7 +5,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://pulsecalendar.app/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -19,11 +19,11 @@
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pulsecalendar.app/press/assets/pulsecalendar-iphone-ipad-mac-apple-watch.jpg</image:loc>
-      <image:title>PulseCalendar on iPhone, iPad, Mac and Apple Watch</image:title>
+      <image:title>Pulse Calendar on iPhone, iPad, Mac and Apple Watch</image:title>
     </image:image>
     <image:image>
       <image:loc>https://pulsecalendar.app/press/assets/pulsecalendar-iphone-ipad-mac-apple-watch-fr.jpg</image:loc>
-      <image:title>PulseCalendar sur iPhone, iPad, Mac et Apple Watch</image:title>
+      <image:title>Pulse Calendar sur iPhone, iPad, Mac et Apple Watch</image:title>
     </image:image>
   </url>
 
@@ -48,4 +48,10 @@
   <url><loc>https://pulsecalendar.app/terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://pulsecalendar.app/support/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 
+  <url>
+    <loc>https://pulsecalendar.app/family/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

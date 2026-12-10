@@ -1,4 +1,4 @@
-// PulseCalendar logo — uses the official PNG v3 (detoured, transparent bg).
+// Pulse Calendar logo — uses the official PNG v3 (detoured, transparent bg).
 // User feedback : "il faur revoir l'icone… mettre celle la mais bien
 // integré sans carré autour bien découpé et en plus gros". Le PNG v3
 // est issu du banner officiel via rembg (background AI removal), donc
@@ -17,7 +17,7 @@ function PulseLogo({
   const aspect = 1; // 02/12/2026 : vraie icône App Store, carrée (coins arrondis façon iPhone)
   return /*#__PURE__*/React.createElement("img", {
     src: src,
-    alt: "PulseCalendar",
+    alt: "Pulse Calendar",
     style: {
       width: size * aspect,
       height: size,

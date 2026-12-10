@@ -12,14 +12,14 @@ function PhoneFrame({ children }) {
 // fetchpriority \u00ab high \u00bb (01/12/2026) : c'est la plus grande image du haut de page. M\u00eame URL
 // que le pr\u00e9chargement lanc\u00e9 par i18n-boot.js (data-hero="month"), donc d\u00e9j\u00e0 en route.
 function HeroPhone() {
-  return /* @__PURE__ */ React.createElement(PhoneFrame, null, /* @__PURE__ */ React.createElement("img", { className: "screen-photo", src: PCSrc("month"), alt: "PulseCalendar \u2014 vue Mois en Liquid Glass", fetchpriority: "high" }));
+  return /* @__PURE__ */ React.createElement(PhoneFrame, null, /* @__PURE__ */ React.createElement("img", { className: "screen-photo", src: PCSrc("month"), alt: "Pulse Calendar \u2014 vue Mois en Liquid Glass", fetchpriority: "high" }));
 }
 const SCROLLY_STEPS = [
   {
     num: "01",
     eyebrow: "Calendrier \xB7 iOS 26",
     title: "Tous tes calendriers, repens\xE9s en Liquid Glass.",
-    desc: "Connecte iCloud, Google, Outlook, Exchange et CalDAV. PulseCalendar fusionne tout dans 6 vues fluides \u2014 Jour, 3 jours, Semaine, Mois, Ann\xE9e, Liste \u2014 habill\xE9es du nouveau design Liquid Glass d'iOS 26.",
+    desc: "Connecte iCloud, Google, Outlook, Exchange et CalDAV. Pulse Calendar fusionne tout dans 6 vues fluides \u2014 Jour, 3 jours, Semaine, Mois, Ann\xE9e, Liste \u2014 habill\xE9es du nouveau design Liquid Glass d'iOS 26.",
     bullets: [
       "Cr\xE9ation en langage naturel (\xAB d\xE9jeuner avec Marc demain 13h \xBB)",
       "D\xE9tection auto des conflits",

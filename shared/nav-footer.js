@@ -1,4 +1,4 @@
-// Shared nav + footer injector for PulseCalendar SEO sub-pages
+// Shared nav + footer injector for Pulse Calendar SEO sub-pages
 (function () {
   const path = window.location.pathname;
   const segs = path.split('/').filter(Boolean);
@@ -19,7 +19,7 @@
   <div class="nav-inner">
     <a href="${home}index.html" class="nav-brand">
       <img src="${home}assets/pulse-app-icon-v3.png" alt="" style="width:28px;height:28px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 12px rgba(134,134,139,0.3))">
-      <span>PulseCalendar</span>
+      <span>Pulse Calendar</span>
     </a>
     <div class="nav-links">
       <a href="${home}index.html#features">Fonctionnalités</a>
@@ -38,7 +38,7 @@
     <div class="foot-brand">
       <a href="${home}index.html" class="nav-brand">
         <img src="${home}assets/pulse-app-icon-v3.png" alt="" style="width:28px;height:28px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 12px rgba(134,134,139,0.3))">
-        <span>PulseCalendar</span>
+        <span>Pulse Calendar</span>
       </a>
       <p>Smart calendar app et anti-procrastination coach pour iPhone, iPad, Mac et Apple Watch. Intelligence on-device.</p>
       <p style="margin-top:10px;font-size:12px;color:var(--text-3)">🇫🇷 🇨🇦 🇺🇸 🇬🇧 🇦🇺 🇪🇸 🇯🇵 🇩🇪 🇰🇷 🇸🇦 🇷🇺 🇨🇳 🇮🇹 🇧🇷 🇵🇹 🇳🇱 🇵🇱 🇸🇪 🇩🇰 🇳🇴 🇫🇮 🇨🇿 🇸🇰 🇭🇺 🇷🇴 🇭🇷 🇺🇦 🇬🇷 🇹🇷 🇮🇱 🇮🇳 🇹🇭 🇻🇳 🇮🇩 🇲🇾 🇹🇼 🇦🇩</p>
@@ -67,7 +67,7 @@
     </div>
   </div>
   <div class="foot-bottom">
-    <span>© 2026 PulseCalendar · pulsecalendar.app</span>
+    <span>© 2026 Pulse Calendar (PulseCalendar) · pulsecalendar.app</span>
     <span style="white-space:nowrap">Made with ♥ in France</span>
   </div>
 </footer>`;

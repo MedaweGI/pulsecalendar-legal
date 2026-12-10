@@ -1,6 +1,6 @@
-# PulseCalendar
+# Pulse Calendar
 
-> PulseCalendar is a smart calendar app for iPhone, iPad, Mac and Apple Watch made by PULSE (France). It reads existing iCloud, Google, Outlook, Exchange and CalDAV calendars and adds an on-device planning coach (Pulse Brain), an energy score, ADHD-friendly focus modes, school holidays for 20 countries with a public-holiday Bridge Planner, weather from Apple Weather, and dozens of themes. Free plan available; Pulse Pro costs 4.99 EUR/month or 29.99 EUR/year with a 7-day free trial, plus a one-time lifetime license. Available in 175 countries, interface localized in 34 languages. App Store: https://apps.apple.com/app/pulsecalendar/id6764295184
+> Pulse Calendar is a smart calendar app for iPhone, iPad, Mac and Apple Watch made by PULSE (France). It reads existing iCloud, Google, Outlook, Exchange and CalDAV calendars and adds an on-device planning coach (Pulse Brain), an energy score, ADHD-friendly focus modes, school holidays for 20 countries with a public-holiday Bridge Planner, weather from Apple Weather, and dozens of themes. Free plan available; Pulse Pro costs 4.99 EUR/month or 29.99 EUR/year with a 7-day free trial, plus a one-time lifetime license. Available in 175 countries, interface localized in 34 languages. App Store: https://apps.apple.com/app/pulsecalendar/id6764295184
 
 Key facts:
 - Platforms: iPhone (iOS 16+), iPad, Mac, Apple Watch. Widgets, lock screen widgets and Live Activities on iOS.
@@ -18,7 +18,7 @@ Site pages are written in French.
 
 ## App
 
-- [PulseCalendar on the App Store](https://apps.apple.com/app/pulsecalendar/id6764295184): download page, current pricing per country
+- [Pulse Calendar on the App Store](https://apps.apple.com/app/pulsecalendar/id6764295184): download page, current pricing per country
 - [Homepage](https://pulsecalendar.app/): overview, themes, pricing and FAQ
 - [All features](https://pulsecalendar.app/features/): the complete list of Pulse Calendar features (133), searchable, with what is free and what needs Pulse Pro
 
@@ -33,8 +33,8 @@ Site pages are written in French.
 
 ## Comparisons
 
-- [PulseCalendar vs Fantastical](https://pulsecalendar.app/compare/fantastical): pricing, platforms and feature comparison
-- [PulseCalendar vs Google Calendar](https://pulsecalendar.app/compare/google-calendar): using PulseCalendar as the iPhone and Mac app on top of a Google account
+- [Pulse Calendar vs Fantastical](https://pulsecalendar.app/compare/fantastical): pricing, platforms and feature comparison
+- [Pulse Calendar vs Google Calendar](https://pulsecalendar.app/compare/google-calendar): using Pulse Calendar as the iPhone and Mac app on top of a Google account
 
 ## Press and contact
 

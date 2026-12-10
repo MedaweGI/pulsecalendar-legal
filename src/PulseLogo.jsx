@@ -1,4 +1,4 @@
-// PulseCalendar logo — uses the official PNG v3 (detoured, transparent bg).
+// Pulse Calendar logo — uses the official PNG v3 (detoured, transparent bg).
 // User feedback : "il faur revoir l'icone… mettre celle la mais bien
 // integré sans carré autour bien découpé et en plus gros". Le PNG v3
 // est issu du banner officiel via rembg (background AI removal), donc
@@ -12,7 +12,7 @@ function PulseLogo({ size = 36, withGlow = false, withBadge = true }) {
   return (
     <img
       src={src}
-      alt="PulseCalendar"
+      alt="Pulse Calendar"
       style={{
         width: size * aspect,
         height: size,
