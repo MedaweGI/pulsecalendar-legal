@@ -10,7 +10,7 @@
 - **Technologies Apple :** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Raccourcis, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Prix :** Gratuit · Pulse Pro 4,99 €/mois ou 29,99 €/an, ou 44,99 € une fois pour toutes · essai gratuit de 7 jours · Partage familial inclus · 21 modules complémentaires, inclus dans Pulse Pro ou à l'unité
 - **Langues :** 34
-- **Dernière version :** 2.3.15, décembre 2026
+- **Dernière version :** 2.3.16, décembre 2026
 - **App Store :** https://apps.apple.com/app/id6764295184
 - **Site :** https://pulsecalendar.app
 - **Contact presse :** contact@pulsecalendar.app
@@ -24,9 +24,9 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 ## Fonctionnalités clés
 - **D'une capture à un rendez-vous :** partage une confirmation et Pulse lit la date, l'heure, le lieu et ce qu'il faut apporter.
 - **Savoir quoi apporter :** la veille, la liste de tes documents et ta note de la dernière fois.
-- **Partir à la bonne heure :** voiture, à pied ou transports, avec une activité en direct sur l'écran verrouillé.
+- **Partir à la bonne heure :** voiture, à pied ou transports, avec une activité en direct sur l'écran verrouillé qui montre ton avance ou ton retard.
 - **Ce qui revient :** Pulse repère les rendez-vous qui reviennent et te prévient quand il est temps de reprendre rendez-vous.
-- **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, avec un rappel pour décaler les sorties les jours de pluie.
+- **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, prévisions sur 10 jours, et un rappel pour décaler les sorties les jours de pluie.
 - **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels dans toutes les vues.
 - **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
 - **21 modules complémentaires :** notes de frais, calendrier sportif, voyages, rendez-vous santé, classe et d'autres.

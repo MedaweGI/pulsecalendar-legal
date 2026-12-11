@@ -10,7 +10,7 @@
 - **Apple technologies:** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Shortcuts, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 21 add-on modules, included in Pulse Pro or sold one by one
 - **Languages:** 34
-- **Latest version:** 2.3.15, December 2026
+- **Latest version:** 2.3.16, December 2026
 - **App Store:** https://apps.apple.com/app/id6764295184
 - **Website:** https://pulsecalendar.app
 - **Press contact:** contact@pulsecalendar.app
@@ -24,9 +24,9 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 ## Key features
 - **From a screenshot to an event:** share a booking confirmation and Pulse reads the date, the time, the place and what to bring.
 - **Know what to bring:** the day before, a checklist of your documents and your note from last time.
-- **Leave at the right time:** car, walking or transit, with a Live Activity on the Lock Screen.
+- **Leave at the right time:** car, walking or transit, with a Live Activity on the Lock Screen that shows whether you're early or late.
 - **What comes back:** Pulse spots recurring appointments and reminds you when it's time to book.
-- **Weather in your calendar (WeatherKit):** each day's temperature and conditions, plus a nudge to move outdoor plans away from the rain.
+- **Weather in your calendar (WeatherKit):** each day's temperature and conditions, a 10-day forecast, and a nudge to move outdoor plans away from the rain.
 - **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders in every calendar view.
 - **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.
 - **21 add-on modules:** expense reports, sports calendar, trips, health appointments, classroom and more.
