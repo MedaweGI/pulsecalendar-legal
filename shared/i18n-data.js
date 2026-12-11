@@ -728,7 +728,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "In Pulse Evolution, its two biggest reasons and its four real parts. Tap a day to see its details: appointments done or not, priorities, Focus sessions.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "On the Lock Screen, in the Dynamic Island and on the Directions screen: arrival time, early or late, and your path to the finish flag. It starts even when you're already running late.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icons to choose from, including Épure, Contraste, Pulse Week and Pulse Timeline. Each device keeps its own.",
-  "Voir les 141 fonctions": "See all 141 features"
+  "Voir les 141 fonctions": "See all 141 features",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "A score out of 100 for your day, in four parts: appointments done, priorities checked off, Focus sessions and tasks you don't put off."
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1458,7 +1459,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "In der Pulse-Entwicklung: die zwei wichtigsten Gründe und die vier echten Teile. Tippe auf einen Tag, um seine Details zu sehen: erledigte oder nicht erledigte Termine, Prioritäten, Fokus-Sitzungen.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Auf dem Sperrbildschirm, in der Dynamic Island und auf dem Navigationsbildschirm: Ankunftszeit, früher oder später, und dein Weg bis zur Zielflagge. Startet auch, wenn du schon zu spät dran bist.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 Symbole zur Auswahl, darunter Épure, Contraste, Pulse Week und Pulse Timeline. Jedes Gerät behält sein eigenes.",
-  "Voir les 141 fonctions": "Alle 141 Funktionen ansehen"
+  "Voir les 141 fonctions": "Alle 141 Funktionen ansehen",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Eine Punktzahl bis 100 für deinen Tag, in vier Teilen: erledigte Termine, abgehakte Prioritäten, Fokus-Sitzungen und Aufgaben, die du nicht verschiebst."
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2187,7 +2189,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "En Evolución Pulse, sus dos motivos principales y sus cuatro partes reales. Toca un día para ver su detalle: citas hechas o no, prioridades, sesiones Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "En la pantalla de bloqueo, en la Dynamic Island y en la pantalla Indicaciones: hora de llegada, adelanto o retraso, y el camino hasta la bandera de llegada. Se inicia incluso cuando ya vas tarde.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 iconos para elegir, entre ellos Épure, Contraste, Pulse Week y Pulse Timeline. Cada dispositivo conserva el suyo.",
-  "Voir les 141 fonctions": "Ver las 141 funciones"
+  "Voir les 141 fonctions": "Ver las 141 funciones",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 de tu día, en cuatro partes: citas hechas, prioridades marcadas, sesiones Focus y tareas que no aplazas."
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -2925,7 +2928,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Pulse 進化で、最も大きな2つの要因とスコアを構成する本当の4つの要素を表示。日をタップすると、完了した予定と未完了の予定、優先事項、Focusセッションの詳細が見られます。",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "ロック画面、Dynamic Island、経路画面に、到着時刻、早いか遅いか、ゴールの旗までの道のりを表示します。すでに遅れているときも始まります。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure、Contraste、Pulse Week、Pulse Timelineを含む21種類のアイコンから選べます。デバイスごとに別のアイコンを使えます。",
-  "Voir les 141 fonctions": "141の機能をすべて見る"
+  "Voir les 141 fonctions": "141の機能をすべて見る",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "1日を100点満点で採点。完了した予定、チェックした優先事項、Focusセッション、先延ばしにしないタスクの4つの要素でできています。"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -3670,7 +3674,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Pulse 변화에서 가장 큰 두 가지 원인과 점수를 이루는 실제 네 가지 요소를 보여 줘요. 날짜를 탭하면 완료했거나 못 한 일정, 우선순위, Focus 세션을 볼 수 있어요.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "잠금 화면, Dynamic Island, 경로 화면에 도착 시간, 이르거나 늦음, 도착 깃발까지의 경로를 보여 줘요. 이미 늦었을 때도 시작돼요.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure, Contraste, Pulse Week, Pulse Timeline을 포함해 21가지 아이콘 중에서 골라요. 기기마다 자기 아이콘을 따로 유지해요.",
-  "Voir les 141 fonctions": "141가지 기능 모두 보기"
+  "Voir les 141 fonctions": "141가지 기능 모두 보기",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "하루를 100점 만점으로 매겨요. 완료한 일정, 체크한 우선순위, Focus 세션, 미루지 않은 작업의 네 가지 요소로 이루어져요."
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -4410,7 +4415,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "في تطور Pulse، أكبر سببين وأجزاء النتيجة الأربعة الحقيقية. المس يومًا لترى تفاصيله: المواعيد المنجزة وغير المنجزة، والأولويات، وجلسات التركيز.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "على شاشة القفل وفي Dynamic Island وعلى شاشة الاتجاهات: وقت الوصول، مبكرًا أو متأخرًا، ومسارك حتى علم الوصول. يبدأ حتى عندما تكون متأخرًا بالفعل.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 أيقونة للاختيار، منها Épure وContraste وPulse Week وPulse Timeline. ولكل جهاز أيقونته.",
-  "Voir les 141 fonctions": "عرض الميزات الـ 141"
+  "Voir les 141 fonctions": "عرض الميزات الـ 141",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "علامة من 100 ليومك، من أربعة أجزاء: المواعيد المنجزة، والأولويات المحددة كمنجزة، وجلسات التركيز، والمهام التي لا تؤجلها."
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -5147,7 +5153,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "В Динамике Pulse: две главные причины и четыре настоящие части оценки. Коснитесь дня, чтобы увидеть подробности: выполненные и невыполненные встречи, приоритеты, сессии Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На экране блокировки, в Dynamic Island и на экране «Маршрут»: время прибытия, раньше или позже и путь до финишного флажка. Запускается, даже если Вы уже опаздываете.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 иконка на выбор, среди них Épure, Contraste, Pulse Week и Pulse Timeline. На каждом устройстве своя.",
-  "Voir les 141 fonctions": "Смотреть 141 функцию"
+  "Voir les 141 fonctions": "Смотреть 141 функцию",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оценка Вашего дня из 100, из четырёх частей: выполненные встречи, отмеченные приоритеты, сессии Focus и задачи, которые Вы не откладываете."
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -5892,7 +5899,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "在 Pulse 变化中查看两个最主要的原因和分数真正的四个部分。轻点某一天查看详情：完成与未完成的日程、优先事项、专注时段。",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "在锁定屏幕、Dynamic Island 和路线画面上显示到达时间、提前或迟到，以及通往终点旗帜的路线。即使已经迟到也会启动。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 款图标可选，包括 Épure、Contraste、Pulse Week 和 Pulse Timeline。每台设备各用各的。",
-  "Voir les 141 fonctions": "查看全部 141 项功能"
+  "Voir les 141 fonctions": "查看全部 141 项功能",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "按百分制为你的一天打分，分为四个部分：完成的日程、勾选的优先事项、专注时段，以及你没有推迟的任务。"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -6680,7 +6688,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "In Evoluzione Pulse, i suoi due motivi principali e le sue quattro vere parti. Tocca un giorno per vederne il dettaglio: appuntamenti fatti o no, priorità, sessioni Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Sulla schermata di blocco, nella Dynamic Island e nella schermata Indicazioni: ora di arrivo, anticipo o ritardo, e il percorso fino alla bandiera d'arrivo. Parte anche quando sei già in ritardo.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icone a scelta, tra cui Épure, Contraste, Pulse Week e Pulse Timeline. Ogni dispositivo tiene la sua.",
-  "Voir les 141 fonctions": "Vedi tutte le 141 funzioni"
+  "Voir les 141 fonctions": "Vedi tutte le 141 funzioni",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Un voto su 100 della tua giornata, in quattro parti: appuntamenti fatti, priorità spuntate, sessioni Focus e attività che non rimandi."
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -7428,7 +7437,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Na Evolução do Pulse, os dois maiores motivos e as quatro partes reais da pontuação. Toque em um dia para ver os detalhes: compromissos feitos ou não, prioridades, sessões Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na Tela Bloqueada, na Dynamic Island e na tela Direções: horário de chegada, adiantado ou atrasado, e o caminho até a bandeira de chegada. Começa mesmo quando você já está atrasado.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ícones para escolher, incluindo Épure, Contraste, Pulse Week e Pulse Timeline. Cada dispositivo mantém o seu.",
-  "Voir les 141 fonctions": "Ver os 141 recursos"
+  "Voir les 141 fonctions": "Ver os 141 recursos",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o seu dia, em quatro partes: compromissos feitos, prioridades marcadas, sessões Focus e tarefas que você não adia."
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -8176,7 +8186,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Na Evolução do Pulse, os dois maiores motivos e as quatro partes reais da pontuação. Toca num dia para veres o detalhe: compromissos feitos ou não, prioridades, sessões Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "No ecrã bloqueado, na Dynamic Island e no ecrã Direções: hora de chegada, adiantado ou atrasado, e o caminho até à bandeira de chegada. Começa mesmo quando já estás atrasado.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ícones à escolha, incluindo Épure, Contraste, Pulse Week e Pulse Timeline. Cada dispositivo fica com o seu.",
-  "Voir les 141 fonctions": "Ver as 141 funcionalidades"
+  "Voir les 141 fonctions": "Ver as 141 funcionalidades",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o teu dia, em quatro partes: compromissos feitos, prioridades assinaladas, sessões Focus e tarefas que não adias."
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -8924,7 +8935,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Pulse Evrimi'nde en büyük iki nedeni ve dört gerçek bölümü. Ayrıntılarını görmek için bir güne dokun: yapılan ya da yapılmayan randevular, öncelikler, Focus seansları.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Kilitli ekranda, Dynamic Island'da ve Yol Tarifi ekranında: varış saati, erken ya da geç ve varış bayrağına kadar yolun. Zaten geç kaldığında da başlar.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure, Contraste, Pulse Week ve Pulse Timeline dahil 21 simge arasından seç. Her cihaz kendi simgesini korur.",
-  "Voir les 141 fonctions": "141 özelliğin tümünü gör"
+  "Voir les 141 fonctions": "141 özelliğin tümünü gör",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Gününe 100 üzerinden bir puan, dört bölümde: yapılan randevular, işaretlenen öncelikler, Focus seansları ve ertelemediğin görevler."
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -9672,7 +9684,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Στην Εξέλιξη Pulse, οι δύο μεγαλύτεροι λόγοι και τα τέσσερα πραγματικά μέρη του. Πάτησε μια μέρα για να δεις τις λεπτομέρειές της: ραντεβού που έγιναν ή όχι, προτεραιότητες, συνεδρίες Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Στην οθόνη κλειδώματος, στο Dynamic Island και στην οθόνη Οδηγιών: ώρα άφιξης, νωρίς ή αργά, και η διαδρομή ως τη σημαία τερματισμού. Ξεκινά και όταν έχεις ήδη αργήσει.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 εικονίδια για να διαλέξεις, ανάμεσά τους Épure, Contraste, Pulse Week και Pulse Timeline. Κάθε συσκευή κρατά το δικό της.",
-  "Voir les 141 fonctions": "Δες και τις 141 λειτουργίες"
+  "Voir les 141 fonctions": "Δες και τις 141 λειτουργίες",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Βαθμός στα 100 για τη μέρα σου, σε τέσσερα μέρη: ραντεβού που έγιναν, προτεραιότητες που τσέκαρες, συνεδρίες Focus και εργασίες που δεν αναβάλλεις."
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -10420,7 +10433,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Trong Tiến hóa Pulse: hai lý do lớn nhất và bốn phần thực sự của điểm số. Chạm vào một ngày để xem chi tiết: lịch hẹn đã xong hay chưa, ưu tiên, phiên Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Trên màn hình khóa, trong Dynamic Island và trên màn hình Chỉ đường: giờ đến, sớm hay muộn, và quãng đường tới lá cờ đích. Bắt đầu cả khi bạn đã trễ.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 biểu tượng để chọn, gồm Épure, Contraste, Pulse Week và Pulse Timeline. Mỗi thiết bị giữ biểu tượng riêng.",
-  "Voir les 141 fonctions": "Xem tất cả 141 tính năng"
+  "Voir les 141 fonctions": "Xem tất cả 141 tính năng",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Điểm trên 100 cho ngày của bạn, gồm bốn phần: lịch hẹn đã xong, ưu tiên đã đánh dấu, phiên Focus và việc bạn không hoãn lại."
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -11168,7 +11182,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "I Pulse-udvikling: de to største årsager og scorens fire rigtige dele. Tryk på en dag for at se detaljerne: aftaler udført eller ej, prioriteter, Fokus-sessioner.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låseskærmen, i Dynamic Island og på skærmen Rutevejledning: ankomsttid, før eller forsinket, og vejen til målflaget. Den starter også, når du allerede er forsinket.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikoner at vælge imellem, blandt andet Épure, Contraste, Pulse Week og Pulse Timeline. Hver enhed beholder sit eget.",
-  "Voir les 141 fonctions": "Se alle 141 funktioner"
+  "Voir les 141 fonctions": "Se alle 141 funktioner",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En score ud af 100 for din dag, i fire dele: aftaler udført, prioriteter krydset af, Fokus-sessioner og opgaver, du ikke udskyder."
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -11916,7 +11931,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "In Pulse Evolution: de twee belangrijkste redenen en de vier echte delen. Tik op een dag om de details te zien: afspraken gedaan of niet, prioriteiten, Focus-sessies.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Op het toegangsscherm, in het Dynamic Island en op het Routebeschrijving-scherm: aankomsttijd, vroeg of laat, en je route tot de finishvlag. Start ook als je al te laat bent.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 symbolen om uit te kiezen, waaronder Épure, Contraste, Pulse Week en Pulse Timeline. Elk apparaat houdt zijn eigen symbool.",
-  "Voir les 141 fonctions": "Bekijk alle 141 functies"
+  "Voir les 141 fonctions": "Bekijk alle 141 functies",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Een score op 100 voor je dag, in vier delen: afspraken gedaan, prioriteiten afgevinkt, Focus-sessies en taken die je niet uitstelt."
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -12664,7 +12680,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Pulse-kehityksessä kaksi suurinta syytä ja pisteiden neljä todellista osaa. Napauta päivää nähdäksesi sen tiedot: tehdyt ja tekemättömät tapaamiset, prioriteetit, Focus-jaksot.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Lukitusnäytöllä, Dynamic Islandissa ja Reittiohjeet-näkymässä: saapumisaika, etuajassa tai myöhässä, ja reitti maalilippuun asti. Käynnistyy myös, kun olet jo myöhässä.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 kuvaketta valittavana, muun muassa Épure, Contraste, Pulse Week ja Pulse Timeline. Jokainen laite pitää omansa.",
-  "Voir les 141 fonctions": "Katso kaikki 141 toimintoa"
+  "Voir les 141 fonctions": "Katso kaikki 141 toimintoa",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Pisteet 100:sta päivällesi, neljässä osassa: tehdyt tapaamiset, kuitatut prioriteetit, Focus-jaksot ja tehtävät, joita et lykkää."
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -13412,7 +13429,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "ב״התפתחות Pulse״: שתי הסיבות הגדולות ביותר וארבעת החלקים האמיתיים של הציון. הקישו על יום כדי לראות את הפירוט שלו: פגישות שבוצעו או לא, עדיפויות, מפגשי Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "במסך הנעילה, ב־Dynamic Island ובמסך הוראות ההגעה: שעת הגעה, מוקדם או באיחור, והדרך עד דגל הסיום. מתחיל גם כשכבר מאחרים.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 סמלים לבחירה, ביניהם Épure, Contraste, Pulse Week ו־Pulse Timeline. כל מכשיר שומר על הסמל שלו.",
-  "Voir les 141 fonctions": "לכל 141 התכונות"
+  "Voir les 141 fonctions": "לכל 141 התכונות",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "ציון מתוך 100 ליום שלכם, בארבעה חלקים: פגישות שבוצעו, עדיפויות שסומנו, מפגשי Focus ומשימות שלא דוחים."
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -14160,7 +14178,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Pulse में बदलाव में उसके दो सबसे बड़े कारण और स्कोर के चार असली हिस्से। किसी दिन पर टैप करके उसका ब्योरा देखें: हुए या न हुए अपॉइंटमेंट, प्राथमिकताएँ, Focus सत्र।",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "लॉक स्क्रीन, Dynamic Island और दिशा-निर्देश स्क्रीन पर: पहुँचने का समय, जल्दी या देर, और मंज़िल के झंडे तक आपका रास्ता। आप पहले से देर से चल रहे हों तब भी शुरू होता है।",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 आइकन में से चुनें, जिनमें Épure, Contraste, Pulse Week और Pulse Timeline भी हैं। हर डिवाइस अपना आइकन रखता है।",
-  "Voir les 141 fonctions": "सभी 141 फ़ीचर देखें"
+  "Voir les 141 fonctions": "सभी 141 फ़ीचर देखें",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "आपके दिन का 100 में से एक स्कोर, चार हिस्सों में: पूरे हुए अपॉइंटमेंट, टिक की गई प्राथमिकताएँ, Focus सत्र और वे काम जिन्हें आप टालते नहीं।"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -14908,7 +14927,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "A Pulse alakulásában a két legfőbb ok és a pontszám négy valódi része. Koppints egy napra a részletekért: elvégzett és elmaradt találkozók, prioritások, Fókusz-munkamenetek.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "A zárolási képernyőn, a Dynamic Islandben és az Útvonalterv képernyőn: érkezési idő, korán vagy késve, és az út a célzászlóig. Akkor is elindul, ha már késésben vagy.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon közül választhatsz, köztük Épure, Contraste, Pulse Week és Pulse Timeline. Minden eszköz megtartja a sajátját.",
-  "Voir les 141 fonctions": "Mind a 141 funkció megtekintése"
+  "Voir les 141 fonctions": "Mind a 141 funkció megtekintése",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "100-as skálán mért pontszám a napodról, négy részből: elvégzett találkozók, kipipált prioritások, Fókusz-munkamenetek és feladatok, amelyeket nem halasztasz el."
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -15656,7 +15676,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Di Perkembangan Pulse: dua alasan terbesarnya dan empat bagian skor yang sebenarnya. Ketuk sebuah hari untuk melihat detailnya: janji temu yang selesai atau tidak, prioritas, sesi Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Di Layar Kunci, Dynamic Island, dan layar Petunjuk Arah: jam tiba, lebih awal atau terlambat, dan rute hingga bendera finis. Tetap dimulai saat kamu sudah terlambat.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon untuk dipilih, termasuk Épure, Contraste, Pulse Week, dan Pulse Timeline. Tiap perangkat menyimpan ikonnya sendiri.",
-  "Voir les 141 fonctions": "Lihat semua 141 fitur"
+  "Voir les 141 fonctions": "Lihat semua 141 fitur",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor dari 100 untuk harimu, dalam empat bagian: janji temu yang selesai, prioritas yang dicentang, sesi Focus, dan tugas yang tidak kamu tunda."
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -16404,7 +16425,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Dalam Pulse Evolution: dua sebab terbesarnya dan empat bahagian sebenar skor. Ketik satu hari untuk melihat butirannya: temu janji yang selesai atau tidak, keutamaan, sesi Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Pada Skrin Kunci, dalam Dynamic Island dan pada skrin Arah: masa tiba, awal atau lewat, dan laluan hingga bendera penamat. Ia bermula walaupun anda sudah lewat.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon untuk dipilih, termasuk Épure, Contraste, Pulse Week dan Pulse Timeline. Setiap peranti mengekalkan ikonnya sendiri.",
-  "Voir les 141 fonctions": "Lihat kesemua 141 fungsi"
+  "Voir les 141 fonctions": "Lihat kesemua 141 fungsi",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor daripada 100 untuk hari anda, dalam empat bahagian: temu janji yang selesai, keutamaan yang ditanda, sesi Focus dan tugasan yang tidak anda tangguhkan."
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -17152,7 +17174,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "I Pulse-utvikling: de to største årsakene og de fire faktiske delene av poengsummen. Trykk på en dag for å se detaljene: avtaler som er gjort eller ikke, prioriteringer, Fokusøkter.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låseskjermen, i Dynamic Island og på Veibeskrivelse-skjermen: ankomsttid, tidlig eller sent, og veien til målflagget. Starter også når du allerede er forsinket.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikoner å velge mellom, blant annet Épure, Contraste, Pulse Week og Pulse Timeline. Hver enhet beholder sitt eget.",
-  "Voir les 141 fonctions": "Se alle 141 funksjoner"
+  "Voir les 141 fonctions": "Se alle 141 funksjoner",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En poengsum av 100 for dagen din, i fire deler: avtaler som er gjort, prioriteringer som er krysset av, Fokusøkter og oppgaver du ikke utsetter."
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -17900,7 +17923,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "W Pulse Evolution: dwa najważniejsze powody i cztery prawdziwe części wyniku. Stuknij dzień, aby zobaczyć szczegóły: spotkania zrobione lub nie, priorytety, sesje Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na ekranie blokady, w Dynamic Island i na ekranie Wskazówki: godzina przyjazdu, przed czasem lub spóźnienie oraz droga do flagi mety. Uruchamia się także, gdy już jesteś spóźniony.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon do wyboru, w tym Épure, Contraste, Pulse Week i Pulse Timeline. Każde urządzenie zachowuje swoją.",
-  "Voir les 141 fonctions": "Zobacz wszystkie 141 funkcji"
+  "Voir les 141 fonctions": "Zobacz wszystkie 141 funkcji",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocena Twojego dnia na 100, w czterech częściach: zrobione spotkania, odhaczone priorytety, sesje Focus i zadania, których nie odkładasz."
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -18648,7 +18672,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "În Evoluție Pulse: cele două motive principale și cele patru părți reale ale scorului. Atinge o zi ca să vezi detaliile: întâlniri făcute sau nu, priorități, sesiuni Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Pe ecranul de blocare, în Dynamic Island și pe ecranul Indicații: ora sosirii, mai devreme sau cu întârziere, și drumul până la steagul de sosire. Pornește și când deja întârzii.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 de pictograme la alegere, printre care Épure, Contraste, Pulse Week și Pulse Timeline. Fiecare dispozitiv o păstrează pe a lui.",
-  "Voir les 141 fonctions": "Vezi toate cele 141 de funcții"
+  "Voir les 141 fonctions": "Vezi toate cele 141 de funcții",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "O notă din 100 pentru ziua ta, în patru părți: întâlniri făcute, priorități bifate, sesiuni Focus și sarcini pe care nu le amâni."
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -19396,7 +19421,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Vo Vývoji Pulse: dva hlavné dôvody a štyri skutočné časti skóre. Ťukni na deň a uvidíš jeho detail: splnené aj nesplnené stretnutia, priority, Focus sedenia.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na uzamknutej obrazovke, v Dynamic Island a na obrazovke Navigácia: čas príchodu, náskok či meškanie a cesta až k cieľovej vlajke. Spustí sa aj vtedy, keď už meškáš.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon na výber vrátane Épure, Contraste, Pulse Week a Pulse Timeline. Každé zariadenie si nechá svoju.",
-  "Voir les 141 fonctions": "Pozrieť všetkých 141 funkcií"
+  "Voir les 141 fonctions": "Pozrieť všetkých 141 funkcií",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnotenie tvojho dňa zo 100, v štyroch častiach: splnené stretnutia, odškrtnuté priority, Focus sedenia a úlohy, ktoré neodkladáš."
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -20144,7 +20170,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "I Pulse-utveckling: de två största orsakerna och poängens fyra verkliga delar. Tryck på en dag för att se detaljerna: möten gjorda eller inte, prioriteringar, Fokuspass.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låsskärmen, i Dynamic Island och på skärmen Vägbeskrivning: ankomsttid, tidig eller sen, och vägen fram till målflaggan. Startar även när du redan är sen.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 symboler att välja bland, bland annat Épure, Contraste, Pulse Week och Pulse Timeline. Varje enhet behåller sin egen.",
-  "Voir les 141 fonctions": "Se alla 141 funktioner"
+  "Voir les 141 fonctions": "Se alla 141 funktioner",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ett betyg av 100 för din dag, i fyra delar: möten gjorda, prioriteringar avbockade, Fokuspass och uppgifter du inte skjuter upp."
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -20892,7 +20919,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "ในพัฒนาการของ Pulse มีสาเหตุหลักสองข้อและสี่ส่วนจริงของคะแนน แตะวันใดวันหนึ่งเพื่อดูรายละเอียด: นัดหมายที่ทำแล้วหรือยังไม่ได้ทำ ลำดับความสำคัญ เซสชัน Focus",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "บนหน้าจอล็อก ใน Dynamic Island และบนหน้าจอเส้นทาง: เวลาถึง เร็วหรือช้า และเส้นทางไปจนถึงธงเส้นชัย เริ่มทำงานแม้คุณจะสายอยู่แล้ว",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "ไอคอนให้เลือก 21 แบบ รวมถึง Épure, Contraste, Pulse Week และ Pulse Timeline แต่ละอุปกรณ์ใช้ไอคอนของตัวเอง",
-  "Voir les 141 fonctions": "ดูฟังก์ชันทั้ง 141 รายการ"
+  "Voir les 141 fonctions": "ดูฟังก์ชันทั้ง 141 รายการ",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "คะแนนเต็ม 100 ของวันของคุณ แบ่งเป็นสี่ส่วน: นัดหมายที่ทำแล้ว ลำดับความสำคัญที่ติ๊กแล้ว เซสชัน Focus และงานที่คุณไม่เลื่อนออกไป"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -21640,7 +21668,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "У Pulse Evolution: дві головні причини і чотири справжні частини оцінки. Торкнися дня, щоб побачити подробиці: виконані й невиконані зустрічі, пріоритети, сесії Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На екрані блокування, в Dynamic Island і на екрані «Маршрут»: час прибуття, раніше чи пізніше та шлях до фінішного прапорця. Запускається, навіть якщо ти вже запізнюєшся.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 іконка на вибір, серед них Épure, Contraste, Pulse Week і Pulse Timeline. Кожен пристрій має свою.",
-  "Voir les 141 fonctions": "Переглянути 141 функцію"
+  "Voir les 141 fonctions": "Переглянути 141 функцію",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оцінка твого дня зі 100, з чотирьох частин: виконані зустрічі, позначені пріоритети, сесії Focus і завдання, які ти не відкладаєш."
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -22388,7 +22417,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "在 Pulse 變化中查看兩個最主要的原因和分數真正的四個部分。點一下某一天查看詳細資料：完成與未完成的行程、優先事項、專注時段。",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "在鎖定畫面、Dynamic Island 和路線畫面上顯示抵達時間、提早或遲到，以及通往終點旗幟的路線。即使已經遲到也會啟動。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 款圖像可選，包括 Épure、Contraste、Pulse Week 和 Pulse Timeline。每台裝置各用各的。",
-  "Voir les 141 fonctions": "查看全部 141 項功能"
+  "Voir les 141 fonctions": "查看全部 141 項功能",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "以 100 分為滿分，為你的一天打分，分為四個部分：完成的行程、勾選的優先事項、專注時段，以及你沒有延後的任務。"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -23136,7 +23166,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "A Pulse Evolution, els seus dos motius principals i les quatre parts reals de la puntuació. Toca un dia per veure'n el detall: cites fetes o no, prioritats, sessions Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "A la pantalla de bloqueig, a la Dynamic Island i a la pantalla Direcció: hora d'arribada, avançat o tard, i el camí fins a la bandera d'arribada. S'inicia fins i tot quan ja vas tard.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icones per triar, entre elles Épure, Contraste, Pulse Week i Pulse Timeline. Cada dispositiu conserva la seva.",
-  "Voir les 141 fonctions": "Veure les 141 funcions"
+  "Voir les 141 fonctions": "Veure les 141 funcions",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 del teu dia, en quatre parts: cites fetes, prioritats marcades, sessions Focus i tasques que no ajornes."
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -23884,7 +23915,8 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "U Pulse Evolution: dva najveća razloga i četiri stvarna dijela rezultata. Dodirni dan da vidiš pojedinosti: obavljeni i neobavljeni termini, prioriteti, Focus sesije.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na zaključanom zaslonu, u Dynamic Islandu i na zaslonu Upute: vrijeme dolaska, ranije ili kasnije te put do zastavice cilja. Pokreće se i kada već kasniš.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikona za odabir, među njima Épure, Contraste, Pulse Week i Pulse Timeline. Svaki uređaj zadržava svoju.",
-  "Voir les 141 fonctions": "Pogledaj 141 funkciju"
+  "Voir les 141 fonctions": "Pogledaj 141 funkciju",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocjena tvog dana od 100, u četiri dijela: obavljeni termini, označeni prioriteti, Focus sesije i zadaci koje ne odgađaš."
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -24632,6 +24664,7 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "Ve Vývoji Pulse: dva hlavní důvody a čtyři skutečné části skóre. Klepni na den a uvidíš jeho detail: splněné i nesplněné schůzky, priority, Focus sezení.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na zamčené obrazovce, v Dynamic Island a na obrazovce Navigace: čas příjezdu, náskok či zpoždění a cesta až k cílové vlajce. Spustí se i tehdy, když už máš zpoždění.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon na výběr, mezi nimi Épure, Contraste, Pulse Week a Pulse Timeline. Každé zařízení si nechá svou.",
-  "Voir les 141 fonctions": "Zobrazit všech 141 funkcí"
+  "Voir les 141 fonctions": "Zobrazit všech 141 funkcí",
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnocení tvého dne ze 100, ve čtyřech částech: splněné schůzky, odškrtnuté priority, Focus sezení a úkoly, které neodkládáš."
  }
 };
