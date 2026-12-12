@@ -729,7 +729,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "On the Lock Screen, in the Dynamic Island and on the Directions screen: arrival time, early or late, and your path to the finish flag. It starts even when you're already running late.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icons to choose from, including Épure, Contraste, Pulse Week and Pulse Timeline. Each device keeps its own.",
   "Voir les 141 fonctions": "See all 141 features",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "A score out of 100 for your day, in four parts: appointments done, priorities checked off, Focus sessions and tasks you don't put off."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "A score out of 100 for your day, in four parts: appointments done, priorities checked off, Focus sessions and tasks you don't put off.",
+  "Bilan de la journée": "Day review",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirm each appointment of your day once it's over. Checking it off in your calendar marks it “Done” in the review, and the other way around. Reminders checked off today show up crossed out.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Today's agenda in an hourly grid and your next appointment, on the Home Screen. Your reminders show up in your widgets alongside your appointments: tap the circle to check one off without opening Pulse. In the Up next widget, overdue reminders come first.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "More than 40 icons, each in light and dark, in four families: Pulse, Date, Colors and Countries. The Date family shows a date, the Countries family the colors of 26 countries. Each device keeps its own. The Pulse icon is free, the others come with Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50+ themes · 40+ app icons",
+  "Voir les 142 fonctions": "See all 142 features"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1460,7 +1466,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Auf dem Sperrbildschirm, in der Dynamic Island und auf dem Navigationsbildschirm: Ankunftszeit, früher oder später, und dein Weg bis zur Zielflagge. Startet auch, wenn du schon zu spät dran bist.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 Symbole zur Auswahl, darunter Épure, Contraste, Pulse Week und Pulse Timeline. Jedes Gerät behält sein eigenes.",
   "Voir les 141 fonctions": "Alle 141 Funktionen ansehen",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Eine Punktzahl bis 100 für deinen Tag, in vier Teilen: erledigte Termine, abgehakte Prioritäten, Fokus-Sitzungen und Aufgaben, die du nicht verschiebst."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Eine Punktzahl bis 100 für deinen Tag, in vier Teilen: erledigte Termine, abgehakte Prioritäten, Fokus-Sitzungen und Aufgaben, die du nicht verschiebst.",
+  "Bilan de la journée": "Tagesbilanz",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Bestätige jeden vergangenen Termin deines Tages. Hakst du ihn im Kalender ab, steht er in der Bilanz auf „Erledigt“, und umgekehrt. Heute abgehakte Erinnerungen erscheinen dort durchgestrichen.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Die heutigen Termine im Stundenraster und der nächste Termin, auf dem Home-Bildschirm. Deine Erinnerungen erscheinen in deinen Widgets neben deinen Terminen: Tippe auf den Kreis, um eine abzuhaken, ohne Pulse zu öffnen. Im Widget „Als Nächstes“ stehen überfällige Erinnerungen ganz oben.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Über 40 Symbole, jedes hell und dunkel, in vier Familien: Pulse, Datum, Farben und Länder. Die Familie Datum zeigt ein Datum, die Familie Länder die Farben von 26 Ländern. Jedes Gerät behält sein eigenes. Das Pulse-Symbol ist gratis, die anderen gibt es mit Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Über 50 Themes · über 40 App-Icons",
+  "Voir les 142 fonctions": "Alle 142 Funktionen ansehen"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2190,7 +2202,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "En la pantalla de bloqueo, en la Dynamic Island y en la pantalla Indicaciones: hora de llegada, adelanto o retraso, y el camino hasta la bandera de llegada. Se inicia incluso cuando ya vas tarde.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 iconos para elegir, entre ellos Épure, Contraste, Pulse Week y Pulse Timeline. Cada dispositivo conserva el suyo.",
   "Voir les 141 fonctions": "Ver las 141 funciones",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 de tu día, en cuatro partes: citas hechas, prioridades marcadas, sesiones Focus y tareas que no aplazas."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 de tu día, en cuatro partes: citas hechas, prioridades marcadas, sesiones Focus y tareas que no aplazas.",
+  "Bilan de la journée": "Balance del día",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirma cada cita ya pasada de tu día. Marcarla en la agenda la pone como «Hecho» en el balance, y al revés. Los recordatorios marcados hoy aparecen tachados.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "La agenda del día en cuadrícula horaria y la próxima cita, en la pantalla de inicio. Tus recordatorios aparecen en tus widgets junto a tus citas: toca el círculo para marcar uno sin abrir Pulse. En el widget «Próximas», los recordatorios atrasados van primero.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Más de 40 iconos, cada uno en claro y oscuro, en cuatro familias: Pulse, Fecha, Colores y Países. La familia Fecha muestra una fecha, y la familia Países los colores de 26 países. Cada dispositivo conserva el suyo. El icono Pulse es gratis, los demás con Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Más de 50 temas · más de 40 iconos de app",
+  "Voir les 142 fonctions": "Ver las 142 funciones"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -2929,7 +2947,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "ロック画面、Dynamic Island、経路画面に、到着時刻、早いか遅いか、ゴールの旗までの道のりを表示します。すでに遅れているときも始まります。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure、Contraste、Pulse Week、Pulse Timelineを含む21種類のアイコンから選べます。デバイスごとに別のアイコンを使えます。",
   "Voir les 141 fonctions": "141の機能をすべて見る",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "1日を100点満点で採点。完了した予定、チェックした優先事項、Focusセッション、先延ばしにしないタスクの4つの要素でできています。"
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "1日を100点満点で採点。完了した予定、チェックした優先事項、Focusセッション、先延ばしにしないタスクの4つの要素でできています。",
+  "Bilan de la journée": "本日のレビュー",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "今日の終わった予定を一つずつ確認できます。カレンダーでチェックするとレビューで「完了」になり、その逆も同じです。今日チェックしたリマインダーは取り消し線付きで表示されます。",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "今日の予定を時間軸のグリッドで、そして次の予定を、ホーム画面に。リマインダーも予定と一緒にウィジェットに表示され、丸をタップすればPulseを開かずに完了にできます。「次の予定」ウィジェットでは、期限を過ぎたリマインダーが先頭に来ます。",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40種類以上のアイコンを、それぞれライトとダークで。Pulse、日付、カラー、国の4つのファミリーに分かれています。日付は日付入り、国は26か国の色。デバイスごとに別のアイコンを使えます。Pulseアイコンは無料、ほかはPulse Proで使えます。",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50種類以上のテーマ・40種類以上のアプリアイコン",
+  "Voir les 142 fonctions": "142の機能をすべて見る"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -3675,7 +3699,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "잠금 화면, Dynamic Island, 경로 화면에 도착 시간, 이르거나 늦음, 도착 깃발까지의 경로를 보여 줘요. 이미 늦었을 때도 시작돼요.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure, Contraste, Pulse Week, Pulse Timeline을 포함해 21가지 아이콘 중에서 골라요. 기기마다 자기 아이콘을 따로 유지해요.",
   "Voir les 141 fonctions": "141가지 기능 모두 보기",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "하루를 100점 만점으로 매겨요. 완료한 일정, 체크한 우선순위, Focus 세션, 미루지 않은 작업의 네 가지 요소로 이루어져요."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "하루를 100점 만점으로 매겨요. 완료한 일정, 체크한 우선순위, Focus 세션, 미루지 않은 작업의 네 가지 요소로 이루어져요.",
+  "Bilan de la journée": "하루 회고",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "오늘 지나간 일정을 하나씩 확인해요. 캘린더에서 체크하면 회고에서 “완료”가 되고, 반대로도 돼요. 오늘 체크한 미리 알림은 취소선으로 표시돼요.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "오늘 일정을 시간표 그리드로, 다음 일정까지 홈 화면에. 미리 알림도 일정과 함께 위젯에 표시되고, 동그라미를 탭하면 Pulse를 열지 않고 체크할 수 있어요. “다음 일정” 위젯에서는 기한이 지난 미리 알림이 맨 위에 와요.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40가지가 넘는 아이콘을 각각 라이트와 다크로, Pulse, 날짜, 색상, 국가의 네 가지 계열로 나눴어요. 날짜 계열은 날짜를 보여 주고, 국가 계열은 26개국의 색을 담았어요. 기기마다 자기 아이콘을 따로 유지해요. Pulse 아이콘은 무료, 나머지는 Pulse Pro로 써요.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50가지 이상의 테마 · 40가지 이상의 앱 아이콘",
+  "Voir les 142 fonctions": "142가지 기능 모두 보기"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -4416,7 +4446,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "على شاشة القفل وفي Dynamic Island وعلى شاشة الاتجاهات: وقت الوصول، مبكرًا أو متأخرًا، ومسارك حتى علم الوصول. يبدأ حتى عندما تكون متأخرًا بالفعل.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 أيقونة للاختيار، منها Épure وContraste وPulse Week وPulse Timeline. ولكل جهاز أيقونته.",
   "Voir les 141 fonctions": "عرض الميزات الـ 141",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "علامة من 100 ليومك، من أربعة أجزاء: المواعيد المنجزة، والأولويات المحددة كمنجزة، وجلسات التركيز، والمهام التي لا تؤجلها."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "علامة من 100 ليومك، من أربعة أجزاء: المواعيد المنجزة، والأولويات المحددة كمنجزة، وجلسات التركيز، والمهام التي لا تؤجلها.",
+  "Bilan de la journée": "مراجعة اليوم",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "أكّد كل موعد انتهى من يومك. وضع علامة عليه في التقويم يجعله «تم» في المراجعة، والعكس صحيح. وتظهر التذكيرات التي أنجزتها اليوم مشطوبة.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "أجندة اليوم في شبكة ساعات والموعد التالي، على الشاشة الرئيسية. تظهر تذكيراتك في الويدجت مع مواعيدك: المس الدائرة لإنجاز تذكير دون فتح Pulse. وفي ويدجت «التالي» تأتي التذكيرات المتأخرة أولًا.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "أكثر من 40 أيقونة، لكل منها نسخة فاتحة وداكنة، في أربع عائلات: Pulse والتاريخ والألوان والبلدان. عائلة التاريخ تعرض تاريخًا، وعائلة البلدان ألوان 26 بلدًا. ولكل جهاز أيقونته. أيقونة Pulse مجانية، والبقية مع Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "أكثر من 50 سمة · أكثر من 40 أيقونة للتطبيق",
+  "Voir les 142 fonctions": "عرض الميزات الـ 142"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -5154,7 +5190,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На экране блокировки, в Dynamic Island и на экране «Маршрут»: время прибытия, раньше или позже и путь до финишного флажка. Запускается, даже если Вы уже опаздываете.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 иконка на выбор, среди них Épure, Contraste, Pulse Week и Pulse Timeline. На каждом устройстве своя.",
   "Voir les 141 fonctions": "Смотреть 141 функцию",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оценка Вашего дня из 100, из четырёх частей: выполненные встречи, отмеченные приоритеты, сессии Focus и задачи, которые Вы не откладываете."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оценка Вашего дня из 100, из четырёх частей: выполненные встречи, отмеченные приоритеты, сессии Focus и задачи, которые Вы не откладываете.",
+  "Bilan de la journée": "Обзор дня",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Отмечай каждую прошедшую встречу дня. Отметка в календаре ставит её как «Готово» в обзоре, и наоборот. Напоминания, отмеченные сегодня, видны там зачёркнутыми.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Расписание дня в почасовой сетке и следующая встреча на экране «Домой». Напоминания показываются в виджетах вместе со встречами: коснись кружка, чтобы отметить напоминание, не открывая Pulse. В виджете «Далее» просроченные напоминания идут первыми.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Более 40 иконок, каждая в светлом и тёмном варианте, в четырёх семействах: Pulse, Дата, Цвета и Страны. В семействе «Дата» на иконке дата, в семействе «Страны» цвета 26 стран. На каждом устройстве своя. Иконка Pulse бесплатна, остальные с Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Более 50 тем · более 40 иконок приложения",
+  "Voir les 142 fonctions": "Смотреть все 142 функции"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -5900,7 +5942,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "在锁定屏幕、Dynamic Island 和路线画面上显示到达时间、提前或迟到，以及通往终点旗帜的路线。即使已经迟到也会启动。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 款图标可选，包括 Épure、Contraste、Pulse Week 和 Pulse Timeline。每台设备各用各的。",
   "Voir les 141 fonctions": "查看全部 141 项功能",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "按百分制为你的一天打分，分为四个部分：完成的日程、勾选的优先事项、专注时段，以及你没有推迟的任务。"
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "按百分制为你的一天打分，分为四个部分：完成的日程、勾选的优先事项、专注时段，以及你没有推迟的任务。",
+  "Bilan de la journée": "日复盘",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "逐一确认今天已过去的日程。在日历中勾选后，复盘中会显示为“完成”，反之亦然。今天勾选的提醒事项会以删除线显示。",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "主屏幕上显示今天的时间网格日程和下一个日程。提醒事项也会和日程一起显示在小组件中，轻点圆圈即可勾选，无需打开 Pulse。在“接下来”小组件中，逾期的提醒事项排在最前面。",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 多款图标，每款都有浅色和深色版本，分为四个系列：Pulse、日期、颜色和国家。日期系列显示一个日期，国家系列采用 26 个国家的配色。每台设备各用各的。Pulse 图标免费，其余随 Pulse Pro 提供。",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50 多款主题 · 40 多款应用图标",
+  "Voir les 142 fonctions": "查看全部 142 项功能"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -6689,7 +6737,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Sulla schermata di blocco, nella Dynamic Island e nella schermata Indicazioni: ora di arrivo, anticipo o ritardo, e il percorso fino alla bandiera d'arrivo. Parte anche quando sei già in ritardo.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icone a scelta, tra cui Épure, Contraste, Pulse Week e Pulse Timeline. Ogni dispositivo tiene la sua.",
   "Voir les 141 fonctions": "Vedi tutte le 141 funzioni",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Un voto su 100 della tua giornata, in quattro parti: appuntamenti fatti, priorità spuntate, sessioni Focus e attività che non rimandi."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Un voto su 100 della tua giornata, in quattro parti: appuntamenti fatti, priorità spuntate, sessioni Focus e attività che non rimandi.",
+  "Bilan de la journée": "Revisione del giorno",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Conferma ogni appuntamento passato della tua giornata. Spuntarlo nell'agenda lo segna «Fatto» nella revisione, e viceversa. I promemoria spuntati oggi compaiono barrati.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "L'agenda del giorno in griglia oraria e il prossimo appuntamento, nella schermata Home. I tuoi promemoria compaiono nei widget insieme ai tuoi appuntamenti: tocca il cerchio per spuntarne uno senza aprire Pulse. Nel widget «In arrivo», i promemoria scaduti vengono per primi.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Più di 40 icone, ognuna in chiaro e in scuro, in quattro famiglie: Pulse, Data, Colori e Paesi. La famiglia Data mostra una data, la famiglia Paesi i colori di 26 paesi. Ogni dispositivo tiene la sua. L'icona Pulse è gratis, le altre con Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Più di 50 temi · più di 40 icone dell'app",
+  "Voir les 142 fonctions": "Vedi tutte le 142 funzioni"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -7438,7 +7492,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na Tela Bloqueada, na Dynamic Island e na tela Direções: horário de chegada, adiantado ou atrasado, e o caminho até a bandeira de chegada. Começa mesmo quando você já está atrasado.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ícones para escolher, incluindo Épure, Contraste, Pulse Week e Pulse Timeline. Cada dispositivo mantém o seu.",
   "Voir les 141 fonctions": "Ver os 141 recursos",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o seu dia, em quatro partes: compromissos feitos, prioridades marcadas, sessões Focus e tarefas que você não adia."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o seu dia, em quatro partes: compromissos feitos, prioridades marcadas, sessões Focus e tarefas que você não adia.",
+  "Bilan de la journée": "Revisão do dia",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirme cada compromisso que já passou no seu dia. Marcar no calendário deixa como “Concluído” na revisão, e vice-versa. Os lembretes marcados hoje aparecem riscados.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A agenda do dia em grade horária e o próximo compromisso, na Tela de Início. Seus lembretes aparecem nos widgets junto com seus compromissos: toque no círculo para marcar um sem abrir o Pulse. No widget “A seguir”, os lembretes atrasados vêm primeiro.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Mais de 40 ícones, cada um em claro e escuro, em quatro famílias: Pulse, Data, Cores e Países. A família Data mostra uma data, e a família Países as cores de 26 países. Cada dispositivo mantém o seu. O ícone Pulse é grátis, os outros vêm com o Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Mais de 50 temas · mais de 40 ícones do app",
+  "Voir les 142 fonctions": "Ver os 142 recursos"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -8187,7 +8247,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "No ecrã bloqueado, na Dynamic Island e no ecrã Direções: hora de chegada, adiantado ou atrasado, e o caminho até à bandeira de chegada. Começa mesmo quando já estás atrasado.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ícones à escolha, incluindo Épure, Contraste, Pulse Week e Pulse Timeline. Cada dispositivo fica com o seu.",
   "Voir les 141 fonctions": "Ver as 141 funcionalidades",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o teu dia, em quatro partes: compromissos feitos, prioridades assinaladas, sessões Focus e tarefas que não adias."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Uma nota de 0 a 100 para o teu dia, em quatro partes: compromissos feitos, prioridades assinaladas, sessões Focus e tarefas que não adias.",
+  "Bilan de la journée": "Revisão do dia",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirma cada compromisso já passado do teu dia. Assinalá-lo na agenda marca-o como «Concluído» na revisão, e vice-versa. Os lembretes assinalados hoje aparecem riscados.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A agenda do dia em grelha horária e o próximo compromisso, no ecrã principal. Os teus lembretes aparecem nos widgets junto dos teus compromissos: toca no círculo para assinalar um sem abrir o Pulse. No widget «A seguir», os lembretes em atraso aparecem primeiro.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Mais de 40 ícones, cada um em claro e escuro, em quatro famílias: Pulse, Data, Cores e Países. A família Data mostra uma data, e a família Países as cores de 26 países. Cada dispositivo fica com o seu. O ícone Pulse é gratuito, os outros vêm com o Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Mais de 50 temas · mais de 40 ícones da app",
+  "Voir les 142 fonctions": "Ver as 142 funcionalidades"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -8936,7 +9002,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Kilitli ekranda, Dynamic Island'da ve Yol Tarifi ekranında: varış saati, erken ya da geç ve varış bayrağına kadar yolun. Zaten geç kaldığında da başlar.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "Épure, Contraste, Pulse Week ve Pulse Timeline dahil 21 simge arasından seç. Her cihaz kendi simgesini korur.",
   "Voir les 141 fonctions": "141 özelliğin tümünü gör",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Gününe 100 üzerinden bir puan, dört bölümde: yapılan randevular, işaretlenen öncelikler, Focus seansları ve ertelemediğin görevler."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Gününe 100 üzerinden bir puan, dört bölümde: yapılan randevular, işaretlenen öncelikler, Focus seansları ve ertelemediğin görevler.",
+  "Bilan de la journée": "Gün değerlendirmesi",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Gününün geçmiş her randevusunu onayla. Takvimde işaretlemek onu değerlendirmede “Tamamlandı” yapar, tersi de geçerli. Bugün işaretlenen hatırlatıcılar üstü çizili görünür.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Ana ekranda saat ızgarasında günün ajandası ve sıradaki randevu. Hatırlatıcıların widget'larında randevularınla birlikte görünür: Pulse'ı açmadan birini işaretlemek için daireye dokun. “Sıradaki” widget'ında gecikmiş hatırlatıcılar en üstte yer alır.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Her biri açık ve koyu olmak üzere 40'tan fazla simge, dört ailede: Pulse, Tarih, Renkler ve Ülkeler. Tarih ailesi bir tarih gösterir, Ülkeler ailesi 26 ülkenin renklerini taşır. Her cihaz kendi simgesini korur. Pulse simgesi ücretsiz, diğerleri Pulse Pro ile.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50'den fazla tema · 40'tan fazla uygulama simgesi",
+  "Voir les 142 fonctions": "142 özelliğin tümünü gör"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -9685,7 +9757,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Στην οθόνη κλειδώματος, στο Dynamic Island και στην οθόνη Οδηγιών: ώρα άφιξης, νωρίς ή αργά, και η διαδρομή ως τη σημαία τερματισμού. Ξεκινά και όταν έχεις ήδη αργήσει.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 εικονίδια για να διαλέξεις, ανάμεσά τους Épure, Contraste, Pulse Week και Pulse Timeline. Κάθε συσκευή κρατά το δικό της.",
   "Voir les 141 fonctions": "Δες και τις 141 λειτουργίες",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Βαθμός στα 100 για τη μέρα σου, σε τέσσερα μέρη: ραντεβού που έγιναν, προτεραιότητες που τσέκαρες, συνεδρίες Focus και εργασίες που δεν αναβάλλεις."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Βαθμός στα 100 για τη μέρα σου, σε τέσσερα μέρη: ραντεβού που έγιναν, προτεραιότητες που τσέκαρες, συνεδρίες Focus και εργασίες που δεν αναβάλλεις.",
+  "Bilan de la journée": "Ανασκόπηση ημέρας",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Επιβεβαίωσε κάθε ραντεβού της ημέρας που πέρασε. Αν το τσεκάρεις στο ημερολόγιο, γίνεται «Ολοκληρώθηκε» στην ανασκόπηση, και αντίστροφα. Οι υπενθυμίσεις που τσεκάρεις σήμερα εμφανίζονται διαγραμμένες.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Το πρόγραμμα της ημέρας σε ωριαίο πλέγμα και το επόμενο ραντεβού, στην οθόνη Αφετηρίας. Οι υπενθυμίσεις σου εμφανίζονται στα widgets μαζί με τα ραντεβού σου: άγγιξε τον κύκλο για να τσεκάρεις μία χωρίς να ανοίξεις το Pulse. Στο widget «Επόμενα», οι εκπρόθεσμες υπενθυμίσεις μπαίνουν πρώτες.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Πάνω από 40 εικονίδια, το καθένα σε φωτεινό και σκοτεινό, σε τέσσερις οικογένειες: Pulse, Ημερομηνία, Χρώματα και Χώρες. Η οικογένεια Ημερομηνία δείχνει μια ημερομηνία, η οικογένεια Χώρες τα χρώματα 26 χωρών. Κάθε συσκευή κρατά το δικό της. Το εικονίδιο Pulse είναι δωρεάν, τα υπόλοιπα με το Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Πάνω από 50 θέματα · πάνω από 40 εικονίδια εφαρμογής",
+  "Voir les 142 fonctions": "Δες και τις 142 λειτουργίες"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -10434,7 +10512,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Trên màn hình khóa, trong Dynamic Island và trên màn hình Chỉ đường: giờ đến, sớm hay muộn, và quãng đường tới lá cờ đích. Bắt đầu cả khi bạn đã trễ.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 biểu tượng để chọn, gồm Épure, Contraste, Pulse Week và Pulse Timeline. Mỗi thiết bị giữ biểu tượng riêng.",
   "Voir les 141 fonctions": "Xem tất cả 141 tính năng",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Điểm trên 100 cho ngày của bạn, gồm bốn phần: lịch hẹn đã xong, ưu tiên đã đánh dấu, phiên Focus và việc bạn không hoãn lại."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Điểm trên 100 cho ngày của bạn, gồm bốn phần: lịch hẹn đã xong, ưu tiên đã đánh dấu, phiên Focus và việc bạn không hoãn lại.",
+  "Bilan de la journée": "Điểm lại ngày",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Xác nhận từng lịch hẹn đã qua trong ngày. Đánh dấu trong lịch thì nó thành “Xong” trong phần điểm lại, và ngược lại. Lời nhắc đã đánh dấu hôm nay hiện gạch ngang.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Lịch trong ngày theo lưới giờ và lịch hẹn tiếp theo, ngay trên màn hình chính. Lời nhắc hiện trong widget cùng các lịch hẹn của bạn: chạm vào vòng tròn để đánh dấu mà không cần mở Pulse. Trong widget “Sắp tới”, lời nhắc quá hạn được xếp lên đầu.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Hơn 40 biểu tượng, mỗi biểu tượng có bản sáng và tối, chia thành bốn nhóm: Pulse, Ngày, Màu sắc và Quốc gia. Nhóm Ngày hiển thị một ngày, nhóm Quốc gia mang màu của 26 quốc gia. Mỗi thiết bị giữ biểu tượng riêng. Biểu tượng Pulse miễn phí, các biểu tượng khác có với Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Hơn 50 chủ đề · hơn 40 biểu tượng ứng dụng",
+  "Voir les 142 fonctions": "Xem tất cả 142 tính năng"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -11183,7 +11267,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låseskærmen, i Dynamic Island og på skærmen Rutevejledning: ankomsttid, før eller forsinket, og vejen til målflaget. Den starter også, når du allerede er forsinket.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikoner at vælge imellem, blandt andet Épure, Contraste, Pulse Week og Pulse Timeline. Hver enhed beholder sit eget.",
   "Voir les 141 fonctions": "Se alle 141 funktioner",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En score ud af 100 for din dag, i fire dele: aftaler udført, prioriteter krydset af, Fokus-sessioner og opgaver, du ikke udskyder."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En score ud af 100 for din dag, i fire dele: aftaler udført, prioriteter krydset af, Fokus-sessioner og opgaver, du ikke udskyder.",
+  "Bilan de la journée": "Dagens opsummering",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Bekræft hver aftale fra din dag, når den er overstået. Sætter du flueben i kalenderen, står den som “Udført” i opsummeringen, og omvendt. Påmindelser, du har sat flueben ved i dag, vises overstreget.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens kalender som tidsgitter og din næste aftale, på hjemmeskærmen. Dine påmindelser vises i dine widgets sammen med dine aftaler: tryk på cirklen for at sætte flueben ved en uden at åbne Pulse. I widgetten “Næste” kommer forfaldne påmindelser først.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Over 40 ikoner, hver i lys og mørk, i fire familier: Pulse, Dato, Farver og Lande. Familien Dato viser en dato, familien Lande farverne fra 26 lande. Hver enhed beholder sit eget. Pulse-ikonet er gratis, de andre følger med Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Over 50 temaer · over 40 appikoner",
+  "Voir les 142 fonctions": "Se alle 142 funktioner"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -11932,7 +12022,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Op het toegangsscherm, in het Dynamic Island en op het Routebeschrijving-scherm: aankomsttijd, vroeg of laat, en je route tot de finishvlag. Start ook als je al te laat bent.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 symbolen om uit te kiezen, waaronder Épure, Contraste, Pulse Week en Pulse Timeline. Elk apparaat houdt zijn eigen symbool.",
   "Voir les 141 fonctions": "Bekijk alle 141 functies",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Een score op 100 voor je dag, in vier delen: afspraken gedaan, prioriteiten afgevinkt, Focus-sessies en taken die je niet uitstelt."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Een score op 100 voor je dag, in vier delen: afspraken gedaan, prioriteiten afgevinkt, Focus-sessies en taken die je niet uitstelt.",
+  "Bilan de la journée": "Dagoverzicht",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Bevestig elke afspraak van je dag die voorbij is. Vink je hem af in je agenda, dan staat hij op “Klaar” in het overzicht, en andersom. Herinneringen die je vandaag hebt afgevinkt, staan er doorgestreept.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "De agenda van vandaag als tijdrooster en je volgende afspraak, op je beginscherm. Je herinneringen staan in je widgets naast je afspraken: tik op het rondje om er een af te vinken zonder Pulse te openen. In de widget “Straks” staan verlopen herinneringen bovenaan.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Meer dan 40 symbolen, elk in licht en donker, in vier families: Pulse, Datum, Kleuren en Landen. De familie Datum toont een datum, de familie Landen de kleuren van 26 landen. Elk apparaat houdt zijn eigen symbool. Het Pulse-symbool is gratis, de andere krijg je met Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Meer dan 50 thema's · meer dan 40 app-iconen",
+  "Voir les 142 fonctions": "Bekijk alle 142 functies"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -12681,7 +12777,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Lukitusnäytöllä, Dynamic Islandissa ja Reittiohjeet-näkymässä: saapumisaika, etuajassa tai myöhässä, ja reitti maalilippuun asti. Käynnistyy myös, kun olet jo myöhässä.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 kuvaketta valittavana, muun muassa Épure, Contraste, Pulse Week ja Pulse Timeline. Jokainen laite pitää omansa.",
   "Voir les 141 fonctions": "Katso kaikki 141 toimintoa",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Pisteet 100:sta päivällesi, neljässä osassa: tehdyt tapaamiset, kuitatut prioriteetit, Focus-jaksot ja tehtävät, joita et lykkää."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Pisteet 100:sta päivällesi, neljässä osassa: tehdyt tapaamiset, kuitatut prioriteetit, Focus-jaksot ja tehtävät, joita et lykkää.",
+  "Bilan de la journée": "Päivän katsaus",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Vahvista jokainen päiväsi mennyt tapaaminen. Kun merkitset sen kalenterissa, se näkyy katsauksessa ”Valmis”, ja päinvastoin. Tänään merkityt muistutukset näkyvät yliviivattuina.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Päivän agenda aikaruudukkona ja seuraava tapaaminen Koti-valikossa. Muistutuksesi näkyvät widgeteissä tapaamistesi rinnalla: napauta ympyrää, niin merkitset muistutuksen tehdyksi avaamatta Pulsea. ”Seuraavaksi”-widgetissä myöhässä olevat muistutukset ovat ensimmäisinä.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Yli 40 kuvaketta, jokainen vaaleana ja tummana, neljässä perheessä: Pulse, Päivämäärä, Värit ja Maat. Päivämäärä-perhe näyttää päivämäärän, Maat-perhe 26 maan värit. Jokainen laite pitää omansa. Pulse-kuvake on ilmainen, muut kuuluvat Pulse Prohon.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Yli 50 teemaa · yli 40 sovelluskuvaketta",
+  "Voir les 142 fonctions": "Katso kaikki 142 toimintoa"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -13430,7 +13532,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "במסך הנעילה, ב־Dynamic Island ובמסך הוראות ההגעה: שעת הגעה, מוקדם או באיחור, והדרך עד דגל הסיום. מתחיל גם כשכבר מאחרים.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 סמלים לבחירה, ביניהם Épure, Contraste, Pulse Week ו־Pulse Timeline. כל מכשיר שומר על הסמל שלו.",
   "Voir les 141 fonctions": "לכל 141 התכונות",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "ציון מתוך 100 ליום שלכם, בארבעה חלקים: פגישות שבוצעו, עדיפויות שסומנו, מפגשי Focus ומשימות שלא דוחים."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "ציון מתוך 100 ליום שלכם, בארבעה חלקים: פגישות שבוצעו, עדיפויות שסומנו, מפגשי Focus ומשימות שלא דוחים.",
+  "Bilan de la journée": "סיכום היום",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "אשר כל פגישה שעברה היום. סימון שלה ביומן מסמן אותה “בוצע” בסיכום, וגם להפך. תזכורות שסימנת היום מופיעות שם מחוקות.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "יומן היום ברשת שעות והפגישה הבאה, במסך הבית. התזכורות שלך מופיעות בווידג׳טים לצד הפגישות: נגיעה בעיגול מסמנת תזכורת בלי לפתוח את Pulse. בווידג׳ט “הבא בתור” תזכורות שעבר זמנן מופיעות ראשונות.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "יותר מ־40 סמלים, כל אחד בבהיר ובכהה, בארבע משפחות: Pulse, תאריך, צבעים ומדינות. משפחת תאריך מציגה תאריך, ומשפחת מדינות את הצבעים של 26 מדינות. כל מכשיר שומר על הסמל שלו. הסמל של Pulse חינמי, והשאר עם Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "מעל 50 ערכות נושא · מעל 40 אייקונים לאפליקציה",
+  "Voir les 142 fonctions": "לכל 142 התכונות"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -14179,7 +14287,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "लॉक स्क्रीन, Dynamic Island और दिशा-निर्देश स्क्रीन पर: पहुँचने का समय, जल्दी या देर, और मंज़िल के झंडे तक आपका रास्ता। आप पहले से देर से चल रहे हों तब भी शुरू होता है।",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 आइकन में से चुनें, जिनमें Épure, Contraste, Pulse Week और Pulse Timeline भी हैं। हर डिवाइस अपना आइकन रखता है।",
   "Voir les 141 fonctions": "सभी 141 फ़ीचर देखें",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "आपके दिन का 100 में से एक स्कोर, चार हिस्सों में: पूरे हुए अपॉइंटमेंट, टिक की गई प्राथमिकताएँ, Focus सत्र और वे काम जिन्हें आप टालते नहीं।"
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "आपके दिन का 100 में से एक स्कोर, चार हिस्सों में: पूरे हुए अपॉइंटमेंट, टिक की गई प्राथमिकताएँ, Focus सत्र और वे काम जिन्हें आप टालते नहीं।",
+  "Bilan de la journée": "दिन की समीक्षा",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "आज की हर बीती अपॉइंटमेंट की पुष्टि करें। कैलेंडर में उस पर टिक करते ही समीक्षा में वह “हो गया” हो जाती है, और उल्टा भी। आज टिक किए गए रिमाइंडर कटे हुए दिखते हैं।",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "होम स्क्रीन पर आज का एजेंडा घंटों वाली ग्रिड में, और अगली अपॉइंटमेंट। आपके रिमाइंडर विजेट में आपकी अपॉइंटमेंट के साथ दिखते हैं: Pulse खोले बिना किसी रिमाइंडर को पूरा करने के लिए गोले पर टैप करें। “अगला” विजेट में समय निकल चुके रिमाइंडर सबसे ऊपर आते हैं।",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 से ज़्यादा आइकन, हर एक लाइट और डार्क में, चार परिवारों में: Pulse, तारीख़, रंग और देश। तारीख़ परिवार एक तारीख़ दिखाता है, देश परिवार 26 देशों के रंग। हर डिवाइस अपना आइकन रखता है। Pulse आइकन मुफ़्त है, बाकी Pulse Pro के साथ।",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50 से ज़्यादा थीम · 40 से ज़्यादा ऐप आइकन",
+  "Voir les 142 fonctions": "सभी 142 फ़ीचर देखें"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -14928,7 +15042,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "A zárolási képernyőn, a Dynamic Islandben és az Útvonalterv képernyőn: érkezési idő, korán vagy késve, és az út a célzászlóig. Akkor is elindul, ha már késésben vagy.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon közül választhatsz, köztük Épure, Contraste, Pulse Week és Pulse Timeline. Minden eszköz megtartja a sajátját.",
   "Voir les 141 fonctions": "Mind a 141 funkció megtekintése",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "100-as skálán mért pontszám a napodról, négy részből: elvégzett találkozók, kipipált prioritások, Fókusz-munkamenetek és feladatok, amelyeket nem halasztasz el."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "100-as skálán mért pontszám a napodról, négy részből: elvégzett találkozók, kipipált prioritások, Fókusz-munkamenetek és feladatok, amelyeket nem halasztasz el.",
+  "Bilan de la journée": "Napi áttekintés",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Erősítsd meg a napod minden lezajlott találkozóját. Ha a naptárban kipipálod, az áttekintésben „Kész” lesz, és fordítva. A ma kipipált emlékeztetők áthúzva jelennek meg.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A napi naptár órarácsban és a következő találkozó a Főképernyőn. Az emlékeztetőid a találkozóid mellett jelennek meg a widgetekben: koppints a körre, és a Pulse megnyitása nélkül kipipálhatod. A „Következő” widgetben a lejárt emlékeztetők kerülnek előre.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Több mint 40 ikon, mindegyik világos és sötét változatban, négy családban: Pulse, Dátum, Színek és Országok. A Dátum család egy dátumot mutat, az Országok család 26 ország színeit. Minden eszköz megtartja a sajátját. A Pulse ikon ingyenes, a többi a Pulse Pro-val jár.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Több mint 50 téma · több mint 40 appikon",
+  "Voir les 142 fonctions": "Mind a 142 funkció megtekintése"
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -15677,7 +15797,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Di Layar Kunci, Dynamic Island, dan layar Petunjuk Arah: jam tiba, lebih awal atau terlambat, dan rute hingga bendera finis. Tetap dimulai saat kamu sudah terlambat.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon untuk dipilih, termasuk Épure, Contraste, Pulse Week, dan Pulse Timeline. Tiap perangkat menyimpan ikonnya sendiri.",
   "Voir les 141 fonctions": "Lihat semua 141 fitur",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor dari 100 untuk harimu, dalam empat bagian: janji temu yang selesai, prioritas yang dicentang, sesi Focus, dan tugas yang tidak kamu tunda."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor dari 100 untuk harimu, dalam empat bagian: janji temu yang selesai, prioritas yang dicentang, sesi Focus, dan tugas yang tidak kamu tunda.",
+  "Bilan de la journée": "Tinjauan hari ini",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Konfirmasi setiap janji temu yang sudah lewat hari ini. Mencentangnya di kalender menandainya “Selesai” di tinjauan, begitu pula sebaliknya. Pengingat yang dicentang hari ini tampil dicoret.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda hari ini dalam kisi jam dan janji temu berikutnya, di Layar Utama. Pengingatmu tampil di widget bersama janji temumu: ketuk lingkaran untuk mencentang satu tanpa membuka Pulse. Di widget “Selanjutnya”, pengingat yang terlambat tampil paling atas.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Lebih dari 40 ikon, masing-masing dalam versi terang dan gelap, dalam empat keluarga: Pulse, Tanggal, Warna, dan Negara. Keluarga Tanggal menampilkan tanggal, keluarga Negara warna 26 negara. Tiap perangkat menyimpan ikonnya sendiri. Ikon Pulse gratis, sisanya dengan Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Lebih dari 50 tema · lebih dari 40 ikon app",
+  "Voir les 142 fonctions": "Lihat semua 142 fitur"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -16426,7 +16552,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Pada Skrin Kunci, dalam Dynamic Island dan pada skrin Arah: masa tiba, awal atau lewat, dan laluan hingga bendera penamat. Ia bermula walaupun anda sudah lewat.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon untuk dipilih, termasuk Épure, Contraste, Pulse Week dan Pulse Timeline. Setiap peranti mengekalkan ikonnya sendiri.",
   "Voir les 141 fonctions": "Lihat kesemua 141 fungsi",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor daripada 100 untuk hari anda, dalam empat bahagian: temu janji yang selesai, keutamaan yang ditanda, sesi Focus dan tugasan yang tidak anda tangguhkan."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Skor daripada 100 untuk hari anda, dalam empat bahagian: temu janji yang selesai, keutamaan yang ditanda, sesi Focus dan tugasan yang tidak anda tangguhkan.",
+  "Bilan de la journée": "Ulasan hari",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Sahkan setiap temu janji hari ini yang sudah berlalu. Menandanya dalam kalendar menjadikannya “Selesai” dalam ulasan, dan sebaliknya. Peringatan yang ditanda hari ini dipaparkan bergaris.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda hari ini dalam grid jam dan temu janji seterusnya, pada Skrin Utama. Peringatan anda dipaparkan dalam widget bersama temu janji anda: ketik bulatan untuk menandanya tanpa membuka Pulse. Dalam widget “Seterusnya”, peringatan yang lewat diletakkan di atas.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Lebih 40 ikon, setiap satu dalam versi cerah dan gelap, dalam empat keluarga: Pulse, Tarikh, Warna dan Negara. Keluarga Tarikh memaparkan tarikh, keluarga Negara warna 26 negara. Setiap peranti mengekalkan ikonnya sendiri. Ikon Pulse percuma, yang lain dengan Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Lebih 50 tema · lebih 40 ikon app",
+  "Voir les 142 fonctions": "Lihat kesemua 142 fungsi"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -17175,7 +17307,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låseskjermen, i Dynamic Island og på Veibeskrivelse-skjermen: ankomsttid, tidlig eller sent, og veien til målflagget. Starter også når du allerede er forsinket.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikoner å velge mellom, blant annet Épure, Contraste, Pulse Week og Pulse Timeline. Hver enhet beholder sitt eget.",
   "Voir les 141 fonctions": "Se alle 141 funksjoner",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En poengsum av 100 for dagen din, i fire deler: avtaler som er gjort, prioriteringer som er krysset av, Fokusøkter og oppgaver du ikke utsetter."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "En poengsum av 100 for dagen din, i fire deler: avtaler som er gjort, prioriteringer som er krysset av, Fokusøkter og oppgaver du ikke utsetter.",
+  "Bilan de la journée": "Dagsoppsummering",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Bekreft hver avtale fra dagen din når den er over. Huker du den av i kalenderen, står den som «Ferdig» i oppsummeringen, og omvendt. Påminnelser du har huket av i dag, vises overstreket.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens kalender som tidsrutenett og neste avtale, på Hjem-skjermen. Påminnelsene dine vises i widgetene sammen med avtalene dine: trykk på sirkelen for å huke av én uten å åpne Pulse. I widgeten «Neste» kommer forfalte påminnelser først.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Over 40 ikoner, hver i lys og mørk, i fire familier: Pulse, Dato, Farger og Land. Familien Dato viser en dato, familien Land fargene til 26 land. Hver enhet beholder sitt eget. Pulse-ikonet er gratis, de andre følger med Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Over 50 temaer · over 40 appikoner",
+  "Voir les 142 fonctions": "Se alle 142 funksjoner"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -17924,7 +18062,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na ekranie blokady, w Dynamic Island i na ekranie Wskazówki: godzina przyjazdu, przed czasem lub spóźnienie oraz droga do flagi mety. Uruchamia się także, gdy już jesteś spóźniony.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon do wyboru, w tym Épure, Contraste, Pulse Week i Pulse Timeline. Każde urządzenie zachowuje swoją.",
   "Voir les 141 fonctions": "Zobacz wszystkie 141 funkcji",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocena Twojego dnia na 100, w czterech częściach: zrobione spotkania, odhaczone priorytety, sesje Focus i zadania, których nie odkładasz."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocena Twojego dnia na 100, w czterech częściach: zrobione spotkania, odhaczone priorytety, sesje Focus i zadania, których nie odkładasz.",
+  "Bilan de la journée": "Przegląd dnia",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potwierdź każdą minioną wizytę z twojego dnia. Odhaczenie jej w kalendarzu oznacza ją jako „Zrobione” w przeglądzie, i odwrotnie. Przypomnienia odhaczone dzisiaj są tam przekreślone.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Plan dnia w siatce godzinowej i następna wizyta na ekranie początkowym. Twoje przypomnienia pojawiają się w widżetach obok wizyt: stuknij kółko, aby odhaczyć jedno bez otwierania Pulse. W widżecie „Dalej” zaległe przypomnienia są na górze.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Ponad 40 ikon, każda w wersji jasnej i ciemnej, w czterech rodzinach: Pulse, Data, Kolory i Kraje. Rodzina Data pokazuje datę, rodzina Kraje barwy 26 krajów. Każde urządzenie zachowuje swoją. Ikona Pulse jest bezpłatna, pozostałe z Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Ponad 50 motywów · ponad 40 ikon aplikacji",
+  "Voir les 142 fonctions": "Zobacz wszystkie 142 funkcje"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -18673,7 +18817,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Pe ecranul de blocare, în Dynamic Island și pe ecranul Indicații: ora sosirii, mai devreme sau cu întârziere, și drumul până la steagul de sosire. Pornește și când deja întârzii.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 de pictograme la alegere, printre care Épure, Contraste, Pulse Week și Pulse Timeline. Fiecare dispozitiv o păstrează pe a lui.",
   "Voir les 141 fonctions": "Vezi toate cele 141 de funcții",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "O notă din 100 pentru ziua ta, în patru părți: întâlniri făcute, priorități bifate, sesiuni Focus și sarcini pe care nu le amâni."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "O notă din 100 pentru ziua ta, în patru părți: întâlniri făcute, priorități bifate, sesiuni Focus și sarcini pe care nu le amâni.",
+  "Bilan de la journée": "Bilanțul zilei",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirmă fiecare întâlnire trecută din ziua ta. Bifată în calendar, apare „Gata” în bilanț, și invers. Mementourile bifate azi apar tăiate.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda zilei pe grilă orară și următoarea întâlnire, pe ecranul principal. Mementourile tale apar în widgeturi lângă întâlnirile tale: atinge cercul ca să bifezi unul fără să deschizi Pulse. În widgetul „Următorul”, mementourile întârziate apar primele.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Peste 40 de pictograme, fiecare în variantă luminoasă și întunecată, în patru familii: Pulse, Dată, Culori și Țări. Familia Dată arată o dată, familia Țări culorile a 26 de țări. Fiecare dispozitiv o păstrează pe a lui. Pictograma Pulse e gratuită, celelalte vin cu Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Peste 50 de teme · peste 40 de pictograme de aplicație",
+  "Voir les 142 fonctions": "Vezi toate cele 142 de funcții"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -19422,7 +19572,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na uzamknutej obrazovke, v Dynamic Island a na obrazovke Navigácia: čas príchodu, náskok či meškanie a cesta až k cieľovej vlajke. Spustí sa aj vtedy, keď už meškáš.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon na výber vrátane Épure, Contraste, Pulse Week a Pulse Timeline. Každé zariadenie si nechá svoju.",
   "Voir les 141 fonctions": "Pozrieť všetkých 141 funkcií",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnotenie tvojho dňa zo 100, v štyroch častiach: splnené stretnutia, odškrtnuté priority, Focus sedenia a úlohy, ktoré neodkladáš."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnotenie tvojho dňa zo 100, v štyroch častiach: splnené stretnutia, odškrtnuté priority, Focus sedenia a úlohy, ktoré neodkladáš.",
+  "Bilan de la journée": "Prehľad dňa",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potvrď každé stretnutie dňa, ktoré už prebehlo. Keď ho odškrtneš v kalendári, v prehľade bude „Hotovo“, a naopak. Pripomienky odškrtnuté dnes sa zobrazia prečiarknuté.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dnešný program v hodinovej mriežke a ďalšie stretnutie na ploche. Tvoje pripomienky sa zobrazujú vo widgetoch spolu so stretnutiami: ťukni na krúžok a odškrtneš ju bez otvorenia Pulse. Vo widgete „Ďalej“ sú pripomienky po termíne navrchu.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Viac ako 40 ikon, každá vo svetlej aj tmavej verzii, v štyroch rodinách: Pulse, Dátum, Farby a Krajiny. Rodina Dátum zobrazuje dátum, rodina Krajiny farby 26 krajín. Každé zariadenie si nechá svoju. Ikona Pulse je zadarmo, ostatné s Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Viac ako 50 tém · viac ako 40 ikon appky",
+  "Voir les 142 fonctions": "Pozrieť všetkých 142 funkcií"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -20171,7 +20327,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "På låsskärmen, i Dynamic Island och på skärmen Vägbeskrivning: ankomsttid, tidig eller sen, och vägen fram till målflaggan. Startar även när du redan är sen.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 symboler att välja bland, bland annat Épure, Contraste, Pulse Week och Pulse Timeline. Varje enhet behåller sin egen.",
   "Voir les 141 fonctions": "Se alla 141 funktioner",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ett betyg av 100 för din dag, i fyra delar: möten gjorda, prioriteringar avbockade, Fokuspass och uppgifter du inte skjuter upp."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ett betyg av 100 för din dag, i fyra delar: möten gjorda, prioriteringar avbockade, Fokuspass och uppgifter du inte skjuter upp.",
+  "Bilan de la journée": "Dagsgenomgång",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Bekräfta varje möte under dagen som har passerat. Bockar du av det i kalendern blir det ”Klar” i genomgången, och tvärtom. Påminnelser du bockat av i dag visas överstrukna.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens schema i ett tidsrutnät och nästa möte, på hemskärmen. Dina påminnelser visas i dina widgets tillsammans med dina möten: tryck på cirkeln för att bocka av en utan att öppna Pulse. I widgeten ”Härnäst” kommer försenade påminnelser först.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Över 40 symboler, var och en i ljust och mörkt, i fyra familjer: Pulse, Datum, Färger och Länder. Familjen Datum visar ett datum, familjen Länder färgerna från 26 länder. Varje enhet behåller sin egen. Pulse-symbolen är gratis, de andra ingår i Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Över 50 teman · över 40 appikoner",
+  "Voir les 142 fonctions": "Se alla 142 funktioner"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -20920,7 +21082,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "บนหน้าจอล็อก ใน Dynamic Island และบนหน้าจอเส้นทาง: เวลาถึง เร็วหรือช้า และเส้นทางไปจนถึงธงเส้นชัย เริ่มทำงานแม้คุณจะสายอยู่แล้ว",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "ไอคอนให้เลือก 21 แบบ รวมถึง Épure, Contraste, Pulse Week และ Pulse Timeline แต่ละอุปกรณ์ใช้ไอคอนของตัวเอง",
   "Voir les 141 fonctions": "ดูฟังก์ชันทั้ง 141 รายการ",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "คะแนนเต็ม 100 ของวันของคุณ แบ่งเป็นสี่ส่วน: นัดหมายที่ทำแล้ว ลำดับความสำคัญที่ติ๊กแล้ว เซสชัน Focus และงานที่คุณไม่เลื่อนออกไป"
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "คะแนนเต็ม 100 ของวันของคุณ แบ่งเป็นสี่ส่วน: นัดหมายที่ทำแล้ว ลำดับความสำคัญที่ติ๊กแล้ว เซสชัน Focus และงานที่คุณไม่เลื่อนออกไป",
+  "Bilan de la journée": "ทบทวนวัน",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "ยืนยันนัดหมายที่ผ่านไปแล้วของวันนี้ทีละรายการ ติ๊กในปฏิทินแล้วจะเป็น “เสร็จแล้ว” ในการทบทวน และกลับกันก็ได้ การเตือนที่ติ๊กวันนี้จะแสดงแบบขีดฆ่า",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "ปฏิทินวันนี้แบบตารางเวลาและนัดหมายถัดไป บนหน้าจอโฮม การเตือนของคุณแสดงในวิดเจ็ตพร้อมนัดหมาย แตะวงกลมเพื่อทำเครื่องหมายว่าเสร็จโดยไม่ต้องเปิด Pulse ในวิดเจ็ต “ถัดไป” การเตือนที่เลยกำหนดจะขึ้นก่อน",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "ไอคอนมากกว่า 40 แบบ แต่ละแบบมีทั้งสว่างและมืด แบ่งเป็นสี่กลุ่ม: Pulse, วันที่, สี และประเทศ กลุ่มวันที่แสดงวันที่ กลุ่มประเทศใช้สีของ 26 ประเทศ แต่ละอุปกรณ์ใช้ไอคอนของตัวเอง ไอคอน Pulse ฟรี ที่เหลือใช้ได้กับ Pulse Pro",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50+ ธีม · ไอคอนแอป 40+ แบบ",
+  "Voir les 142 fonctions": "ดูฟังก์ชันทั้ง 142 รายการ"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -21669,7 +21837,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На екрані блокування, в Dynamic Island і на екрані «Маршрут»: час прибуття, раніше чи пізніше та шлях до фінішного прапорця. Запускається, навіть якщо ти вже запізнюєшся.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 іконка на вибір, серед них Épure, Contraste, Pulse Week і Pulse Timeline. Кожен пристрій має свою.",
   "Voir les 141 fonctions": "Переглянути 141 функцію",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оцінка твого дня зі 100, з чотирьох частин: виконані зустрічі, позначені пріоритети, сесії Focus і завдання, які ти не відкладаєш."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оцінка твого дня зі 100, з чотирьох частин: виконані зустрічі, позначені пріоритети, сесії Focus і завдання, які ти не відкладаєш.",
+  "Bilan de la journée": "Підсумок дня",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Підтверджуй кожну зустріч дня, що вже минула. Позначка в календарі ставить її як «Готово» у підсумку, і навпаки. Нагадування, позначені сьогодні, там закреслені.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Розклад дня в погодинній сітці і наступна зустріч на Початковому екрані. Нагадування показуються у віджетах разом із зустрічами: торкнися кружечка, щоб позначити нагадування, не відкриваючи Pulse. У віджеті «Далі» прострочені нагадування йдуть першими.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Понад 40 іконок, кожна у світлому й темному варіанті, у чотирьох сімействах: Pulse, Дата, Кольори та Країни. Сімейство «Дата» показує дату, сімейство «Країни» кольори 26 країн. Кожен пристрій має свою. Іконка Pulse безплатна, решта з Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Понад 50 тем · понад 40 іконок застосунку",
+  "Voir les 142 fonctions": "Переглянути всі 142 функції"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -22418,7 +22592,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "在鎖定畫面、Dynamic Island 和路線畫面上顯示抵達時間、提早或遲到，以及通往終點旗幟的路線。即使已經遲到也會啟動。",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 款圖像可選，包括 Épure、Contraste、Pulse Week 和 Pulse Timeline。每台裝置各用各的。",
   "Voir les 141 fonctions": "查看全部 141 項功能",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "以 100 分為滿分，為你的一天打分，分為四個部分：完成的行程、勾選的優先事項、專注時段，以及你沒有延後的任務。"
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "以 100 分為滿分，為你的一天打分，分為四個部分：完成的行程、勾選的優先事項、專注時段，以及你沒有延後的任務。",
+  "Bilan de la journée": "今日回顧",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "逐一確認今天已過去的行程。在行事曆中勾選後，回顧中會顯示為「完成」，反之亦然。今天勾選的提醒事項會以刪除線顯示。",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "在主畫面上顯示今天的時間格行程和下一個行程。提醒事項也會和行程一起顯示在小工具中，點一下圓圈即可勾選，不必打開 Pulse。在「接下來」小工具中，逾期的提醒事項排在最前面。",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 多款圖像，每款都有淺色和深色版本，分為四個系列：Pulse、日期、顏色和國家。日期系列顯示一個日期，國家系列採用 26 個國家的配色。每台裝置各用各的。Pulse 圖像免費，其餘隨 Pulse Pro 提供。",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "50 款以上主題 · 40 款以上 App 圖示",
+  "Voir les 142 fonctions": "查看全部 142 項功能"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -23167,7 +23347,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "A la pantalla de bloqueig, a la Dynamic Island i a la pantalla Direcció: hora d'arribada, avançat o tard, i el camí fins a la bandera d'arribada. S'inicia fins i tot quan ja vas tard.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 icones per triar, entre elles Épure, Contraste, Pulse Week i Pulse Timeline. Cada dispositiu conserva la seva.",
   "Voir les 141 fonctions": "Veure les 141 funcions",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 del teu dia, en quatre parts: cites fetes, prioritats marcades, sessions Focus i tasques que no ajornes."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Una nota sobre 100 del teu dia, en quatre parts: cites fetes, prioritats marcades, sessions Focus i tasques que no ajornes.",
+  "Bilan de la journée": "Repàs del dia",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Confirma cada cita ja passada del teu dia. Marcar-la a l'agenda la posa com a «Fet» al repàs, i a l'inrevés. Els recordatoris marcats avui hi apareixen ratllats.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "L'agenda del dia en graella horària i la propera cita, a la pantalla d'inici. Els teus recordatoris apareixen als widgets al costat de les teves cites: toca el cercle per marcar-ne un sense obrir Pulse. Al widget «Següent», els recordatoris endarrerits surten primer.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Més de 40 icones, cadascuna en clar i en fosc, en quatre famílies: Pulse, Data, Colors i Països. La família Data mostra una data, la família Països els colors de 26 països. Cada dispositiu conserva la seva. La icona Pulse és gratuïta, les altres amb Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Més de 50 temes · més de 40 icones d'app",
+  "Voir les 142 fonctions": "Veure les 142 funcions"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -23916,7 +24102,13 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na zaključanom zaslonu, u Dynamic Islandu i na zaslonu Upute: vrijeme dolaska, ranije ili kasnije te put do zastavice cilja. Pokreće se i kada već kasniš.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikona za odabir, među njima Épure, Contraste, Pulse Week i Pulse Timeline. Svaki uređaj zadržava svoju.",
   "Voir les 141 fonctions": "Pogledaj 141 funkciju",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocjena tvog dana od 100, u četiri dijela: obavljeni termini, označeni prioriteti, Focus sesije i zadaci koje ne odgađaš."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocjena tvog dana od 100, u četiri dijela: obavljeni termini, označeni prioriteti, Focus sesije i zadaci koje ne odgađaš.",
+  "Bilan de la journée": "Pregled dana",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potvrdi svaki termin iz dana koji je prošao. Kad ga označiš u kalendaru, u pregledu postaje „Gotovo”, i obrnuto. Podsjetnici označeni danas prikazuju se precrtani.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Raspored dana u satnoj mreži i sljedeći termin na početnom zaslonu. Tvoji podsjetnici prikazuju se u widgetima uz termine: dodirni krug da označiš jedan bez otvaranja Pulsea. U widgetu „Sljedeće” zakašnjeli podsjetnici su na vrhu.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Više od 40 ikona, svaka u svijetloj i tamnoj inačici, u četiri obitelji: Pulse, Datum, Boje i Zemlje. Obitelj Datum prikazuje datum, obitelj Zemlje boje 26 zemalja. Svaki uređaj zadržava svoju. Ikona Pulse je besplatna, ostale uz Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Više od 50 tema · više od 40 ikona aplikacije",
+  "Voir les 142 fonctions": "Pogledaj sve 142 funkcije"
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -24665,6 +24857,12 @@ window.PC_I18N = {
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na zamčené obrazovce, v Dynamic Island a na obrazovce Navigace: čas příjezdu, náskok či zpoždění a cesta až k cílové vlajce. Spustí se i tehdy, když už máš zpoždění.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon na výběr, mezi nimi Épure, Contraste, Pulse Week a Pulse Timeline. Každé zařízení si nechá svou.",
   "Voir les 141 fonctions": "Zobrazit všech 141 funkcí",
-  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnocení tvého dne ze 100, ve čtyřech částech: splněné schůzky, odškrtnuté priority, Focus sezení a úkoly, které neodkládáš."
+  "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Hodnocení tvého dne ze 100, ve čtyřech částech: splněné schůzky, odškrtnuté priority, Focus sezení a úkoly, které neodkládáš.",
+  "Bilan de la journée": "Přehled dne",
+  "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potvrď každou schůzku dne, která už proběhla. Když ji odškrtneš v kalendáři, v přehledu bude „Hotovo“, a naopak. Připomínky odškrtnuté dnes se zobrazí přeškrtnuté.",
+  "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dnešní program v hodinové mřížce a další schůzka na ploše. Tvoje připomínky se zobrazují ve widgetech spolu se schůzkami: klepni na kroužek a odškrtneš ji bez otevření Pulse. Ve widgetu „Další“ jsou připomínky po termínu nahoře.",
+  "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Přes 40 ikon, každá ve světlé i tmavé verzi, ve čtyřech rodinách: Pulse, Datum, Barvy a Země. Rodina Datum ukazuje datum, rodina Země barvy 26 zemí. Každé zařízení si nechá svou. Ikona Pulse je zdarma, ostatní s Pulse Pro.",
+  "Plus de 50 thèmes · plus de 40 icônes d'app": "Přes 50 motivů · přes 40 ikon aplikace",
+  "Voir les 142 fonctions": "Zobrazit všech 142 funkcí"
  }
 };
