@@ -4,7 +4,7 @@
 
 **Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.3.17 est disponible dès maintenant sur l'App Store.
 
-La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé. Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
+La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé (Pulse Pro). Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
 
 La version 2.3.17 met tes rappels dans les widgets, avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse (iOS 17 ou macOS 14 minimum), et dans le widget À venir, ceux en retard passent en tête. Dans Focus, le bilan de la journée suit ton agenda : un rendez-vous coché dans l'agenda y passe en « Fait », et l'inverse. Profil > Icône range plus de 40 icônes, chacune en clair et en sombre, en quatre familles dont une aux couleurs de 26 pays, et chaque appareil garde la sienne.
 
@@ -18,7 +18,7 @@ Elle s'ajoute à la 2.3.15, qui a apporté Bloquer mes créneaux (tes rendez-vou
 - Repère ce qui revient et te rappelle de reprendre rendez-vous.
 - Met la météo dans chaque journée (WeatherKit).
 - Répond à tes questions sur ton agenda avec l'IA d'Apple (Foundation Models, et Private Cloud Compute pour les demandes longues) : sans compte, et rien n'est conservé.
-- Propose 21 modules complémentaires, comme les notes de frais et le calendrier sportif, inclus dans Pulse Pro ou à l'unité.
+- Propose 20 modules complémentaires, comme les notes de frais et les horaires décalés, tous inclus dans Pulse Pro ; 17 se vendent aussi à l'unité, deux sont gratuits.
 
 ### À propos de Pulse Calendar
 Pulse Calendar est développé par Mehdi Salmi, développeur indépendant à Paris, et édité par PULSE. Il est natif sur iPhone, iPad, Mac et Apple Watch, prêt pour l'iPhone Duo, disponible en 34 langues, et construit de bout en bout sur les frameworks Apple : Foundation Models, WeatherKit, HealthKit, WidgetKit et Live Activities, App Intents, SwiftUI, Mac Catalyst et StoreKit 2.

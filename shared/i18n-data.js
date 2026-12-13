@@ -665,10 +665,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Your teaching timetable, your classes and your key dates, finally in one place.",
   "Papiers": "Documents",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passport, ID card, driving licence, warranties: take a photo of the document, Pulse reads the expiry date and reminds you early enough to renew it.",
-  "Les 21 modules complémentaires": "All 21 add-on modules",
   "Voir les 117 fonctions": "See all 117 features",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "The full list of Pulse Calendar features: appointments, calendar, reminders, notes, trackers, focus, insights, Apple's private AI, widgets, themes, iPad, Mac, Apple Watch and 21 modules.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modules for particular lives. All included in Pulse Pro, most also sold individually.",
   "Rendez-vous privé": "Private appointment",
   "Bloquer mes créneaux": "Block my time slots",
   "Pour consultation seulement": "View only",
@@ -735,7 +732,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Today's agenda in an hourly grid and your next appointment, on the Home Screen. Your reminders show up in your widgets alongside your appointments: tap the circle to check one off without opening Pulse. In the Up next widget, overdue reminders come first.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "More than 40 icons, each in light and dark, in four families: Pulse, Date, Colors and Countries. The Date family shows a date, the Countries family the colors of 26 countries. Each device keeps its own. The Pulse icon is free, the others come with Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50+ themes · 40+ app icons",
-  "Voir les 142 fonctions": "See all 142 features"
+  "Les 20 modules complémentaires": "All 20 add-on modules",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modules for particular lives. All included in Pulse Pro, most also sold individually.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "The full list of Pulse Calendar features: appointments, calendar, reminders, notes, trackers, focus, insights, Apple's private AI, widgets, themes, iPad, Mac, Apple Watch and 20 modules.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "All included in Pulse Pro, most also sold individually."
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1402,10 +1402,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Dein Stundenplan als Lehrkraft, deine Klassen und deine wichtigen Termine, endlich an einem Ort.",
   "Papiers": "Dokumente",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Reisepass, Personalausweis, Führerschein, Garantien: Du fotografierst das Dokument, Pulse liest das Ablaufdatum und erinnert dich früh genug an die Verlängerung.",
-  "Les 21 modules complémentaires": "Alle 21 Zusatzmodule",
   "Voir les 117 fonctions": "Alle 117 Funktionen ansehen",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Die vollständige Liste der Funktionen von Pulse Calendar: Termine, Kalender, Erinnerungen, Notizen, Tracker, Fokus, Analysen, Apples private KI, Widgets, Themes, iPad, Mac, Apple Watch und 21 Module.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 Module für besondere Lebenslagen. Alle in Pulse Pro enthalten, die meisten auch einzeln.",
   "Rendez-vous privé": "Privater Termin",
   "Bloquer mes créneaux": "Meine Zeiten blockieren",
   "Pour consultation seulement": "Nur zur Übersicht",
@@ -1472,7 +1469,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Die heutigen Termine im Stundenraster und der nächste Termin, auf dem Home-Bildschirm. Deine Erinnerungen erscheinen in deinen Widgets neben deinen Terminen: Tippe auf den Kreis, um eine abzuhaken, ohne Pulse zu öffnen. Im Widget „Als Nächstes“ stehen überfällige Erinnerungen ganz oben.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Über 40 Symbole, jedes hell und dunkel, in vier Familien: Pulse, Datum, Farben und Länder. Die Familie Datum zeigt ein Datum, die Familie Länder die Farben von 26 Ländern. Jedes Gerät behält sein eigenes. Das Pulse-Symbol ist gratis, die anderen gibt es mit Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Über 50 Themes · über 40 App-Icons",
-  "Voir les 142 fonctions": "Alle 142 Funktionen ansehen"
+  "Les 20 modules complémentaires": "Alle 20 Zusatzmodule",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 Module für besondere Lebenslagen. Alle in Pulse Pro enthalten, die meisten auch einzeln.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Die vollständige Liste der Funktionen von Pulse Calendar: Termine, Kalender, Erinnerungen, Notizen, Tracker, Fokus, Analysen, Apples private KI, Widgets, Themes, iPad, Mac, Apple Watch und 20 Module.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Alle in Pulse Pro enthalten, die meisten auch einzeln."
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2138,10 +2138,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Tu horario de profe, tus grupos y tus fechas clave, por fin en un solo lugar.",
   "Papiers": "Documentos",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pasaporte, documento de identidad, carné de conducir, garantías: haces una foto del documento, Pulse lee la fecha de caducidad y te avisa con tiempo para renovarlo.",
-  "Les 21 modules complémentaires": "Los 21 módulos complementarios",
   "Voir les 117 fonctions": "Ver las 117 funciones",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "La lista completa de funciones de Pulse Calendar: citas, calendario, recordatorios, notas, seguimientos, focus, análisis, IA privada de Apple, widgets, temas, iPad, Mac, Apple Watch y 21 módulos.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 módulos para vidas particulares. Todos incluidos en Pulse Pro, la mayoría también por separado.",
   "Rendez-vous privé": "Cita privada",
   "Bloquer mes créneaux": "Bloquear mis franjas",
   "Pour consultation seulement": "Solo para consultar",
@@ -2208,7 +2205,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "La agenda del día en cuadrícula horaria y la próxima cita, en la pantalla de inicio. Tus recordatorios aparecen en tus widgets junto a tus citas: toca el círculo para marcar uno sin abrir Pulse. En el widget «Próximas», los recordatorios atrasados van primero.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Más de 40 iconos, cada uno en claro y oscuro, en cuatro familias: Pulse, Fecha, Colores y Países. La familia Fecha muestra una fecha, y la familia Países los colores de 26 países. Cada dispositivo conserva el suyo. El icono Pulse es gratis, los demás con Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Más de 50 temas · más de 40 iconos de app",
-  "Voir les 142 fonctions": "Ver las 142 funciones"
+  "Les 20 modules complémentaires": "Los 20 módulos complementarios",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 módulos para vidas particulares. Todos incluidos en Pulse Pro, la mayoría también por separado.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "La lista completa de funciones de Pulse Calendar: citas, calendario, recordatorios, notas, seguimientos, focus, análisis, IA privada de Apple, widgets, temas, iPad, Mac, Apple Watch y 20 módulos.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Todos incluidos en Pulse Pro, la mayoría también por separado."
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -2883,10 +2883,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "先生としての時間割、クラス、大事な日程を、ようやくひとつの場所に。",
   "Papiers": "書類",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "パスポート、身分証明書、運転免許証、保証書。書類を撮影すると、Pulseが有効期限を読み取り、更新に間に合うよう早めにお知らせします。",
-  "Les 21 modules complémentaires": "21の追加モジュールすべて",
   "Voir les 117 fonctions": "117の機能をすべて見る",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendarの全機能：予定、カレンダー、リマインダー、メモ、トラッキング、集中、分析、AppleのプライベートなAI、ウィジェット、テーマ、iPad、Mac、Apple Watch、そして21のモジュール。",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "それぞれの暮らしに合わせた21のモジュール。すべてPulse Proに含まれ、ほとんどは単品でも購入できます。",
   "Rendez-vous privé": "非公開の予定",
   "Bloquer mes créneaux": "自分の時間をブロック",
   "Pour consultation seulement": "閲覧のみ",
@@ -2953,7 +2950,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "今日の予定を時間軸のグリッドで、そして次の予定を、ホーム画面に。リマインダーも予定と一緒にウィジェットに表示され、丸をタップすればPulseを開かずに完了にできます。「次の予定」ウィジェットでは、期限を過ぎたリマインダーが先頭に来ます。",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40種類以上のアイコンを、それぞれライトとダークで。Pulse、日付、カラー、国の4つのファミリーに分かれています。日付は日付入り、国は26か国の色。デバイスごとに別のアイコンを使えます。Pulseアイコンは無料、ほかはPulse Proで使えます。",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50種類以上のテーマ・40種類以上のアプリアイコン",
-  "Voir les 142 fonctions": "142の機能をすべて見る"
+  "Les 20 modules complémentaires": "20の追加モジュールすべて",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "それぞれの暮らしに合わせた20のモジュール。すべてPulse Proに含まれ、ほとんどは単品でも購入できます。",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendarの全機能：予定、カレンダー、リマインダー、メモ、トラッキング、集中、分析、AppleのプライベートなAI、ウィジェット、テーマ、iPad、Mac、Apple Watch、そして20のモジュール。",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "すべてPulse Proに含まれ、ほとんどは単品でも購入できます。"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -3635,10 +3635,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "교사 시간표, 학급, 중요한 일정을 드디어 한곳에서 관리해요.",
   "Papiers": "서류",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "여권, 신분증, 운전면허증, 보증서: 서류를 촬영하면 Pulse가 만료일을 읽고, 갱신할 시간이 충분하도록 미리 알려 드려요.",
-  "Les 21 modules complémentaires": "추가 모듈 21개 모두",
   "Voir les 117 fonctions": "117가지 기능 모두 보기",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendar 전체 기능: 일정, 캘린더, 미리 알림, 메모, 트래킹, 집중, 분석, Apple의 비공개 AI, 위젯, 테마, iPad, Mac, Apple Watch, 그리고 21개 모듈.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "저마다의 생활을 위한 21개 모듈. 모두 Pulse Pro에 포함되고, 대부분은 따로 구입할 수도 있어요.",
   "Rendez-vous privé": "비공개 일정",
   "Bloquer mes créneaux": "내 시간 막아두기",
   "Pour consultation seulement": "보기 전용",
@@ -3705,7 +3702,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "오늘 일정을 시간표 그리드로, 다음 일정까지 홈 화면에. 미리 알림도 일정과 함께 위젯에 표시되고, 동그라미를 탭하면 Pulse를 열지 않고 체크할 수 있어요. “다음 일정” 위젯에서는 기한이 지난 미리 알림이 맨 위에 와요.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40가지가 넘는 아이콘을 각각 라이트와 다크로, Pulse, 날짜, 색상, 국가의 네 가지 계열로 나눴어요. 날짜 계열은 날짜를 보여 주고, 국가 계열은 26개국의 색을 담았어요. 기기마다 자기 아이콘을 따로 유지해요. Pulse 아이콘은 무료, 나머지는 Pulse Pro로 써요.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50가지 이상의 테마 · 40가지 이상의 앱 아이콘",
-  "Voir les 142 fonctions": "142가지 기능 모두 보기"
+  "Les 20 modules complémentaires": "추가 모듈 20개 모두",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "저마다의 생활을 위한 20개 모듈. 모두 Pulse Pro에 포함되고, 대부분은 따로 구입할 수도 있어요.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendar 전체 기능: 일정, 캘린더, 미리 알림, 메모, 트래킹, 집중, 분석, Apple의 비공개 AI, 위젯, 테마, iPad, Mac, Apple Watch, 그리고 20개 모듈.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "모두 Pulse Pro에 포함되고, 대부분은 따로 구입할 수도 있어요."
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -4382,10 +4382,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "جدول حصصك كمعلّم، وصفوفك ومواعيدك المهمة، أخيرًا في مكان واحد.",
   "Papiers": "الوثائق",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "جواز السفر، بطاقة الهوية، رخصة القيادة، الضمانات: تصوّر الوثيقة، فيقرأ Pulse تاريخ الانتهاء وينبّهك مبكرًا بما يكفي لتجديدها.",
-  "Les 21 modules complémentaires": "جميع الوحدات الإضافية الـ21",
   "Voir les 117 fonctions": "عرض الميزات الـ 117",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "القائمة الكاملة لميزات Pulse Calendar: المواعيد، الأجندة، التذكيرات، الملاحظات، المتابعات، التركيز، التحليلات، ذكاء Apple الاصطناعي الخاص، الويدجت، السمات، iPad، Mac، Apple Watch و21 وحدة.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 وحدة لحياة مختلفة. كلها مضمّنة في Pulse Pro، ومعظمها متاح منفردًا أيضًا.",
   "Rendez-vous privé": "موعد خاص",
   "Bloquer mes créneaux": "حجز أوقاتي",
   "Pour consultation seulement": "للاطلاع فقط",
@@ -4452,7 +4449,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "أجندة اليوم في شبكة ساعات والموعد التالي، على الشاشة الرئيسية. تظهر تذكيراتك في الويدجت مع مواعيدك: المس الدائرة لإنجاز تذكير دون فتح Pulse. وفي ويدجت «التالي» تأتي التذكيرات المتأخرة أولًا.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "أكثر من 40 أيقونة، لكل منها نسخة فاتحة وداكنة، في أربع عائلات: Pulse والتاريخ والألوان والبلدان. عائلة التاريخ تعرض تاريخًا، وعائلة البلدان ألوان 26 بلدًا. ولكل جهاز أيقونته. أيقونة Pulse مجانية، والبقية مع Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "أكثر من 50 سمة · أكثر من 40 أيقونة للتطبيق",
-  "Voir les 142 fonctions": "عرض الميزات الـ 142"
+  "Les 20 modules complémentaires": "جميع الوحدات الإضافية الـ20",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 وحدة لحياة مختلفة. كلها مضمّنة في Pulse Pro، ومعظمها متاح منفردًا أيضًا.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "القائمة الكاملة لميزات Pulse Calendar: المواعيد، الأجندة، التذكيرات، الملاحظات، المتابعات، التركيز، التحليلات، ذكاء Apple الاصطناعي الخاص، الويدجت، السمات، iPad، Mac، Apple Watch و20 وحدة.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "كلها مضمّنة في Pulse Pro، ومعظمها متاح منفردًا أيضًا."
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -5126,10 +5126,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Ваше расписание учителя, ваши классы и важные даты наконец в одном месте.",
   "Papiers": "Документы",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Паспорт, удостоверение личности, права, гарантии: вы фотографируете документ, Pulse считывает дату окончания срока и напоминает заранее, чтобы вы успели его заменить.",
-  "Les 21 modules complémentaires": "Все 21 дополнительный модуль",
   "Voir les 117 fonctions": "Смотреть все 117 функций",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Полный список функций Pulse Calendar: встречи, календарь, напоминания, заметки, трекеры, фокус, аналитика, приватный ИИ Apple, виджеты, темы, iPad, Mac, Apple Watch и 21 модуль.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 модуль для особых жизненных ситуаций. Все включены в Pulse Pro, большинство можно купить и по отдельности.",
   "Rendez-vous privé": "Личная встреча",
   "Bloquer mes créneaux": "Блокировать моё время",
   "Pour consultation seulement": "Только для просмотра",
@@ -5189,14 +5186,17 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "В Динамике Pulse: две главные причины и четыре настоящие части оценки. Коснитесь дня, чтобы увидеть подробности: выполненные и невыполненные встречи, приоритеты, сессии Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На экране блокировки, в Dynamic Island и на экране «Маршрут»: время прибытия, раньше или позже и путь до финишного флажка. Запускается, даже если Вы уже опаздываете.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 иконка на выбор, среди них Épure, Contraste, Pulse Week и Pulse Timeline. На каждом устройстве своя.",
-  "Voir les 141 fonctions": "Смотреть 141 функцию",
+  "Voir les 141 fonctions": "Смотреть все 141 функции",
   "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оценка Вашего дня из 100, из четырёх частей: выполненные встречи, отмеченные приоритеты, сессии Focus и задачи, которые Вы не откладываете.",
   "Bilan de la journée": "Обзор дня",
   "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Отмечай каждую прошедшую встречу дня. Отметка в календаре ставит её как «Готово» в обзоре, и наоборот. Напоминания, отмеченные сегодня, видны там зачёркнутыми.",
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Расписание дня в почасовой сетке и следующая встреча на экране «Домой». Напоминания показываются в виджетах вместе со встречами: коснись кружка, чтобы отметить напоминание, не открывая Pulse. В виджете «Далее» просроченные напоминания идут первыми.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Более 40 иконок, каждая в светлом и тёмном варианте, в четырёх семействах: Pulse, Дата, Цвета и Страны. В семействе «Дата» на иконке дата, в семействе «Страны» цвета 26 стран. На каждом устройстве своя. Иконка Pulse бесплатна, остальные с Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Более 50 тем · более 40 иконок приложения",
-  "Voir les 142 fonctions": "Смотреть все 142 функции"
+  "Les 20 modules complémentaires": "Все 20 дополнительный модуль",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 модуль для особых жизненных ситуаций. Все включены в Pulse Pro, большинство можно купить и по отдельности.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Полный список функций Pulse Calendar: встречи, календарь, напоминания, заметки, трекеры, фокус, аналитика, приватный ИИ Apple, виджеты, темы, iPad, Mac, Apple Watch и 20 модуль.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Все включены в Pulse Pro, большинство можно купить и по отдельности."
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -5878,10 +5878,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "你的教师课表、班级和重要日期，终于集中在一处。",
   "Papiers": "证件",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "护照、身份证、驾照、保修单：你给证件拍张照，Pulse 读出到期日期，并提前足够的时间提醒你去办理。",
-  "Les 21 modules complémentaires": "全部 21 个附加模块",
   "Voir les 117 fonctions": "查看全部 117 项功能",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendar 完整功能列表：日程、日历、提醒事项、笔记、追踪、专注、分析、Apple 私密 AI、小组件、主题、iPad、Mac、Apple Watch 以及 21 个模块。",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 个模块，适合各种不同的生活。全部包含在 Pulse Pro 中，大多数也可以单独购买。",
   "Rendez-vous privé": "私密日程",
   "Bloquer mes créneaux": "锁定我的时段",
   "Pour consultation seulement": "仅供查看",
@@ -5948,7 +5945,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "主屏幕上显示今天的时间网格日程和下一个日程。提醒事项也会和日程一起显示在小组件中，轻点圆圈即可勾选，无需打开 Pulse。在“接下来”小组件中，逾期的提醒事项排在最前面。",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 多款图标，每款都有浅色和深色版本，分为四个系列：Pulse、日期、颜色和国家。日期系列显示一个日期，国家系列采用 26 个国家的配色。每台设备各用各的。Pulse 图标免费，其余随 Pulse Pro 提供。",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50 多款主题 · 40 多款应用图标",
-  "Voir les 142 fonctions": "查看全部 142 项功能"
+  "Les 20 modules complémentaires": "全部 20 个附加模块",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 个模块，适合各种不同的生活。全部包含在 Pulse Pro 中，大多数也可以单独购买。",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendar 完整功能列表：日程、日历、提醒事项、笔记、追踪、专注、分析、Apple 私密 AI、小组件、主题、iPad、Mac、Apple Watch 以及 20 个模块。",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "全部包含在 Pulse Pro 中，大多数也可以单独购买。"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -6673,10 +6673,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Il tuo orario da insegnante, le tue classi e le tue date importanti, finalmente in un unico posto.",
   "Papiers": "Documenti",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passaporto, carta d'identità, patente, garanzie: fotografi il documento, Pulse legge la data di scadenza e ti avvisa in tempo per rinnovarlo.",
-  "Les 21 modules complémentaires": "Gli 21 moduli aggiuntivi",
   "Voir les 117 fonctions": "Vedi tutte le 117 funzioni",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "L'elenco completo delle funzioni di Pulse Calendar: appuntamenti, agenda, promemoria, note, monitoraggi, focus, analisi, IA privata di Apple, widget, temi, iPad, Mac, Apple Watch e 21 moduli.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 moduli per vite particolari. Tutti inclusi in Pulse Pro, la maggior parte anche singolarmente.",
   "Rendez-vous privé": "Appuntamento privato",
   "Bloquer mes créneaux": "Blocca i miei orari",
   "Pour consultation seulement": "Solo consultazione",
@@ -6743,7 +6740,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "L'agenda del giorno in griglia oraria e il prossimo appuntamento, nella schermata Home. I tuoi promemoria compaiono nei widget insieme ai tuoi appuntamenti: tocca il cerchio per spuntarne uno senza aprire Pulse. Nel widget «In arrivo», i promemoria scaduti vengono per primi.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Più di 40 icone, ognuna in chiaro e in scuro, in quattro famiglie: Pulse, Data, Colori e Paesi. La famiglia Data mostra una data, la famiglia Paesi i colori di 26 paesi. Ogni dispositivo tiene la sua. L'icona Pulse è gratis, le altre con Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Più di 50 temi · più di 40 icone dell'app",
-  "Voir les 142 fonctions": "Vedi tutte le 142 funzioni"
+  "Les 20 modules complémentaires": "Gli 20 moduli aggiuntivi",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 moduli per vite particolari. Tutti inclusi in Pulse Pro, la maggior parte anche singolarmente.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "L'elenco completo delle funzioni di Pulse Calendar: appuntamenti, agenda, promemoria, note, monitoraggi, focus, analisi, IA privata di Apple, widget, temi, iPad, Mac, Apple Watch e 20 moduli.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Tutti inclusi in Pulse Pro, la maggior parte anche singolarmente."
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -7428,10 +7428,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Seu horário de professor, suas turmas e suas datas importantes, enfim no mesmo lugar.",
   "Papiers": "Documentos",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passaporte, carteira de identidade, habilitação, garantias: você fotografa o documento, o Pulse lê a data de validade e avisa com antecedência para você renovar.",
-  "Les 21 modules complémentaires": "Os 21 módulos complementares",
   "Voir les 117 fonctions": "Ver os 117 recursos",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "A lista completa de recursos do Pulse Calendar: compromissos, agenda, lembretes, notas, acompanhamentos, foco, análises, IA privada da Apple, widgets, temas, iPad, Mac, Apple Watch e 21 módulos.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 módulos para vidas específicas. Todos incluídos no Pulse Pro, a maioria também avulsa.",
   "Rendez-vous privé": "Compromisso privado",
   "Bloquer mes créneaux": "Bloquear meus horários",
   "Pour consultation seulement": "Somente para consulta",
@@ -7498,7 +7495,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A agenda do dia em grade horária e o próximo compromisso, na Tela de Início. Seus lembretes aparecem nos widgets junto com seus compromissos: toque no círculo para marcar um sem abrir o Pulse. No widget “A seguir”, os lembretes atrasados vêm primeiro.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Mais de 40 ícones, cada um em claro e escuro, em quatro famílias: Pulse, Data, Cores e Países. A família Data mostra uma data, e a família Países as cores de 26 países. Cada dispositivo mantém o seu. O ícone Pulse é grátis, os outros vêm com o Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Mais de 50 temas · mais de 40 ícones do app",
-  "Voir les 142 fonctions": "Ver os 142 recursos"
+  "Les 20 modules complémentaires": "Os 20 módulos complementares",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 módulos para vidas específicas. Todos incluídos no Pulse Pro, a maioria também avulsa.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "A lista completa de recursos do Pulse Calendar: compromissos, agenda, lembretes, notas, acompanhamentos, foco, análises, IA privada da Apple, widgets, temas, iPad, Mac, Apple Watch e 20 módulos.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Todos incluídos no Pulse Pro, a maioria também avulsa."
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -8183,10 +8183,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "O teu horário de professor, as tuas turmas e as tuas datas importantes, finalmente no mesmo sítio.",
   "Papiers": "Documentos",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passaporte, cartão de cidadão, carta de condução, garantias: fotografas o documento, o Pulse lê a data de validade e avisa-te a tempo de o renovar.",
-  "Les 21 modules complémentaires": "Os 21 módulos complementares",
   "Voir les 117 fonctions": "Ver as 117 funcionalidades",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "A lista completa das funcionalidades do Pulse Calendar: compromissos, agenda, lembretes, notas, acompanhamentos, foco, análises, IA privada da Apple, widgets, temas, iPad, Mac, Apple Watch e 21 módulos.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 módulos para vidas particulares. Todos incluídos no Pulse Pro, a maioria também à unidade.",
   "Rendez-vous privé": "Compromisso privado",
   "Bloquer mes créneaux": "Bloquear os meus horários",
   "Pour consultation seulement": "Apenas para consulta",
@@ -8253,7 +8250,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A agenda do dia em grelha horária e o próximo compromisso, no ecrã principal. Os teus lembretes aparecem nos widgets junto dos teus compromissos: toca no círculo para assinalar um sem abrir o Pulse. No widget «A seguir», os lembretes em atraso aparecem primeiro.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Mais de 40 ícones, cada um em claro e escuro, em quatro famílias: Pulse, Data, Cores e Países. A família Data mostra uma data, e a família Países as cores de 26 países. Cada dispositivo fica com o seu. O ícone Pulse é gratuito, os outros vêm com o Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Mais de 50 temas · mais de 40 ícones da app",
-  "Voir les 142 fonctions": "Ver as 142 funcionalidades"
+  "Les 20 modules complémentaires": "Os 20 módulos complementares",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 módulos para vidas particulares. Todos incluídos no Pulse Pro, a maioria também à unidade.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "A lista completa das funcionalidades do Pulse Calendar: compromissos, agenda, lembretes, notas, acompanhamentos, foco, análises, IA privada da Apple, widgets, temas, iPad, Mac, Apple Watch e 20 módulos.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Todos incluídos no Pulse Pro, a maioria também à unidade."
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -8938,10 +8938,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Öğretmen ders programın, sınıfların ve önemli tarihlerin sonunda tek bir yerde.",
   "Papiers": "Belgeler",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pasaport, kimlik kartı, ehliyet, garantiler: belgenin fotoğrafını çekersin, Pulse son geçerlilik tarihini okur ve yenilemeye yetişmen için seni yeterince erken uyarır.",
-  "Les 21 modules complémentaires": "21 tamamlayıcı modülün hepsi",
   "Voir les 117 fonctions": "117 özelliğin tümünü gör",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendar özelliklerinin tam listesi: randevular, ajanda, hatırlatıcılar, notlar, takipler, odak, analizler, Apple'ın gizliliği koruyan yapay zekâsı, widget'lar, temalar, iPad, Mac, Apple Watch ve 21 modül.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Kendine özgü hayatlar için 21 modül. Hepsi Pulse Pro'ya dahil, çoğu tek tek de alınabilir.",
   "Rendez-vous privé": "Özel randevu",
   "Bloquer mes créneaux": "Saatlerimi bloke et",
   "Pour consultation seulement": "Yalnızca görüntüleme",
@@ -9008,7 +9005,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Ana ekranda saat ızgarasında günün ajandası ve sıradaki randevu. Hatırlatıcıların widget'larında randevularınla birlikte görünür: Pulse'ı açmadan birini işaretlemek için daireye dokun. “Sıradaki” widget'ında gecikmiş hatırlatıcılar en üstte yer alır.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Her biri açık ve koyu olmak üzere 40'tan fazla simge, dört ailede: Pulse, Tarih, Renkler ve Ülkeler. Tarih ailesi bir tarih gösterir, Ülkeler ailesi 26 ülkenin renklerini taşır. Her cihaz kendi simgesini korur. Pulse simgesi ücretsiz, diğerleri Pulse Pro ile.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50'den fazla tema · 40'tan fazla uygulama simgesi",
-  "Voir les 142 fonctions": "142 özelliğin tümünü gör"
+  "Les 20 modules complémentaires": "20 tamamlayıcı modülün hepsi",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Kendine özgü hayatlar için 20 modül. Hepsi Pulse Pro'ya dahil, çoğu tek tek de alınabilir.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendar özelliklerinin tam listesi: randevular, ajanda, hatırlatıcılar, notlar, takipler, odak, analizler, Apple'ın gizliliği koruyan yapay zekâsı, widget'lar, temalar, iPad, Mac, Apple Watch ve 20 modül.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Hepsi Pulse Pro'ya dahil, çoğu tek tek de alınabilir."
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -9693,10 +9693,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Το πρόγραμμά σου ως εκπαιδευτικός, τα τμήματά σου και οι σημαντικές ημερομηνίες σου, επιτέλους σε ένα μέρος.",
   "Papiers": "Έγγραφα",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Διαβατήριο, ταυτότητα, δίπλωμα οδήγησης, εγγυήσεις: φωτογραφίζεις το έγγραφο, το Pulse διαβάζει την ημερομηνία λήξης και σε ειδοποιεί αρκετά νωρίς για να προλάβεις να το ανανεώσεις.",
-  "Les 21 modules complémentaires": "Και οι 21 πρόσθετες ενότητες",
   "Voir les 117 fonctions": "Δες και τις 117 λειτουργίες",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Η πλήρης λίστα λειτουργιών του Pulse Calendar: ραντεβού, ημερολόγιο, υπενθυμίσεις, σημειώσεις, παρακολουθήσεις, focus, αναλύσεις, ιδιωτική τεχνητή νοημοσύνη της Apple, widgets, θέματα, iPad, Mac, Apple Watch και 21 ενότητες.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 ενότητες για ιδιαίτερες ζωές. Όλες περιλαμβάνονται στο Pulse Pro, οι περισσότερες και μεμονωμένα.",
   "Rendez-vous privé": "Ιδιωτικό ραντεβού",
   "Bloquer mes créneaux": "Δέσμευση των ωρών μου",
   "Pour consultation seulement": "Μόνο για προβολή",
@@ -9763,7 +9760,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Το πρόγραμμα της ημέρας σε ωριαίο πλέγμα και το επόμενο ραντεβού, στην οθόνη Αφετηρίας. Οι υπενθυμίσεις σου εμφανίζονται στα widgets μαζί με τα ραντεβού σου: άγγιξε τον κύκλο για να τσεκάρεις μία χωρίς να ανοίξεις το Pulse. Στο widget «Επόμενα», οι εκπρόθεσμες υπενθυμίσεις μπαίνουν πρώτες.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Πάνω από 40 εικονίδια, το καθένα σε φωτεινό και σκοτεινό, σε τέσσερις οικογένειες: Pulse, Ημερομηνία, Χρώματα και Χώρες. Η οικογένεια Ημερομηνία δείχνει μια ημερομηνία, η οικογένεια Χώρες τα χρώματα 26 χωρών. Κάθε συσκευή κρατά το δικό της. Το εικονίδιο Pulse είναι δωρεάν, τα υπόλοιπα με το Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Πάνω από 50 θέματα · πάνω από 40 εικονίδια εφαρμογής",
-  "Voir les 142 fonctions": "Δες και τις 142 λειτουργίες"
+  "Les 20 modules complémentaires": "Και οι 20 πρόσθετες ενότητες",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 ενότητες για ιδιαίτερες ζωές. Όλες περιλαμβάνονται στο Pulse Pro, οι περισσότερες και μεμονωμένα.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Η πλήρης λίστα λειτουργιών του Pulse Calendar: ραντεβού, ημερολόγιο, υπενθυμίσεις, σημειώσεις, παρακολουθήσεις, focus, αναλύσεις, ιδιωτική τεχνητή νοημοσύνη της Apple, widgets, θέματα, iPad, Mac, Apple Watch και 20 ενότητες.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Όλες περιλαμβάνονται στο Pulse Pro, οι περισσότερες και μεμονωμένα."
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -10448,10 +10448,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Thời khóa biểu giảng dạy, các lớp và ngày quan trọng của bạn, cuối cùng ở cùng một nơi.",
   "Papiers": "Giấy tờ",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Hộ chiếu, căn cước, bằng lái xe, bảo hành: bạn chụp ảnh giấy tờ, Pulse đọc ngày hết hạn và nhắc bạn đủ sớm để kịp làm lại.",
-  "Les 21 modules complémentaires": "Cả 21 mô-đun bổ sung",
   "Voir les 117 fonctions": "Xem tất cả 117 tính năng",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Danh sách đầy đủ tính năng của Pulse Calendar: lịch hẹn, lịch, lời nhắc, ghi chú, theo dõi, tập trung, phân tích, AI riêng tư của Apple, widget, giao diện, iPad, Mac, Apple Watch và 21 mô-đun.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 mô-đun cho những cuộc sống đặc thù. Tất cả có trong Pulse Pro, phần lớn cũng mua lẻ được.",
   "Rendez-vous privé": "Cuộc hẹn riêng tư",
   "Bloquer mes créneaux": "Chặn khung giờ của tôi",
   "Pour consultation seulement": "Chỉ để xem",
@@ -10518,7 +10515,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Lịch trong ngày theo lưới giờ và lịch hẹn tiếp theo, ngay trên màn hình chính. Lời nhắc hiện trong widget cùng các lịch hẹn của bạn: chạm vào vòng tròn để đánh dấu mà không cần mở Pulse. Trong widget “Sắp tới”, lời nhắc quá hạn được xếp lên đầu.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Hơn 40 biểu tượng, mỗi biểu tượng có bản sáng và tối, chia thành bốn nhóm: Pulse, Ngày, Màu sắc và Quốc gia. Nhóm Ngày hiển thị một ngày, nhóm Quốc gia mang màu của 26 quốc gia. Mỗi thiết bị giữ biểu tượng riêng. Biểu tượng Pulse miễn phí, các biểu tượng khác có với Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Hơn 50 chủ đề · hơn 40 biểu tượng ứng dụng",
-  "Voir les 142 fonctions": "Xem tất cả 142 tính năng"
+  "Les 20 modules complémentaires": "Cả 20 mô-đun bổ sung",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 mô-đun cho những cuộc sống đặc thù. Tất cả có trong Pulse Pro, phần lớn cũng mua lẻ được.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Danh sách đầy đủ tính năng của Pulse Calendar: lịch hẹn, lịch, lời nhắc, ghi chú, theo dõi, tập trung, phân tích, AI riêng tư của Apple, widget, giao diện, iPad, Mac, Apple Watch và 20 mô-đun.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Tất cả có trong Pulse Pro, phần lớn cũng mua lẻ được."
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -11203,10 +11203,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Dit skema som lærer, dine klasser og dine vigtige datoer, endelig samlet ét sted.",
   "Papiers": "Dokumenter",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pas, id-kort, kørekort, garantier: du tager et billede af dokumentet, Pulse læser udløbsdatoen og minder dig om det i god tid, så du kan nå at forny det.",
-  "Les 21 modules complémentaires": "Alle 21 tilvalgsmoduler",
   "Voir les 117 fonctions": "Se alle 117 funktioner",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Den komplette liste over funktioner i Pulse Calendar: aftaler, kalender, påmindelser, noter, opfølgning, fokus, indblik, Apples private AI, widgets, temaer, iPad, Mac, Apple Watch og 21 moduler.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 moduler til særlige liv. Alle inkluderet i Pulse Pro, de fleste også enkeltvis.",
   "Rendez-vous privé": "Privat aftale",
   "Bloquer mes créneaux": "Bloker mine tider",
   "Pour consultation seulement": "Kun til overblik",
@@ -11273,7 +11270,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens kalender som tidsgitter og din næste aftale, på hjemmeskærmen. Dine påmindelser vises i dine widgets sammen med dine aftaler: tryk på cirklen for at sætte flueben ved en uden at åbne Pulse. I widgetten “Næste” kommer forfaldne påmindelser først.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Over 40 ikoner, hver i lys og mørk, i fire familier: Pulse, Dato, Farver og Lande. Familien Dato viser en dato, familien Lande farverne fra 26 lande. Hver enhed beholder sit eget. Pulse-ikonet er gratis, de andre følger med Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Over 50 temaer · over 40 appikoner",
-  "Voir les 142 fonctions": "Se alle 142 funktioner"
+  "Les 20 modules complémentaires": "Alle 20 tilvalgsmoduler",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 moduler til særlige liv. Alle inkluderet i Pulse Pro, de fleste også enkeltvis.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Den komplette liste over funktioner i Pulse Calendar: aftaler, kalender, påmindelser, noter, opfølgning, fokus, indblik, Apples private AI, widgets, temaer, iPad, Mac, Apple Watch og 20 moduler.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Alle inkluderet i Pulse Pro, de fleste også enkeltvis."
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -11958,10 +11958,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Je lesrooster als docent, je klassen en je belangrijke data, eindelijk op één plek.",
   "Papiers": "Documenten",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Paspoort, identiteitskaart, rijbewijs, garanties: je maakt een foto van het document, Pulse leest de vervaldatum en waarschuwt je ruim op tijd om het te vernieuwen.",
-  "Les 21 modules complémentaires": "Alle 21 aanvullende modules",
   "Voir les 117 fonctions": "Bekijk alle 117 functies",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "De volledige lijst met functies van Pulse Calendar: afspraken, agenda, herinneringen, notities, trackers, focus, inzichten, de privé-AI van Apple, widgets, thema's, iPad, Mac, Apple Watch en 21 modules.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modules voor bijzondere levens. Allemaal inbegrepen in Pulse Pro, de meeste ook los te koop.",
   "Rendez-vous privé": "Privéafspraak",
   "Bloquer mes créneaux": "Mijn tijd blokkeren",
   "Pour consultation seulement": "Alleen ter inzage",
@@ -12028,7 +12025,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "De agenda van vandaag als tijdrooster en je volgende afspraak, op je beginscherm. Je herinneringen staan in je widgets naast je afspraken: tik op het rondje om er een af te vinken zonder Pulse te openen. In de widget “Straks” staan verlopen herinneringen bovenaan.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Meer dan 40 symbolen, elk in licht en donker, in vier families: Pulse, Datum, Kleuren en Landen. De familie Datum toont een datum, de familie Landen de kleuren van 26 landen. Elk apparaat houdt zijn eigen symbool. Het Pulse-symbool is gratis, de andere krijg je met Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Meer dan 50 thema's · meer dan 40 app-iconen",
-  "Voir les 142 fonctions": "Bekijk alle 142 functies"
+  "Les 20 modules complémentaires": "Alle 20 aanvullende modules",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modules voor bijzondere levens. Allemaal inbegrepen in Pulse Pro, de meeste ook los te koop.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "De volledige lijst met functies van Pulse Calendar: afspraken, agenda, herinneringen, notities, trackers, focus, inzichten, de privé-AI van Apple, widgets, thema's, iPad, Mac, Apple Watch en 20 modules.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Allemaal inbegrepen in Pulse Pro, de meeste ook los te koop."
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -12713,10 +12713,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Lukujärjestyksesi opettajana, luokkasi ja tärkeät päiväsi vihdoin samassa paikassa.",
   "Papiers": "Asiakirjat",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passi, henkilökortti, ajokortti, takuut: kuvaat asiakirjan, Pulse lukee viimeisen voimassaolopäivän ja muistuttaa sinua ajoissa, jotta ehdit uusia sen.",
-  "Les 21 modules complémentaires": "Kaikki 21 lisämoduulia",
   "Voir les 117 fonctions": "Katso kaikki 117 toimintoa",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendarin ominaisuudet kokonaisuudessaan: tapaamiset, kalenteri, muistutukset, muistiinpanot, seurannat, fokus, analyysit, Applen yksityinen tekoäly, widgetit, teemat, iPad, Mac, Apple Watch ja 21 moduulia.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 moduulia erityisiin elämäntilanteisiin. Kaikki mukana Pulse Prossa, useimmat myös erikseen.",
   "Rendez-vous privé": "Yksityinen tapaaminen",
   "Bloquer mes créneaux": "Varaa aikani",
   "Pour consultation seulement": "Vain katseltavaksi",
@@ -12783,7 +12780,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Päivän agenda aikaruudukkona ja seuraava tapaaminen Koti-valikossa. Muistutuksesi näkyvät widgeteissä tapaamistesi rinnalla: napauta ympyrää, niin merkitset muistutuksen tehdyksi avaamatta Pulsea. ”Seuraavaksi”-widgetissä myöhässä olevat muistutukset ovat ensimmäisinä.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Yli 40 kuvaketta, jokainen vaaleana ja tummana, neljässä perheessä: Pulse, Päivämäärä, Värit ja Maat. Päivämäärä-perhe näyttää päivämäärän, Maat-perhe 26 maan värit. Jokainen laite pitää omansa. Pulse-kuvake on ilmainen, muut kuuluvat Pulse Prohon.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Yli 50 teemaa · yli 40 sovelluskuvaketta",
-  "Voir les 142 fonctions": "Katso kaikki 142 toimintoa"
+  "Les 20 modules complémentaires": "Kaikki 20 lisämoduulia",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 moduulia erityisiin elämäntilanteisiin. Kaikki mukana Pulse Prossa, useimmat myös erikseen.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendarin ominaisuudet kokonaisuudessaan: tapaamiset, kalenteri, muistutukset, muistiinpanot, seurannat, fokus, analyysit, Applen yksityinen tekoäly, widgetit, teemat, iPad, Mac, Apple Watch ja 20 moduulia.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Kaikki mukana Pulse Prossa, useimmat myös erikseen."
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -13468,10 +13468,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "מערכת השעות שלכם כמורים, הכיתות והתאריכים החשובים, סוף סוף במקום אחד.",
   "Papiers": "מסמכים",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "דרכון, תעודת זהות, רישיון נהיגה, אחריות: מצלמים את המסמך, Pulse קורא את תאריך התפוגה ומזכיר לכם מספיק מוקדם כדי להספיק לחדש.",
-  "Les 21 modules complémentaires": "כל 21 המודולים המשלימים",
   "Voir les 117 fonctions": "לכל 117 התכונות",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "הרשימה המלאה של התכונות של Pulse Calendar: פגישות, יומן, תזכורות, פתקים, מעקבים, מיקוד, ניתוחים, הבינה המלאכותית הפרטית של Apple, ווידג׳טים, ערכות נושא, iPad, Mac, Apple Watch ו־21 מודולים.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 מודולים לחיים מיוחדים. כולם כלולים ב־Pulse Pro, ורובם גם בנפרד.",
   "Rendez-vous privé": "פגישה פרטית",
   "Bloquer mes créneaux": "חסימת הזמנים שלי",
   "Pour consultation seulement": "לצפייה בלבד",
@@ -13538,7 +13535,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "יומן היום ברשת שעות והפגישה הבאה, במסך הבית. התזכורות שלך מופיעות בווידג׳טים לצד הפגישות: נגיעה בעיגול מסמנת תזכורת בלי לפתוח את Pulse. בווידג׳ט “הבא בתור” תזכורות שעבר זמנן מופיעות ראשונות.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "יותר מ־40 סמלים, כל אחד בבהיר ובכהה, בארבע משפחות: Pulse, תאריך, צבעים ומדינות. משפחת תאריך מציגה תאריך, ומשפחת מדינות את הצבעים של 26 מדינות. כל מכשיר שומר על הסמל שלו. הסמל של Pulse חינמי, והשאר עם Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "מעל 50 ערכות נושא · מעל 40 אייקונים לאפליקציה",
-  "Voir les 142 fonctions": "לכל 142 התכונות"
+  "Les 20 modules complémentaires": "כל 20 המודולים המשלימים",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 מודולים לחיים מיוחדים. כולם כלולים ב־Pulse Pro, ורובם גם בנפרד.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "הרשימה המלאה של התכונות של Pulse Calendar: פגישות, יומן, תזכורות, פתקים, מעקבים, מיקוד, ניתוחים, הבינה המלאכותית הפרטית של Apple, ווידג׳טים, ערכות נושא, iPad, Mac, Apple Watch ו־20 מודולים.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "כולם כלולים ב־Pulse Pro, ורובם גם בנפרד."
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -14223,10 +14223,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "आपका शिक्षक टाइमटेबल, आपकी कक्षाएँ और आपकी अहम तारीख़ें, आख़िरकार एक ही जगह।",
   "Papiers": "दस्तावेज़",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "पासपोर्ट, पहचान पत्र, ड्राइविंग लाइसेंस, वारंटी: आप दस्तावेज़ की फ़ोटो लेते हैं, Pulse समाप्ति की तारीख़ पढ़ता है और इतना पहले याद दिलाता है कि आप उसे समय पर नवीनीकृत करा सकें।",
-  "Les 21 modules complémentaires": "सभी 21 अतिरिक्त मॉड्यूल",
   "Voir les 117 fonctions": "सभी 117 फ़ीचर देखें",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendar के सभी फ़ीचर की पूरी सूची: अपॉइंटमेंट, कैलेंडर, रिमाइंडर, नोट्स, ट्रैकिंग, फ़ोकस, इनसाइट्स, Apple का निजी AI, विजेट, थीम, iPad, Mac, Apple Watch और 21 मॉड्यूल।",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "ख़ास ज़िंदगियों के लिए 21 मॉड्यूल। सभी Pulse Pro में शामिल, ज़्यादातर अलग से भी।",
   "Rendez-vous privé": "निजी अपॉइंटमेंट",
   "Bloquer mes créneaux": "मेरा समय ब्लॉक करें",
   "Pour consultation seulement": "केवल देखने के लिए",
@@ -14293,7 +14290,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "होम स्क्रीन पर आज का एजेंडा घंटों वाली ग्रिड में, और अगली अपॉइंटमेंट। आपके रिमाइंडर विजेट में आपकी अपॉइंटमेंट के साथ दिखते हैं: Pulse खोले बिना किसी रिमाइंडर को पूरा करने के लिए गोले पर टैप करें। “अगला” विजेट में समय निकल चुके रिमाइंडर सबसे ऊपर आते हैं।",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 से ज़्यादा आइकन, हर एक लाइट और डार्क में, चार परिवारों में: Pulse, तारीख़, रंग और देश। तारीख़ परिवार एक तारीख़ दिखाता है, देश परिवार 26 देशों के रंग। हर डिवाइस अपना आइकन रखता है। Pulse आइकन मुफ़्त है, बाकी Pulse Pro के साथ।",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50 से ज़्यादा थीम · 40 से ज़्यादा ऐप आइकन",
-  "Voir les 142 fonctions": "सभी 142 फ़ीचर देखें"
+  "Les 20 modules complémentaires": "सभी 20 अतिरिक्त मॉड्यूल",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "ख़ास ज़िंदगियों के लिए 20 मॉड्यूल। सभी Pulse Pro में शामिल, ज़्यादातर अलग से भी।",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendar के सभी फ़ीचर की पूरी सूची: अपॉइंटमेंट, कैलेंडर, रिमाइंडर, नोट्स, ट्रैकिंग, फ़ोकस, इनसाइट्स, Apple का निजी AI, विजेट, थीम, iPad, Mac, Apple Watch और 20 मॉड्यूल।",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "सभी Pulse Pro में शामिल, ज़्यादातर अलग से भी।"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -14978,10 +14978,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "A tanári órarended, az osztályaid és a fontos időpontjaid végre egy helyen.",
   "Papiers": "Okmányok",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Útlevél, személyi igazolvány, jogosítvány, garanciák: lefotózod az okmányt, a Pulse kiolvassa a lejárat dátumát, és elég korán szól, hogy legyen időd megújítani.",
-  "Les 21 modules complémentaires": "A 21 kiegészítő modul mind",
   "Voir les 117 fonctions": "Mind a 117 funkció megtekintése",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "A Pulse Calendar funkcióinak teljes listája: találkozók, naptár, emlékeztetők, jegyzetek, követések, fókusz, elemzések, az Apple privát MI-je, widgetek, témák, iPad, Mac, Apple Watch és 21 modul.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modul különleges élethelyzetekre. Mind benne van a Pulse Pro-ban, a legtöbb külön is megvehető.",
   "Rendez-vous privé": "Privát találkozó",
   "Bloquer mes créneaux": "Időpontjaim blokkolása",
   "Pour consultation seulement": "Csak megtekintésre",
@@ -15048,7 +15045,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "A napi naptár órarácsban és a következő találkozó a Főképernyőn. Az emlékeztetőid a találkozóid mellett jelennek meg a widgetekben: koppints a körre, és a Pulse megnyitása nélkül kipipálhatod. A „Következő” widgetben a lejárt emlékeztetők kerülnek előre.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Több mint 40 ikon, mindegyik világos és sötét változatban, négy családban: Pulse, Dátum, Színek és Országok. A Dátum család egy dátumot mutat, az Országok család 26 ország színeit. Minden eszköz megtartja a sajátját. A Pulse ikon ingyenes, a többi a Pulse Pro-val jár.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Több mint 50 téma · több mint 40 appikon",
-  "Voir les 142 fonctions": "Mind a 142 funkció megtekintése"
+  "Les 20 modules complémentaires": "A 20 kiegészítő modul mind",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modul különleges élethelyzetekre. Mind benne van a Pulse Pro-ban, a legtöbb külön is megvehető.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "A Pulse Calendar funkcióinak teljes listája: találkozók, naptár, emlékeztetők, jegyzetek, követések, fókusz, elemzések, az Apple privát MI-je, widgetek, témák, iPad, Mac, Apple Watch és 20 modul.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Mind benne van a Pulse Pro-ban, a legtöbb külön is megvehető."
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -15733,10 +15733,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Jadwal mengajarmu, kelas-kelasmu, dan tanggal pentingmu, akhirnya di satu tempat.",
   "Papiers": "Dokumen",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Paspor, KTP, SIM, garansi: kamu memotret dokumennya, Pulse membaca tanggal kedaluwarsa dan mengingatkanmu cukup awal untuk memperpanjangnya.",
-  "Les 21 modules complémentaires": "Semua 21 modul tambahan",
   "Voir les 117 fonctions": "Lihat semua 117 fitur",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Daftar lengkap fitur Pulse Calendar: janji temu, kalender, pengingat, catatan, pelacak, fokus, wawasan, AI privat Apple, widget, tema, iPad, Mac, Apple Watch, dan 21 modul.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modul untuk kehidupan yang khas. Semua termasuk dalam Pulse Pro, sebagian besar juga bisa dibeli satuan.",
   "Rendez-vous privé": "Janji temu pribadi",
   "Bloquer mes créneaux": "Blokir waktuku",
   "Pour consultation seulement": "Hanya untuk dilihat",
@@ -15803,7 +15800,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda hari ini dalam kisi jam dan janji temu berikutnya, di Layar Utama. Pengingatmu tampil di widget bersama janji temumu: ketuk lingkaran untuk mencentang satu tanpa membuka Pulse. Di widget “Selanjutnya”, pengingat yang terlambat tampil paling atas.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Lebih dari 40 ikon, masing-masing dalam versi terang dan gelap, dalam empat keluarga: Pulse, Tanggal, Warna, dan Negara. Keluarga Tanggal menampilkan tanggal, keluarga Negara warna 26 negara. Tiap perangkat menyimpan ikonnya sendiri. Ikon Pulse gratis, sisanya dengan Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Lebih dari 50 tema · lebih dari 40 ikon app",
-  "Voir les 142 fonctions": "Lihat semua 142 fitur"
+  "Les 20 modules complémentaires": "Semua 20 modul tambahan",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modul untuk kehidupan yang khas. Semua termasuk dalam Pulse Pro, sebagian besar juga bisa dibeli satuan.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Daftar lengkap fitur Pulse Calendar: janji temu, kalender, pengingat, catatan, pelacak, fokus, wawasan, AI privat Apple, widget, tema, iPad, Mac, Apple Watch, dan 20 modul.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Semua termasuk dalam Pulse Pro, sebagian besar juga bisa dibeli satuan."
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -16488,10 +16488,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Jadual mengajar anda, kelas anda dan tarikh penting anda, akhirnya di satu tempat.",
   "Papiers": "Dokumen",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pasport, kad pengenalan, lesen memandu, waranti: anda mengambil gambar dokumen, Pulse membaca tarikh tamat tempoh dan mengingatkan anda cukup awal untuk memperbaharuinya.",
-  "Les 21 modules complémentaires": "Kesemua 21 modul tambahan",
   "Voir les 117 fonctions": "Lihat kesemua 117 fungsi",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Senarai penuh fungsi Pulse Calendar: temu janji, kalendar, peringatan, nota, penjejakan, fokus, cerapan, AI peribadi Apple, widget, tema, iPad, Mac, Apple Watch dan 21 modul.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modul untuk kehidupan yang tersendiri. Semua termasuk dalam Pulse Pro, kebanyakannya juga boleh dibeli secara berasingan.",
   "Rendez-vous privé": "Janji temu peribadi",
   "Bloquer mes créneaux": "Sekat masa saya",
   "Pour consultation seulement": "Untuk rujukan sahaja",
@@ -16558,7 +16555,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda hari ini dalam grid jam dan temu janji seterusnya, pada Skrin Utama. Peringatan anda dipaparkan dalam widget bersama temu janji anda: ketik bulatan untuk menandanya tanpa membuka Pulse. Dalam widget “Seterusnya”, peringatan yang lewat diletakkan di atas.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Lebih 40 ikon, setiap satu dalam versi cerah dan gelap, dalam empat keluarga: Pulse, Tarikh, Warna dan Negara. Keluarga Tarikh memaparkan tarikh, keluarga Negara warna 26 negara. Setiap peranti mengekalkan ikonnya sendiri. Ikon Pulse percuma, yang lain dengan Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Lebih 50 tema · lebih 40 ikon app",
-  "Voir les 142 fonctions": "Lihat kesemua 142 fungsi"
+  "Les 20 modules complémentaires": "Kesemua 20 modul tambahan",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modul untuk kehidupan yang tersendiri. Semua termasuk dalam Pulse Pro, kebanyakannya juga boleh dibeli secara berasingan.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Senarai penuh fungsi Pulse Calendar: temu janji, kalendar, peringatan, nota, penjejakan, fokus, cerapan, AI peribadi Apple, widget, tema, iPad, Mac, Apple Watch dan 20 modul.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Semua termasuk dalam Pulse Pro, kebanyakannya juga boleh dibeli secara berasingan."
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -17243,10 +17243,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Timeplanen din som lærer, klassene dine og de viktige datoene dine, endelig på ett sted.",
   "Papiers": "Dokumenter",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pass, ID-kort, førerkort, garantier: du tar bilde av dokumentet, Pulse leser utløpsdatoen og varsler deg i god tid, så du rekker å fornye det.",
-  "Les 21 modules complémentaires": "Alle 21 tilleggsmoduler",
   "Voir les 117 fonctions": "Se alle 117 funksjoner",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Den komplette listen over funksjonene i Pulse Calendar: avtaler, kalender, påminnelser, notater, oppfølging, fokus, innsikt, Apples private KI, widgets, temaer, iPad, Mac, Apple Watch og 21 moduler.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 moduler for spesielle liv. Alle inkludert i Pulse Pro, de fleste også enkeltvis.",
   "Rendez-vous privé": "Privat avtale",
   "Bloquer mes créneaux": "Blokker tidene mine",
   "Pour consultation seulement": "Kun til oversikt",
@@ -17313,7 +17310,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens kalender som tidsrutenett og neste avtale, på Hjem-skjermen. Påminnelsene dine vises i widgetene sammen med avtalene dine: trykk på sirkelen for å huke av én uten å åpne Pulse. I widgeten «Neste» kommer forfalte påminnelser først.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Over 40 ikoner, hver i lys og mørk, i fire familier: Pulse, Dato, Farger og Land. Familien Dato viser en dato, familien Land fargene til 26 land. Hver enhet beholder sitt eget. Pulse-ikonet er gratis, de andre følger med Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Over 50 temaer · over 40 appikoner",
-  "Voir les 142 fonctions": "Se alle 142 funksjoner"
+  "Les 20 modules complémentaires": "Alle 20 tilleggsmoduler",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 moduler for spesielle liv. Alle inkludert i Pulse Pro, de fleste også enkeltvis.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Den komplette listen over funksjonene i Pulse Calendar: avtaler, kalender, påminnelser, notater, oppfølging, fokus, innsikt, Apples private KI, widgets, temaer, iPad, Mac, Apple Watch og 20 moduler.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Alle inkludert i Pulse Pro, de fleste også enkeltvis."
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -17998,10 +17998,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Twój plan lekcji nauczyciela, Twoje klasy i ważne daty, wreszcie w jednym miejscu.",
   "Papiers": "Dokumenty",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Paszport, dowód osobisty, prawo jazdy, gwarancje: robisz zdjęcie dokumentu, Pulse odczytuje datę ważności i przypomina Ci na tyle wcześnie, żeby zdążyć go wymienić.",
-  "Les 21 modules complémentaires": "21 modułów dodatkowych",
   "Voir les 117 fonctions": "Zobacz wszystkie 117 funkcji",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pełna lista funkcji Pulse Calendar: wizyty, kalendarz, przypomnienia, notatki, śledzenie, skupienie, analizy, prywatna AI od Apple, widżety, motywy, iPad, Mac, Apple Watch i 21 modułów.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modułów dla szczególnych sytuacji życiowych. Wszystkie w Pulse Pro, większość także osobno.",
   "Rendez-vous privé": "Prywatne spotkanie",
   "Bloquer mes créneaux": "Blokuj moje terminy",
   "Pour consultation seulement": "Tylko do wglądu",
@@ -18061,14 +18058,17 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "W Pulse Evolution: dwa najważniejsze powody i cztery prawdziwe części wyniku. Stuknij dzień, aby zobaczyć szczegóły: spotkania zrobione lub nie, priorytety, sesje Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na ekranie blokady, w Dynamic Island i na ekranie Wskazówki: godzina przyjazdu, przed czasem lub spóźnienie oraz droga do flagi mety. Uruchamia się także, gdy już jesteś spóźniony.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikon do wyboru, w tym Épure, Contraste, Pulse Week i Pulse Timeline. Każde urządzenie zachowuje swoją.",
-  "Voir les 141 fonctions": "Zobacz wszystkie 141 funkcji",
+  "Voir les 141 fonctions": "Zobacz wszystkie 141 funkcje",
   "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocena Twojego dnia na 100, w czterech częściach: zrobione spotkania, odhaczone priorytety, sesje Focus i zadania, których nie odkładasz.",
   "Bilan de la journée": "Przegląd dnia",
   "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potwierdź każdą minioną wizytę z twojego dnia. Odhaczenie jej w kalendarzu oznacza ją jako „Zrobione” w przeglądzie, i odwrotnie. Przypomnienia odhaczone dzisiaj są tam przekreślone.",
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Plan dnia w siatce godzinowej i następna wizyta na ekranie początkowym. Twoje przypomnienia pojawiają się w widżetach obok wizyt: stuknij kółko, aby odhaczyć jedno bez otwierania Pulse. W widżecie „Dalej” zaległe przypomnienia są na górze.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Ponad 40 ikon, każda w wersji jasnej i ciemnej, w czterech rodzinach: Pulse, Data, Kolory i Kraje. Rodzina Data pokazuje datę, rodzina Kraje barwy 26 krajów. Każde urządzenie zachowuje swoją. Ikona Pulse jest bezpłatna, pozostałe z Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Ponad 50 motywów · ponad 40 ikon aplikacji",
-  "Voir les 142 fonctions": "Zobacz wszystkie 142 funkcje"
+  "Les 20 modules complémentaires": "20 modułów dodatkowych",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modułów dla szczególnych sytuacji życiowych. Wszystkie w Pulse Pro, większość także osobno.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pełna lista funkcji Pulse Calendar: wizyty, kalendarz, przypomnienia, notatki, śledzenie, skupienie, analizy, prywatna AI od Apple, widżety, motywy, iPad, Mac, Apple Watch i 20 modułów.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Wszystkie w Pulse Pro, większość także osobno."
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -18753,10 +18753,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Orarul tău de profesor, clasele tale și datele importante, în sfârșit în același loc.",
   "Papiers": "Acte",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pașaport, carte de identitate, permis de conducere, garanții: fotografiezi actul, Pulse citește data expirării și te anunță din timp ca să apuci să îl reînnoiești.",
-  "Les 21 modules complémentaires": "Cele 21 de module complementare",
   "Voir les 117 fonctions": "Vezi toate cele 117 funcții",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Lista completă a funcțiilor Pulse Calendar: întâlniri, agendă, mementouri, notițe, urmăriri, focus, analize, IA privată de la Apple, widgeturi, teme, iPad, Mac, Apple Watch și 21 de module.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 de module pentru vieți aparte. Toate incluse în Pulse Pro, majoritatea și separat.",
   "Rendez-vous privé": "Întâlnire privată",
   "Bloquer mes créneaux": "Blochează intervalele mele",
   "Pour consultation seulement": "Doar pentru consultare",
@@ -18823,7 +18820,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Agenda zilei pe grilă orară și următoarea întâlnire, pe ecranul principal. Mementourile tale apar în widgeturi lângă întâlnirile tale: atinge cercul ca să bifezi unul fără să deschizi Pulse. În widgetul „Următorul”, mementourile întârziate apar primele.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Peste 40 de pictograme, fiecare în variantă luminoasă și întunecată, în patru familii: Pulse, Dată, Culori și Țări. Familia Dată arată o dată, familia Țări culorile a 26 de țări. Fiecare dispozitiv o păstrează pe a lui. Pictograma Pulse e gratuită, celelalte vin cu Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Peste 50 de teme · peste 40 de pictograme de aplicație",
-  "Voir les 142 fonctions": "Vezi toate cele 142 de funcții"
+  "Les 20 modules complémentaires": "Cele 20 de module complementare",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 de module pentru vieți aparte. Toate incluse în Pulse Pro, majoritatea și separat.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Lista completă a funcțiilor Pulse Calendar: întâlniri, agendă, mementouri, notițe, urmăriri, focus, analize, IA privată de la Apple, widgeturi, teme, iPad, Mac, Apple Watch și 20 de module.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Toate incluse în Pulse Pro, majoritatea și separat."
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -19508,10 +19508,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Tvoj učiteľský rozvrh, tvoje triedy a dôležité dátumy, konečne na jednom mieste.",
   "Papiers": "Doklady",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pas, občiansky preukaz, vodičský preukaz, záruky: doklad odfotíš, Pulse prečíta dátum konca platnosti a pripomenie ti ho včas, aby si stihol vybaviť nový.",
-  "Les 21 modules complémentaires": "21 doplnkových modulov",
   "Voir les 117 fonctions": "Pozrieť všetkých 117 funkcií",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Kompletný zoznam funkcií Pulse Calendar: stretnutia, kalendár, pripomienky, poznámky, sledovanie, sústredenie, prehľady, súkromná AI od Apple, widgety, motívy, iPad, Mac, Apple Watch a 21 modulov.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modulov pre osobitné životné situácie. Všetky v Pulse Pro, väčšina aj samostatne.",
   "Rendez-vous privé": "Súkromné stretnutie",
   "Bloquer mes créneaux": "Blokovať môj čas",
   "Pour consultation seulement": "Len na nahliadnutie",
@@ -19578,7 +19575,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dnešný program v hodinovej mriežke a ďalšie stretnutie na ploche. Tvoje pripomienky sa zobrazujú vo widgetoch spolu so stretnutiami: ťukni na krúžok a odškrtneš ju bez otvorenia Pulse. Vo widgete „Ďalej“ sú pripomienky po termíne navrchu.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Viac ako 40 ikon, každá vo svetlej aj tmavej verzii, v štyroch rodinách: Pulse, Dátum, Farby a Krajiny. Rodina Dátum zobrazuje dátum, rodina Krajiny farby 26 krajín. Každé zariadenie si nechá svoju. Ikona Pulse je zadarmo, ostatné s Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Viac ako 50 tém · viac ako 40 ikon appky",
-  "Voir les 142 fonctions": "Pozrieť všetkých 142 funkcií"
+  "Les 20 modules complémentaires": "20 doplnkových modulov",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modulov pre osobitné životné situácie. Všetky v Pulse Pro, väčšina aj samostatne.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Kompletný zoznam funkcií Pulse Calendar: stretnutia, kalendár, pripomienky, poznámky, sledovanie, sústredenie, prehľady, súkromná AI od Apple, widgety, motívy, iPad, Mac, Apple Watch a 20 modulov.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Všetky v Pulse Pro, väčšina aj samostatne."
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -20263,10 +20263,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Ditt schema som lärare, dina klasser och dina viktiga datum, äntligen på ett ställe.",
   "Papiers": "Dokument",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pass, id-kort, körkort, garantier: du fotograferar dokumentet, Pulse läser utgångsdatumet och påminner dig i god tid så att du hinner förnya det.",
-  "Les 21 modules complémentaires": "Alla 21 tilläggsmoduler",
   "Voir les 117 fonctions": "Se alla 117 funktioner",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Hela listan över funktioner i Pulse Calendar: möten, kalender, påminnelser, anteckningar, uppföljning, fokus, insikter, Apples privata AI, widgets, teman, iPad, Mac, Apple Watch och 21 moduler.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 moduler för speciella liv. Alla ingår i Pulse Pro, de flesta säljs också var för sig.",
   "Rendez-vous privé": "Privat händelse",
   "Bloquer mes créneaux": "Blockera mina tider",
   "Pour consultation seulement": "Endast för överblick",
@@ -20333,7 +20330,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dagens schema i ett tidsrutnät och nästa möte, på hemskärmen. Dina påminnelser visas i dina widgets tillsammans med dina möten: tryck på cirkeln för att bocka av en utan att öppna Pulse. I widgeten ”Härnäst” kommer försenade påminnelser först.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Över 40 symboler, var och en i ljust och mörkt, i fyra familjer: Pulse, Datum, Färger och Länder. Familjen Datum visar ett datum, familjen Länder färgerna från 26 länder. Varje enhet behåller sin egen. Pulse-symbolen är gratis, de andra ingår i Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Över 50 teman · över 40 appikoner",
-  "Voir les 142 fonctions": "Se alla 142 funktioner"
+  "Les 20 modules complémentaires": "Alla 20 tilläggsmoduler",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 moduler för speciella liv. Alla ingår i Pulse Pro, de flesta säljs också var för sig.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Hela listan över funktioner i Pulse Calendar: möten, kalender, påminnelser, anteckningar, uppföljning, fokus, insikter, Apples privata AI, widgets, teman, iPad, Mac, Apple Watch och 20 moduler.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Alla ingår i Pulse Pro, de flesta säljs också var för sig."
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -21018,10 +21018,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "ตารางสอน ชั้นเรียน และวันสำคัญของคุณ รวมอยู่ในที่เดียวเสียที",
   "Papiers": "เอกสาร",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "หนังสือเดินทาง บัตรประชาชน ใบขับขี่ ใบรับประกัน: คุณถ่ายรูปเอกสาร Pulse อ่านวันหมดอายุและเตือนคุณล่วงหน้านานพอให้ต่ออายุได้ทัน",
-  "Les 21 modules complémentaires": "โมดูลเสริมทั้ง 21 รายการ",
   "Voir les 117 fonctions": "ดูฟังก์ชันทั้ง 117 รายการ",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "รายการฟังก์ชันทั้งหมดของ Pulse Calendar: นัดหมาย ปฏิทิน การเตือน โน้ต การติดตาม โฟกัส อินไซต์ AI ส่วนตัวของ Apple วิดเจ็ต ธีม iPad, Mac, Apple Watch และ 21 โมดูล",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 โมดูลสำหรับชีวิตที่เฉพาะตัว รวมทั้งหมดใน Pulse Pro และส่วนใหญ่ซื้อแยกได้",
   "Rendez-vous privé": "นัดหมายส่วนตัว",
   "Bloquer mes créneaux": "บล็อกเวลาของฉัน",
   "Pour consultation seulement": "สำหรับดูอย่างเดียว",
@@ -21088,7 +21085,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "ปฏิทินวันนี้แบบตารางเวลาและนัดหมายถัดไป บนหน้าจอโฮม การเตือนของคุณแสดงในวิดเจ็ตพร้อมนัดหมาย แตะวงกลมเพื่อทำเครื่องหมายว่าเสร็จโดยไม่ต้องเปิด Pulse ในวิดเจ็ต “ถัดไป” การเตือนที่เลยกำหนดจะขึ้นก่อน",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "ไอคอนมากกว่า 40 แบบ แต่ละแบบมีทั้งสว่างและมืด แบ่งเป็นสี่กลุ่ม: Pulse, วันที่, สี และประเทศ กลุ่มวันที่แสดงวันที่ กลุ่มประเทศใช้สีของ 26 ประเทศ แต่ละอุปกรณ์ใช้ไอคอนของตัวเอง ไอคอน Pulse ฟรี ที่เหลือใช้ได้กับ Pulse Pro",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50+ ธีม · ไอคอนแอป 40+ แบบ",
-  "Voir les 142 fonctions": "ดูฟังก์ชันทั้ง 142 รายการ"
+  "Les 20 modules complémentaires": "โมดูลเสริมทั้ง 20 รายการ",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 โมดูลสำหรับชีวิตที่เฉพาะตัว รวมทั้งหมดใน Pulse Pro และส่วนใหญ่ซื้อแยกได้",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "รายการฟังก์ชันทั้งหมดของ Pulse Calendar: นัดหมาย ปฏิทิน การเตือน โน้ต การติดตาม โฟกัส อินไซต์ AI ส่วนตัวของ Apple วิดเจ็ต ธีม iPad, Mac, Apple Watch และ 20 โมดูล",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "รวมทั้งหมดใน Pulse Pro และส่วนใหญ่ซื้อแยกได้"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -21773,10 +21773,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Твій розклад учителя, твої класи та важливі дати нарешті в одному місці.",
   "Papiers": "Документи",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Паспорт, посвідчення особи, водійські права, гарантії: ти фотографуєш документ, Pulse зчитує дату закінчення терміну й нагадує заздалегідь, щоб ти встиг його замінити.",
-  "Les 21 modules complémentaires": "Усі 21 додатковий модуль",
   "Voir les 117 fonctions": "Переглянути всі 117 функцій",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Повний список функцій Pulse Calendar: зустрічі, календар, нагадування, нотатки, відстеження, фокус, аналітика, приватний ШІ від Apple, віджети, теми, iPad, Mac, Apple Watch і 21 модуль.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 модуль для особливих життєвих ситуацій. Усі входять у Pulse Pro, більшість можна купити й окремо.",
   "Rendez-vous privé": "Приватна зустріч",
   "Bloquer mes créneaux": "Блокувати мій час",
   "Pour consultation seulement": "Лише для перегляду",
@@ -21836,14 +21833,17 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "У Pulse Evolution: дві головні причини і чотири справжні частини оцінки. Торкнися дня, щоб побачити подробиці: виконані й невиконані зустрічі, пріоритети, сесії Focus.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "На екрані блокування, в Dynamic Island і на екрані «Маршрут»: час прибуття, раніше чи пізніше та шлях до фінішного прапорця. Запускається, навіть якщо ти вже запізнюєшся.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 іконка на вибір, серед них Épure, Contraste, Pulse Week і Pulse Timeline. Кожен пристрій має свою.",
-  "Voir les 141 fonctions": "Переглянути 141 функцію",
+  "Voir les 141 fonctions": "Переглянути всі 141 функції",
   "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Оцінка твого дня зі 100, з чотирьох частин: виконані зустрічі, позначені пріоритети, сесії Focus і завдання, які ти не відкладаєш.",
   "Bilan de la journée": "Підсумок дня",
   "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Підтверджуй кожну зустріч дня, що вже минула. Позначка в календарі ставить її як «Готово» у підсумку, і навпаки. Нагадування, позначені сьогодні, там закреслені.",
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Розклад дня в погодинній сітці і наступна зустріч на Початковому екрані. Нагадування показуються у віджетах разом із зустрічами: торкнися кружечка, щоб позначити нагадування, не відкриваючи Pulse. У віджеті «Далі» прострочені нагадування йдуть першими.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Понад 40 іконок, кожна у світлому й темному варіанті, у чотирьох сімействах: Pulse, Дата, Кольори та Країни. Сімейство «Дата» показує дату, сімейство «Країни» кольори 26 країн. Кожен пристрій має свою. Іконка Pulse безплатна, решта з Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Понад 50 тем · понад 40 іконок застосунку",
-  "Voir les 142 fonctions": "Переглянути всі 142 функції"
+  "Les 20 modules complémentaires": "Усі 20 додатковий модуль",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 модуль для особливих життєвих ситуацій. Усі входять у Pulse Pro, більшість можна купити й окремо.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Повний список функцій Pulse Calendar: зустрічі, календар, нагадування, нотатки, відстеження, фокус, аналітика, приватний ШІ від Apple, віджети, теми, iPad, Mac, Apple Watch і 20 модуль.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Усі входять у Pulse Pro, більшість можна купити й окремо."
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -22528,10 +22528,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "你的教師課表、班級和重要日期，終於集中在一處。",
   "Papiers": "證件",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "護照、身分證、駕照、保固單：你替證件拍張照，Pulse 讀出到期日，並提早足夠的時間提醒你去辦理。",
-  "Les 21 modules complémentaires": "全部 21 個附加模組",
   "Voir les 117 fonctions": "查看全部 117 項功能",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Pulse Calendar 完整功能列表：行程、行事曆、提醒事項、備忘錄、追蹤、專注、分析、Apple 的私密 AI、小工具、主題、iPad、Mac、Apple Watch 以及 21 個模組。",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 個模組，適合各種不同的生活。全部包含在 Pulse Pro 中，大多也能單獨購買。",
   "Rendez-vous privé": "私人行程",
   "Bloquer mes créneaux": "鎖定我的時段",
   "Pour consultation seulement": "僅供查看",
@@ -22598,7 +22595,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "在主畫面上顯示今天的時間格行程和下一個行程。提醒事項也會和行程一起顯示在小工具中，點一下圓圈即可勾選，不必打開 Pulse。在「接下來」小工具中，逾期的提醒事項排在最前面。",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "40 多款圖像，每款都有淺色和深色版本，分為四個系列：Pulse、日期、顏色和國家。日期系列顯示一個日期，國家系列採用 26 個國家的配色。每台裝置各用各的。Pulse 圖像免費，其餘隨 Pulse Pro 提供。",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "50 款以上主題 · 40 款以上 App 圖示",
-  "Voir les 142 fonctions": "查看全部 142 項功能"
+  "Les 20 modules complémentaires": "全部 20 個附加模組",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 個模組，適合各種不同的生活。全部包含在 Pulse Pro 中，大多也能單獨購買。",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Pulse Calendar 完整功能列表：行程、行事曆、提醒事項、備忘錄、追蹤、專注、分析、Apple 的私密 AI、小工具、主題、iPad、Mac、Apple Watch 以及 20 個模組。",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "全部包含在 Pulse Pro 中，大多也能單獨購買。"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -23283,10 +23283,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "El teu horari de profe, els teus grups i les teves dates clau, per fi en un sol lloc.",
   "Papiers": "Documents",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Passaport, document d'identitat, permís de conduir, garanties: fas una foto del document, Pulse en llegeix la data de caducitat i t'avisa amb temps per renovar-lo.",
-  "Les 21 modules complémentaires": "Els 21 mòduls complementaris",
   "Voir les 117 fonctions": "Veure les 117 funcions",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "La llista completa de funcions de Pulse Calendar: cites, agenda, recordatoris, notes, seguiments, focus, anàlisis, la IA privada d'Apple, widgets, temes, iPad, Mac, Apple Watch i 21 mòduls.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 mòduls per a vides particulars. Tots inclosos a Pulse Pro, la majoria també per separat.",
   "Rendez-vous privé": "Cita privada",
   "Bloquer mes créneaux": "Bloquejar les meves franges",
   "Pour consultation seulement": "Només per consultar",
@@ -23353,7 +23350,10 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "L'agenda del dia en graella horària i la propera cita, a la pantalla d'inici. Els teus recordatoris apareixen als widgets al costat de les teves cites: toca el cercle per marcar-ne un sense obrir Pulse. Al widget «Següent», els recordatoris endarrerits surten primer.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Més de 40 icones, cadascuna en clar i en fosc, en quatre famílies: Pulse, Data, Colors i Països. La família Data mostra una data, la família Països els colors de 26 països. Cada dispositiu conserva la seva. La icona Pulse és gratuïta, les altres amb Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Més de 50 temes · més de 40 icones d'app",
-  "Voir les 142 fonctions": "Veure les 142 funcions"
+  "Les 20 modules complémentaires": "Els 20 mòduls complementaris",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 mòduls per a vides particulars. Tots inclosos a Pulse Pro, la majoria també per separat.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "La llista completa de funcions de Pulse Calendar: cites, agenda, recordatoris, notes, seguiments, focus, anàlisis, la IA privada d'Apple, widgets, temes, iPad, Mac, Apple Watch i 20 mòduls.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Tots inclosos a Pulse Pro, la majoria també per separat."
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -24038,10 +24038,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Tvoj nastavnički raspored, tvoji razredi i važni datumi, napokon na jednom mjestu.",
   "Papiers": "Dokumenti",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Putovnica, osobna iskaznica, vozačka dozvola, jamstva: fotografiraš dokument, Pulse pročita datum isteka i podsjeti te dovoljno rano da ga stigneš obnoviti.",
-  "Les 21 modules complémentaires": "Svi dodatni moduli (21)",
   "Voir les 117 fonctions": "Pogledaj svih 117 funkcija",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Potpuni popis funkcija Pulse Calendara: termini, kalendar, podsjetnici, bilješke, praćenja, fokus, analize, Appleov privatni AI, widgeti, teme, iPad, Mac, Apple Watch i 21 modul.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modul za posebne životne situacije. Svi su uključeni u Pulse Pro, a većina se može kupiti i zasebno.",
   "Rendez-vous privé": "Privatni sastanak",
   "Bloquer mes créneaux": "Blokiraj moje termine",
   "Pour consultation seulement": "Samo za pregled",
@@ -24101,14 +24098,17 @@ window.PC_I18N = {
   "Dans Évolution Pulse, ses deux plus grandes raisons et ses quatre vraies parts. Touche un jour pour voir son détail : rendez-vous faits ou non, priorités, séances Focus.": "U Pulse Evolution: dva najveća razloga i četiri stvarna dijela rezultata. Dodirni dan da vidiš pojedinosti: obavljeni i neobavljeni termini, prioriteti, Focus sesije.",
   "Sur l'écran verrouillé, dans la Dynamic Island et sur l'écran Direction : heure d'arrivée, avance ou retard, et le chemin jusqu'au drapeau d'arrivée. Il se lance même quand tu pars déjà en retard.": "Na zaključanom zaslonu, u Dynamic Islandu i na zaslonu Upute: vrijeme dolaska, ranije ili kasnije te put do zastavice cilja. Pokreće se i kada već kasniš.",
   "21 icônes au choix, dont Épure, Contraste, Pulse Week et Pulse Timeline. Chaque appareil garde la sienne.": "21 ikona za odabir, među njima Épure, Contraste, Pulse Week i Pulse Timeline. Svaki uređaj zadržava svoju.",
-  "Voir les 141 fonctions": "Pogledaj 141 funkciju",
+  "Voir les 141 fonctions": "Pogledaj sve 141 funkcije",
   "Une note sur 100 de ta journée, en quatre parts : rendez-vous faits, priorités cochées, séances Focus et tâches que tu ne reportes pas.": "Ocjena tvog dana od 100, u četiri dijela: obavljeni termini, označeni prioriteti, Focus sesije i zadaci koje ne odgađaš.",
   "Bilan de la journée": "Pregled dana",
   "Valide chaque rendez-vous passé de ta journée. Le cocher dans l'agenda le met en « Fait » dans le bilan, et l'inverse. Les rappels cochés aujourd'hui y apparaissent barrés.": "Potvrdi svaki termin iz dana koji je prošao. Kad ga označiš u kalendaru, u pregledu postaje „Gotovo”, i obrnuto. Podsjetnici označeni danas prikazuju se precrtani.",
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Raspored dana u satnoj mreži i sljedeći termin na početnom zaslonu. Tvoji podsjetnici prikazuju se u widgetima uz termine: dodirni krug da označiš jedan bez otvaranja Pulsea. U widgetu „Sljedeće” zakašnjeli podsjetnici su na vrhu.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Više od 40 ikona, svaka u svijetloj i tamnoj inačici, u četiri obitelji: Pulse, Datum, Boje i Zemlje. Obitelj Datum prikazuje datum, obitelj Zemlje boje 26 zemalja. Svaki uređaj zadržava svoju. Ikona Pulse je besplatna, ostale uz Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Više od 50 tema · više od 40 ikona aplikacije",
-  "Voir les 142 fonctions": "Pogledaj sve 142 funkcije"
+  "Les 20 modules complémentaires": "Svi dodatni moduli (20)",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modul za posebne životne situacije. Svi su uključeni u Pulse Pro, a većina se može kupiti i zasebno.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Potpuni popis funkcija Pulse Calendara: termini, kalendar, podsjetnici, bilješke, praćenja, fokus, analize, Appleov privatni AI, widgeti, teme, iPad, Mac, Apple Watch i 20 modul.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Svi su uključeni u Pulse Pro, a većina se može kupiti i zasebno."
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -24793,10 +24793,7 @@ window.PC_I18N = {
   "Ton emploi du temps de prof, tes classes et tes dates clés, enfin au même endroit.": "Tvůj učitelský rozvrh, tvé třídy a důležitá data, konečně na jednom místě.",
   "Papiers": "Doklady",
   "Passeport, carte d'identité, permis, garanties : tu photographies le document, Pulse lit la date d'expiration et te prévient assez tôt pour refaire la démarche.": "Pas, občanský průkaz, řidičský průkaz, záruky: doklad vyfotíš, Pulse přečte datum konce platnosti a připomene ti ho včas, abys stihl vyřídit nový.",
-  "Les 21 modules complémentaires": "Všech 21 doplňkových modulů",
   "Voir les 117 fonctions": "Zobrazit všech 117 funkcí",
-  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 21 modules.": "Kompletní seznam funkcí Pulse Calendar: schůzky, kalendář, připomínky, poznámky, sledování, fokus, přehledy, soukromá AI od Applu, widgety, motivy, iPad, Mac, Apple Watch a 21 modulů.",
-  "21 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "21 modulů pro zvláštní životní situace. Všechny v Pulse Pro, většina i samostatně.",
   "Rendez-vous privé": "Soukromá schůzka",
   "Bloquer mes créneaux": "Blokovat můj čas",
   "Pour consultation seulement": "Jen k nahlédnutí",
@@ -24863,6 +24860,9 @@ window.PC_I18N = {
   "Agenda du jour en grille horaire et prochain rendez-vous, sur l'écran d'accueil. Tes rappels s'affichent dans tes widgets avec tes rendez-vous : touche le rond pour en cocher un sans ouvrir Pulse. Dans le widget À venir, les rappels en retard passent en tête.": "Dnešní program v hodinové mřížce a další schůzka na ploše. Tvoje připomínky se zobrazují ve widgetech spolu se schůzkami: klepni na kroužek a odškrtneš ji bez otevření Pulse. Ve widgetu „Další“ jsou připomínky po termínu nahoře.",
   "Plus de 40 icônes, chacune en clair et en sombre, en quatre familles : Pulse, Date, Couleurs et Pays. La famille Date montre une date, la famille Pays les couleurs de 26 pays. Chaque appareil garde la sienne. L'icône Pulse est offerte, les autres avec Pulse Pro.": "Přes 40 ikon, každá ve světlé i tmavé verzi, ve čtyřech rodinách: Pulse, Datum, Barvy a Země. Rodina Datum ukazuje datum, rodina Země barvy 26 zemí. Každé zařízení si nechá svou. Ikona Pulse je zdarma, ostatní s Pulse Pro.",
   "Plus de 50 thèmes · plus de 40 icônes d'app": "Přes 50 motivů · přes 40 ikon aplikace",
-  "Voir les 142 fonctions": "Zobrazit všech 142 funkcí"
+  "Les 20 modules complémentaires": "Všech 20 doplňkových modulů",
+  "20 modules pour des vies particulières. Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "20 modulů pro zvláštní životní situace. Všechny v Pulse Pro, většina i samostatně.",
+  "La liste complète des fonctions de Pulse Calendar : rendez-vous, agenda, rappels, notes, suivis, focus, analyses, IA privée d'Apple, widgets, thèmes, iPad, Mac, Apple Watch et 20 modules.": "Kompletní seznam funkcí Pulse Calendar: schůzky, kalendář, připomínky, poznámky, sledování, fokus, přehledy, soukromá AI od Applu, widgety, motivy, iPad, Mac, Apple Watch a 20 modulů.",
+  "Tous inclus dans Pulse Pro, la plupart aussi à l'unité.": "Všechny v Pulse Pro, většina i samostatně."
  }
 };

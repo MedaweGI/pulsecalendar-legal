@@ -27,6 +27,17 @@
     </image:image>
   </url>
 
+  <!-- Guides in English (US) -->
+  <url>
+    <loc>https://pulsecalendar.app/en/add-appointment-from-screenshot/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://pulsecalendar.app/assets/guides/screenshot-to-event.jpg</image:loc><image:title>Pulse Calendar turns a screenshot into an event</image:title></image:image>
+    <image:image><image:loc>https://pulsecalendar.app/assets/guides/what-to-bring.jpg</image:loc><image:title>What to bring to the appointment in Pulse Calendar</image:title></image:image>
+    <image:image><image:loc>https://pulsecalendar.app/assets/guides/time-to-leave.jpg</image:loc><image:title>Time to leave on the iPhone Lock Screen</image:title></image:image>
+  </url>
+
   <!-- Features hub -->
   <url><loc>https://pulsecalendar.app/features/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 

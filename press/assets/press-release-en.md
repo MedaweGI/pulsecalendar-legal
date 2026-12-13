@@ -4,7 +4,7 @@
 
 **Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.3.17 is available now on the App Store.
 
-The day before, Pulse gets you ready: a checklist of the documents to take and your note from last time, right on the appointment. On the day, it tells you when to leave, by car, on foot or by transit, with a Live Activity on the Lock Screen. Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one.
+The day before, Pulse gets you ready: a checklist of the documents to take and your note from last time, right on the appointment. On the day, it tells you when to leave, by car, on foot or by transit, with a Live Activity on the Lock Screen (Pulse Pro). Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one.
 
 Version 2.3.17 brings your reminders to the widgets, alongside your appointments: tap the circle to check one off without opening Pulse (iOS 17 or macOS 14 and later), and in the Up next widget, overdue reminders come first. In Focus, the Day review follows your calendar: an appointment checked off in your calendar shows up as "Done" there, and the other way around. Profile > Icon now sorts more than 40 icons, each in light and dark, into four families, one of them in the colors of 26 countries, and each device keeps its own.
 
@@ -18,7 +18,7 @@ It builds on 2.3.15, which brought Block my time slots (your work events shown a
 - Notices what comes back and reminds you to book the next appointment.
 - Puts the weather inside every day (WeatherKit).
 - Answers questions about your schedule with Apple's AI (Foundation Models, plus Private Cloud Compute for longer requests): no account, and nothing is kept.
-- Offers 21 add-on modules, such as expense reports and a sports calendar, included in Pulse Pro or sold one by one.
+- Offers 20 add-on modules, such as expense reports and shift work, all included in Pulse Pro; 17 are also sold one by one, two are free.
 
 ### About Pulse Calendar
 Pulse Calendar is developed by Mehdi Salmi, a solo developer in Paris, and published by PULSE. It is native on iPhone, iPad, Mac and Apple Watch, ready for iPhone Duo, available in 34 languages, and built on Apple frameworks end to end: Foundation Models, WeatherKit, HealthKit, WidgetKit and Live Activities, App Intents, SwiftUI, Mac Catalyst and StoreKit 2.
