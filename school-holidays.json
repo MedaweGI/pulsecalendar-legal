@@ -1,7 +1,7 @@
 {
-  "version": 8,
-  "updated": "2026-11-22",
-  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale).",
+  "version": 10,
+  "updated": "2026-12-14",
+  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives.",
   "countries": {
     "FR": {
       "label": "France",
@@ -71,8 +71,8 @@
             },
             {
               "name": "Congés d'Hiver 2027",
-              "start": "2027-02-20",
-              "end": "2027-03-08"
+              "start": "2027-02-13",
+              "end": "2027-03-01"
             },
             {
               "name": "Congés de Printemps 2027",
@@ -176,13 +176,13 @@
             },
             {
               "name": "Congés d'Hiver 2027",
-              "start": "2027-02-06",
-              "end": "2027-02-22"
+              "start": "2027-02-20",
+              "end": "2027-03-08"
             },
             {
               "name": "Congés de Printemps 2027",
-              "start": "2027-03-27",
-              "end": "2027-04-12"
+              "start": "2027-04-17",
+              "end": "2027-05-03"
             },
             {
               "name": "Congés d'Été 2027",
@@ -281,13 +281,13 @@
             },
             {
               "name": "Congés d'Hiver 2027",
-              "start": "2027-02-13",
-              "end": "2027-03-01"
+              "start": "2027-02-06",
+              "end": "2027-02-22"
             },
             {
               "name": "Congés de Printemps 2027",
-              "start": "2027-04-17",
-              "end": "2027-05-03"
+              "start": "2027-04-03",
+              "end": "2027-04-19"
             },
             {
               "name": "Congés d'Été 2027",
@@ -371,22 +371,22 @@
             },
             {
               "name": "冬休み 2026",
-              "start": "2026-12-25",
+              "start": "2026-12-26",
               "end": "2027-01-07"
             },
             {
               "name": "春休み 2027",
-              "start": "2027-03-25",
+              "start": "2027-03-26",
               "end": "2027-04-05"
             },
             {
               "name": "夏休み 2027",
-              "start": "2027-07-20",
+              "start": "2027-07-21",
               "end": "2027-08-31"
             },
             {
               "name": "冬休み 2027",
-              "start": "2027-12-25",
+              "start": "2027-12-26",
               "end": "2028-01-07"
             }
           ]
@@ -466,28 +466,53 @@
             },
             {
               "name": "Christmas Holiday 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "February Half Term 2027",
-              "start": "2027-02-15",
-              "end": "2027-02-19"
+              "start": "2027-02-13",
+              "end": "2027-02-21"
             },
             {
               "name": "Easter Holiday 2027",
-              "start": "2027-03-29",
-              "end": "2027-04-09"
+              "start": "2027-03-26",
+              "end": "2027-04-11"
             },
             {
               "name": "May Half Term 2027",
-              "start": "2027-05-31",
-              "end": "2027-06-04"
+              "start": "2027-05-29",
+              "end": "2027-06-06"
             },
             {
               "name": "Summer Holiday 2027",
-              "start": "2027-07-26",
-              "end": "2027-09-03"
+              "start": "2027-07-22",
+              "end": "2027-09-01"
+            },
+            {
+              "name": "October Half Term 2027",
+              "start": "2027-10-23",
+              "end": "2027-10-31"
+            },
+            {
+              "name": "Christmas Holiday 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "February Half Term 2028",
+              "start": "2028-02-12",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Easter Holiday 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "May Half Term 2028",
+              "start": "2028-05-27",
+              "end": "2028-06-04"
             }
           ]
         },
@@ -561,28 +586,53 @@
             },
             {
               "name": "Christmas Holiday 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "February Half Term 2027",
-              "start": "2027-02-15",
-              "end": "2027-02-19"
+              "start": "2027-02-06",
+              "end": "2027-02-14"
             },
             {
               "name": "Easter Holiday 2027",
-              "start": "2027-03-29",
-              "end": "2027-04-09"
+              "start": "2027-03-20",
+              "end": "2027-04-04"
             },
             {
               "name": "May Half Term 2027",
-              "start": "2027-05-31",
-              "end": "2027-06-04"
+              "start": "2027-05-29",
+              "end": "2027-06-06"
             },
             {
               "name": "Summer Holiday 2027",
-              "start": "2027-07-26",
-              "end": "2027-09-03"
+              "start": "2027-07-21",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "October Half Term 2027",
+              "start": "2027-10-23",
+              "end": "2027-10-31"
+            },
+            {
+              "name": "Christmas Holiday 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "February Half Term 2028",
+              "start": "2028-02-19",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Easter Holiday 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "May Half Term 2028",
+              "start": "2028-05-27",
+              "end": "2028-06-04"
             }
           ]
         },
@@ -641,18 +691,43 @@
             },
             {
               "name": "Christmas Holiday 2026",
-              "start": "2026-12-21",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "February Mid-Term 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-17"
+            },
+            {
               "name": "Spring Holiday 2027",
-              "start": "2027-04-02",
-              "end": "2027-04-16"
+              "start": "2027-04-03",
+              "end": "2027-04-18"
             },
             {
               "name": "Summer Holiday 2027",
-              "start": "2027-06-28",
-              "end": "2027-08-10"
+              "start": "2027-06-26",
+              "end": "2027-08-17"
+            },
+            {
+              "name": "October Break 2027",
+              "start": "2027-10-08",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Christmas Holiday 2027",
+              "start": "2027-12-22",
+              "end": "2028-01-04"
+            },
+            {
+              "name": "February Mid-Term 2028",
+              "start": "2028-02-12",
+              "end": "2028-02-16"
+            },
+            {
+              "name": "Spring Holiday 2028",
+              "start": "2028-04-01",
+              "end": "2028-04-17"
             }
           ]
         },
@@ -726,27 +801,22 @@
             },
             {
               "name": "Christmas Holiday 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "February Half Term 2027",
-              "start": "2027-02-15",
-              "end": "2027-02-19"
+              "start": "2027-02-11",
+              "end": "2027-02-14"
             },
             {
               "name": "Easter Holiday 2027",
-              "start": "2027-03-29",
-              "end": "2027-04-09"
-            },
-            {
-              "name": "May Half Term 2027",
-              "start": "2027-05-31",
-              "end": "2027-06-04"
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Holiday 2027",
-              "start": "2027-07-26",
+              "start": "2027-07-01",
               "end": "2027-09-03"
             }
           ]
@@ -1116,13 +1186,33 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
-              "end": "2027-08-13"
+              "start": "2027-06-05",
+              "end": "2027-08-11"
+            },
+            {
+              "name": "Thanksgiving Break 2027",
+              "start": "2027-11-20",
+              "end": "2027-11-28"
+            },
+            {
+              "name": "Winter Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-16"
             }
           ]
         },
@@ -1376,12 +1466,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-18",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-06-04",
               "end": "2027-08-10"
             }
           ]
@@ -1616,13 +1711,28 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
-              "end": "2027-08-20"
+              "start": "2027-06-12",
+              "end": "2027-08-22"
+            },
+            {
+              "name": "Winter Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-03-18",
+              "end": "2028-03-26"
             }
           ]
         },
@@ -2816,12 +2926,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-22",
+              "end": "2027-05-02"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-29",
               "end": "2027-09-01"
             }
           ]
@@ -3496,12 +3616,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-06",
+              "end": "2027-03-14"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-29",
               "end": "2027-08-10"
             }
           ]
@@ -4047,16 +4172,21 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Días no lectivos de febrero 2027",
+              "start": "2027-02-12",
+              "end": "2027-02-15"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-19",
+              "end": "2027-03-29"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-19",
               "end": "2027-09-06"
             }
           ]
@@ -4092,7 +4222,32 @@
             {
               "name": "Vacaciones de Verano 2026",
               "start": "2026-06-20",
-              "end": "2026-09-06"
+              "end": "2026-09-07"
+            },
+            {
+              "name": "Vacaciones de Navidad 2026",
+              "start": "2026-12-22",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Semana Santa 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Vacaciones de Verano 2027",
+              "start": "2027-06-22",
+              "end": "2027-09-07"
+            },
+            {
+              "name": "Vacaciones de Navidad 2027",
+              "start": "2027-12-22",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Semana Santa 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-17"
             }
           ]
         },
@@ -4132,7 +4287,12 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Puente del Día de Andalucía 2027",
+              "start": "2027-02-26",
+              "end": "2027-03-01"
             },
             {
               "name": "Semana Santa 2027",
@@ -4141,7 +4301,7 @@
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4181,17 +4341,17 @@
             },
             {
               "name": "Vacaciones de Navidad 2026",
-              "start": "2026-12-23",
-              "end": "2027-01-07"
+              "start": "2026-12-22",
+              "end": "2027-01-06"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-25",
+              "end": "2027-04-05"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-19",
               "end": "2027-09-06"
             }
           ]
@@ -4231,17 +4391,22 @@
             },
             {
               "name": "Vacaciones de Navidad 2026",
-              "start": "2026-12-23",
+              "start": "2026-12-22",
               "end": "2027-01-07"
+            },
+            {
+              "name": "Carnaval 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-10"
             },
             {
               "name": "Semana Santa 2027",
               "start": "2027-03-22",
-              "end": "2027-03-28"
+              "end": "2027-03-29"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-22",
               "end": "2027-09-06"
             }
           ]
@@ -4282,16 +4447,21 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Carnaval 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-09"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-20",
+              "end": "2027-03-30"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-25",
               "end": "2027-09-06"
             }
           ]
@@ -4332,16 +4502,26 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Carnaval 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-09"
             },
             {
               "name": "Semana Santa 2027",
               "start": "2027-03-22",
-              "end": "2027-03-28"
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Puente de mayo 2027",
+              "start": "2027-05-27",
+              "end": "2027-05-31"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4381,17 +4561,17 @@
             },
             {
               "name": "Vacaciones de Navidad 2026",
-              "start": "2026-12-23",
-              "end": "2027-01-07"
+              "start": "2026-12-24",
+              "end": "2027-01-06"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-25",
+              "end": "2027-03-29"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-19",
               "end": "2027-09-06"
             }
           ]
@@ -4432,7 +4612,7 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
             },
             {
               "name": "Semana Santa 2027",
@@ -4441,7 +4621,7 @@
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4482,16 +4662,16 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-06"
             },
             {
               "name": "Semana Santa 2027",
               "start": "2027-03-22",
-              "end": "2027-03-28"
+              "end": "2027-03-29"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4532,16 +4712,16 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-06"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-19",
               "end": "2027-09-06"
             }
           ]
@@ -4585,13 +4765,23 @@
               "end": "2027-01-07"
             },
             {
+              "name": "Día del Docente 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Carnaval 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-09"
+            },
+            {
               "name": "Semana Santa 2027",
               "start": "2027-03-22",
-              "end": "2027-03-28"
+              "end": "2027-03-29"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-19",
               "end": "2027-09-06"
             }
           ]
@@ -4627,7 +4817,22 @@
             {
               "name": "Vacaciones de Verano 2026",
               "start": "2026-06-20",
-              "end": "2026-09-06"
+              "end": "2026-09-09"
+            },
+            {
+              "name": "Vacaciones de Navidad 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semana Santa 2027",
+              "start": "2027-03-25",
+              "end": "2027-04-04"
+            },
+            {
+              "name": "Vacaciones de Verano 2027",
+              "start": "2027-06-19",
+              "end": "2027-09-09"
             }
           ]
         },
@@ -4667,7 +4872,12 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Carnaval 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-09"
             },
             {
               "name": "Semana Santa 2027",
@@ -4675,8 +4885,13 @@
               "end": "2027-03-28"
             },
             {
+              "name": "Puente de mayo 2027",
+              "start": "2027-04-30",
+              "end": "2027-05-03"
+            },
+            {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-24",
               "end": "2027-09-06"
             }
           ]
@@ -4717,16 +4932,16 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4767,7 +4982,12 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Vacaciones de febrero 2027",
+              "start": "2027-02-10",
+              "end": "2027-02-14"
             },
             {
               "name": "Semana Santa 2027",
@@ -4775,8 +4995,13 @@
               "end": "2027-03-28"
             },
             {
+              "name": "Puente de mayo 2027",
+              "start": "2027-05-03",
+              "end": "2027-05-04"
+            },
+            {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-24",
               "end": "2027-09-06"
             }
           ]
@@ -4817,16 +5042,21 @@
             {
               "name": "Vacaciones de Navidad 2026",
               "start": "2026-12-23",
-              "end": "2027-01-07"
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Día de la Comunidad Educativa 2027",
+              "start": "2027-02-26",
+              "end": "2027-02-26"
             },
             {
               "name": "Semana Santa 2027",
-              "start": "2027-03-22",
-              "end": "2027-03-28"
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Vacaciones de Verano 2027",
-              "start": "2027-06-21",
+              "start": "2027-06-23",
               "end": "2027-09-06"
             }
           ]
@@ -4881,13 +5111,28 @@
             },
             {
               "name": "Summer Holiday 2026-27",
-              "start": "2026-12-19",
-              "end": "2027-02-04"
+              "start": "2026-12-18",
+              "end": "2027-02-02"
             },
             {
               "name": "Autumn Holiday 2027",
               "start": "2027-04-10",
-              "end": "2027-04-26"
+              "end": "2027-04-28"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-07-03",
+              "end": "2027-07-19"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-18",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -4937,12 +5182,27 @@
             {
               "name": "Summer Holiday 2026-27",
               "start": "2026-12-19",
-              "end": "2027-02-04"
+              "end": "2027-01-27"
             },
             {
               "name": "Autumn Holiday 2027",
-              "start": "2027-04-10",
-              "end": "2027-04-26"
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-06-26",
+              "end": "2027-07-11"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-18",
+              "end": "2027-10-03"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-18",
+              "end": "2028-01-27"
             }
           ]
         },
@@ -4988,6 +5248,31 @@
               "name": "Spring Holiday 2026",
               "start": "2026-09-18",
               "end": "2026-10-04"
+            },
+            {
+              "name": "Summer Holiday 2026-27",
+              "start": "2026-12-12",
+              "end": "2027-01-26"
+            },
+            {
+              "name": "Autumn Holiday 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-06-26",
+              "end": "2027-07-11"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-18",
+              "end": "2027-10-04"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-11",
+              "end": "2028-01-23"
             }
           ]
         },
@@ -5033,6 +5318,31 @@
               "name": "Spring Holiday 2026",
               "start": "2026-09-26",
               "end": "2026-10-11"
+            },
+            {
+              "name": "Summer Holiday 2026-27",
+              "start": "2026-12-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Autumn Holiday 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-26"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-07-03",
+              "end": "2027-07-18"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-17",
+              "end": "2028-02-01"
             }
           ]
         },
@@ -5081,13 +5391,28 @@
             },
             {
               "name": "Summer Holiday 2026-27",
-              "start": "2026-12-19",
-              "end": "2027-02-04"
+              "start": "2026-12-12",
+              "end": "2027-01-26"
             },
             {
               "name": "Autumn Holiday 2027",
               "start": "2027-04-10",
-              "end": "2027-04-26"
+              "end": "2027-04-25"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-07-03",
+              "end": "2027-07-18"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-11",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -5137,12 +5462,22 @@
             {
               "name": "Summer Holiday 2026-27",
               "start": "2026-12-19",
-              "end": "2027-02-04"
+              "end": "2027-02-03"
             },
             {
               "name": "Autumn Holiday 2027",
               "start": "2027-04-10",
-              "end": "2027-04-26"
+              "end": "2027-04-25"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-07-03",
+              "end": "2027-07-18"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
             }
           ]
         },
@@ -5192,12 +5527,27 @@
             {
               "name": "Summer Holiday 2026-27",
               "start": "2026-12-19",
-              "end": "2027-02-04"
+              "end": "2027-02-01"
             },
             {
               "name": "Autumn Holiday 2027",
               "start": "2027-04-10",
-              "end": "2027-04-26"
+              "end": "2027-04-27"
+            },
+            {
+              "name": "Winter Holiday 2027",
+              "start": "2027-07-03",
+              "end": "2027-07-19"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-11"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-18",
+              "end": "2028-02-08"
             }
           ]
         },
@@ -5233,6 +5583,36 @@
               "name": "Mid-year Holiday 2026",
               "start": "2026-06-20",
               "end": "2026-07-20"
+            },
+            {
+              "name": "Spring Holiday 2026",
+              "start": "2026-09-19",
+              "end": "2026-10-04"
+            },
+            {
+              "name": "Summer Holiday 2026-27",
+              "start": "2026-12-12",
+              "end": "2027-01-26"
+            },
+            {
+              "name": "Autumn Holiday 2027",
+              "start": "2027-04-03",
+              "end": "2027-04-12"
+            },
+            {
+              "name": "Mid-year Holiday 2027",
+              "start": "2027-06-19",
+              "end": "2027-07-12"
+            },
+            {
+              "name": "Spring Holiday 2027",
+              "start": "2027-09-18",
+              "end": "2027-10-04"
+            },
+            {
+              "name": "Summer Holiday 2027-28",
+              "start": "2027-12-10",
+              "end": "2028-01-24"
             }
           ]
         }
@@ -5301,8 +5681,8 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-11-02",
-              "end": "2026-11-06"
+              "start": "2026-10-26",
+              "end": "2026-10-30"
             },
             {
               "name": "Weihnachtsferien 2026",
@@ -5311,13 +5691,28 @@
             },
             {
               "name": "Osterferien 2027",
-              "start": "2027-03-22",
-              "end": "2027-04-02"
+              "start": "2027-03-30",
+              "end": "2027-04-03"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-29"
             },
             {
               "name": "Sommerferien 2027",
               "start": "2027-07-29",
               "end": "2027-09-11"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-11-02",
+              "end": "2027-11-06"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-08"
             }
           ]
         },
@@ -5401,8 +5796,8 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-23",
-              "end": "2027-01-04"
+              "start": "2026-12-24",
+              "end": "2027-01-08"
             },
             {
               "name": "Frühjahrsferien 2027",
@@ -5410,9 +5805,29 @@
               "end": "2027-02-12"
             },
             {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-02"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-28"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-30",
+              "start": "2027-08-02",
               "end": "2027-09-13"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-11-02",
+              "end": "2027-11-05"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-07"
             }
           ]
         },
@@ -5481,13 +5896,38 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
+              "start": "2026-12-23",
               "end": "2027-01-02"
             },
             {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-02"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-19"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-08",
-              "end": "2027-08-21"
+              "start": "2027-07-01",
+              "end": "2027-08-14"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-11",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-22",
+              "end": "2027-12-31"
             }
           ]
         },
@@ -5552,17 +5992,42 @@
             {
               "name": "Herbstferien 2026",
               "start": "2026-10-19",
-              "end": "2026-10-31"
+              "end": "2026-10-30"
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
+              "start": "2026-12-23",
               "end": "2027-01-02"
             },
             {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-03"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-18"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-08",
-              "end": "2027-08-21"
+              "start": "2027-07-01",
+              "end": "2027-08-14"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-11",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2027-12-31"
             }
           ]
         },
@@ -5631,13 +6096,38 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-23",
+              "end": "2027-01-09"
+            },
+            {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-02"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-03"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-18"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-01",
-              "end": "2027-08-11"
+              "start": "2027-07-08",
+              "end": "2027-08-18"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-18",
+              "end": "2027-10-30"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-08"
             }
           ]
         },
@@ -5696,18 +6186,38 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-19",
+              "end": "2026-10-30"
             },
             {
               "name": "Weihnachtsferien 2026",
               "start": "2026-12-21",
-              "end": "2027-01-04"
+              "end": "2027-01-01"
+            },
+            {
+              "name": "Märzferien 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-12"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-07",
+              "end": "2027-05-14"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-08",
-              "end": "2027-08-18"
+              "start": "2027-07-01",
+              "end": "2027-08-11"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-11",
+              "end": "2027-10-22"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-20",
+              "end": "2027-12-31"
             }
           ]
         },
@@ -5766,13 +6276,28 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-09"
+              "start": "2026-12-23",
+              "end": "2027-01-12"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-02"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-20"
+              "start": "2027-06-28",
+              "end": "2027-08-06"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-04",
+              "end": "2027-10-16"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-11"
             }
           ]
         },
@@ -5831,8 +6356,8 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-05",
-              "end": "2026-10-17"
+              "start": "2026-10-15",
+              "end": "2026-10-24"
             },
             {
               "name": "Weihnachtsferien 2026",
@@ -5840,9 +6365,34 @@
               "end": "2027-01-02"
             },
             {
+              "name": "Winterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-24",
+              "end": "2027-04-02"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-14",
+              "end": "2027-05-18"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-21"
+              "start": "2027-07-05",
+              "end": "2027-08-14"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-14",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-22",
+              "end": "2028-01-04"
             }
           ]
         },
@@ -5911,13 +6461,38 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-23",
+              "end": "2027-01-09"
+            },
+            {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-02"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-03"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-18"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-01",
-              "end": "2027-08-11"
+              "start": "2027-07-08",
+              "end": "2027-08-18"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-16",
+              "end": "2027-10-30"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-08"
             }
           ]
         },
@@ -5981,23 +6556,38 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-24"
+              "start": "2026-10-17",
+              "end": "2026-10-31"
             },
             {
               "name": "Weihnachtsferien 2026",
               "start": "2026-12-23",
-              "end": "2027-01-08"
+              "end": "2027-01-06"
             },
             {
               "name": "Osterferien 2027",
               "start": "2027-03-22",
-              "end": "2027-04-02"
+              "end": "2027-04-03"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-18",
+              "end": "2027-05-18"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-24"
+              "start": "2027-07-19",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-23",
+              "end": "2027-11-06"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-08"
             }
           ]
         },
@@ -6051,18 +6641,33 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-05",
+              "end": "2026-10-16"
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-06"
+              "start": "2026-12-23",
+              "end": "2027-01-08"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-02"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-20"
+              "start": "2027-06-28",
+              "end": "2027-08-06"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-04",
+              "end": "2027-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
             }
           ]
         },
@@ -6116,18 +6721,38 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-19",
-              "end": "2026-10-30"
+              "start": "2026-10-05",
+              "end": "2026-10-16"
             },
             {
               "name": "Weihnachtsferien 2026",
               "start": "2026-12-21",
-              "end": "2027-01-02"
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Faschingsferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-12"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-30",
+              "end": "2027-04-09"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-20"
+              "start": "2027-06-28",
+              "end": "2027-08-06"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-04",
+              "end": "2027-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-20",
+              "end": "2027-12-31"
             }
           ]
         },
@@ -6186,13 +6811,43 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-05",
-              "end": "2026-10-17"
+              "start": "2026-10-12",
+              "end": "2026-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-02"
+            },
+            {
+              "name": "Winterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-02"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-18"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-03",
-              "end": "2027-08-13"
+              "start": "2027-07-10",
+              "end": "2027-08-20"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-11",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-01"
             }
           ]
         },
@@ -6246,13 +6901,43 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-24"
+              "start": "2026-10-19",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-21",
+              "end": "2027-01-02"
+            },
+            {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-03-27"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-22"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-05",
-              "end": "2027-08-14"
+              "start": "2027-07-10",
+              "end": "2027-08-20"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-18",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-20",
+              "end": "2027-12-31"
             }
           ]
         },
@@ -6311,13 +6996,33 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-19",
-              "end": "2026-10-29"
+              "start": "2026-10-12",
+              "end": "2026-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-21",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-30",
+              "end": "2027-04-10"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-12",
-              "end": "2027-08-21"
+              "start": "2027-07-03",
+              "end": "2027-08-14"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-11",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-08"
             }
           ]
         },
@@ -6371,13 +7076,38 @@
             },
             {
               "name": "Herbstferien 2026",
-              "start": "2026-10-05",
-              "end": "2026-10-17"
+              "start": "2026-10-12",
+              "end": "2026-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-02"
+            },
+            {
+              "name": "Winterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-22",
+              "end": "2027-04-03"
             },
             {
               "name": "Sommerferien 2027",
-              "start": "2027-07-03",
-              "end": "2027-08-13"
+              "start": "2027-07-10",
+              "end": "2027-08-20"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-23"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2027-12-31"
             }
           ]
         }
@@ -6446,18 +7176,33 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "March Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-19"
+              "start": "2027-03-13",
+              "end": "2027-03-21"
+            },
+            {
+              "name": "Easter Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-30",
               "end": "2027-09-06"
+            },
+            {
+              "name": "Christmas Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "March Break 2028",
+              "start": "2028-03-11",
+              "end": "2028-03-19"
             }
           ]
         },
@@ -6526,13 +7271,33 @@
             },
             {
               "name": "Semaine de relâche 2027",
-              "start": "2027-03-01",
-              "end": "2027-03-05"
+              "start": "2027-02-27",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Vacances d'été 2027",
-              "start": "2027-06-19",
-              "end": "2027-09-05"
+              "start": "2027-06-23",
+              "end": "2027-08-29"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-05"
+            },
+            {
+              "name": "Semaine de relâche 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Pâques 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-17"
             }
           ]
         },
@@ -6581,18 +7346,28 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-13",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-25",
               "end": "2027-09-06"
+            },
+            {
+              "name": "Christmas Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-03-18",
+              "end": "2028-04-02"
             }
           ]
         },
@@ -6641,18 +7416,18 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-19",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
               "start": "2027-06-26",
-              "end": "2027-09-06"
+              "end": "2027-08-31"
             }
           ]
         },
@@ -6701,17 +7476,17 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-07-01",
               "end": "2027-09-06"
             }
           ]
@@ -6761,17 +7536,22 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "February Break 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-30",
               "end": "2027-09-06"
             }
           ]
@@ -6836,18 +7616,38 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "March Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-19"
+              "start": "2027-03-06",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Easter Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-07-01",
               "end": "2027-09-06"
+            },
+            {
+              "name": "Christmas Break 2027",
+              "start": "2027-12-22",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "March Break 2028",
+              "start": "2028-03-11",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Easter Break 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-17"
             }
           ]
         },
@@ -6911,13 +7711,18 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "March Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-19"
+              "start": "2027-02-27",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Easter Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
@@ -6986,17 +7791,17 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
             },
             {
-              "name": "March Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-19"
+              "name": "Easter Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-25",
               "end": "2027-09-06"
             }
           ]
@@ -7061,13 +7866,13 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "March Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-19"
+              "start": "2027-03-19",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
@@ -7121,17 +7926,17 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-06",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-12",
               "end": "2027-09-06"
             }
           ]
@@ -7181,17 +7986,17 @@
             },
             {
               "name": "Christmas Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
             },
             {
               "name": "Spring Break 2027",
-              "start": "2027-03-15",
-              "end": "2027-03-26"
+              "start": "2027-03-13",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-26",
+              "start": "2027-06-24",
               "end": "2027-09-06"
             }
           ]
@@ -7316,18 +8121,38 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-17",
+              "end": "2026-10-25"
             },
             {
               "name": "Vacances de Noël 2026",
-              "start": "2026-12-19",
-              "end": "2027-01-03"
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Vacances de février 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Vacances de Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
             },
             {
               "name": "Vacances d'été 2027",
               "start": "2027-07-03",
-              "end": "2027-08-22"
+              "end": "2027-08-25"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-23",
+              "end": "2027-10-31"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7386,18 +8211,38 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-10",
+              "end": "2026-10-25"
             },
             {
               "name": "Vacances de Noël 2026",
-              "start": "2026-12-19",
-              "end": "2027-01-03"
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Vacances de février 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Vacances de Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
             },
             {
               "name": "Vacances d'été 2027",
               "start": "2027-07-03",
               "end": "2027-08-22"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7456,8 +8301,8 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-03",
+              "end": "2026-10-18"
             },
             {
               "name": "Vacances de Noël 2026",
@@ -7465,9 +8310,29 @@
               "end": "2027-01-03"
             },
             {
+              "name": "Vacances de février 2027",
+              "start": "2027-02-27",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Vacances de Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
               "name": "Vacances d'été 2027",
               "start": "2027-07-03",
-              "end": "2027-08-22"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7526,18 +8391,38 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-03",
+              "end": "2026-10-18"
             },
             {
               "name": "Vacances de Noël 2026",
-              "start": "2026-12-19",
-              "end": "2027-01-03"
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Vacances de février 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Vacances de Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
             },
             {
               "name": "Vacances d'été 2027",
               "start": "2027-07-03",
-              "end": "2027-08-22"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7596,8 +8481,8 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-10",
+              "end": "2026-10-25"
             },
             {
               "name": "Vacances de Noël 2026",
@@ -7605,9 +8490,29 @@
               "end": "2027-01-03"
             },
             {
+              "name": "Vacances de février 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Vacances de Pâques 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
               "name": "Vacances d'été 2027",
               "start": "2027-07-03",
-              "end": "2027-08-22"
+              "end": "2027-08-25"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-16",
+              "end": "2027-11-01"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -7666,8 +8571,8 @@
             },
             {
               "name": "Vacances d'automne 2026",
-              "start": "2026-10-12",
-              "end": "2026-10-23"
+              "start": "2026-10-10",
+              "end": "2026-10-25"
             },
             {
               "name": "Vacances de Noël 2026",
@@ -7676,8 +8581,18 @@
             },
             {
               "name": "Vacances d'été 2027",
-              "start": "2027-07-03",
-              "end": "2027-08-22"
+              "start": "2027-06-26",
+              "end": "2027-08-18"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Vacances de Noël 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7735,9 +8650,34 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-24",
+              "end": "2027-05-09"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
-              "end": "2027-08-15"
+              "start": "2027-07-17",
+              "end": "2027-08-22"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -7795,9 +8735,34 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
-              "end": "2027-08-15"
+              "start": "2027-07-17",
+              "end": "2027-08-08"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -7855,9 +8820,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-25",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-27",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-05-01",
+              "end": "2027-05-16"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-25",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -7915,9 +8910,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-17",
+              "end": "2027-05-02"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-05"
             }
           ]
         },
@@ -7975,9 +9000,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-25",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -8035,9 +9090,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8095,9 +9180,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-01",
+              "end": "2027-04-18"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -8155,9 +9270,44 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-06",
+              "end": "2027-05-17"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8215,9 +9365,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8275,9 +9455,34 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8335,9 +9540,34 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-27",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8395,9 +9625,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-17",
+              "end": "2027-05-02"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8455,9 +9715,39 @@
               "end": "2026-08-16"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-03",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-27",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-05-01",
+              "end": "2027-05-17"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-10",
+              "start": "2027-07-03",
               "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -8515,9 +9805,39 @@
               "end": "2026-08-09"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-01-30",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-11"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-03",
-              "end": "2027-08-08"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-10"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8575,9 +9895,39 @@
               "end": "2026-08-09"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-19",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-03",
-              "end": "2027-08-08"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-09-25",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -8635,9 +9985,39 @@
               "end": "2026-08-09"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-25"
+            },
+            {
               "name": "Sommerferien 2027",
-              "start": "2027-07-03",
-              "end": "2027-08-08"
+              "start": "2027-07-10",
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-25",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -8695,9 +10075,39 @@
               "end": "2026-08-09"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-04-04"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-03",
-              "end": "2027-08-08"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8755,9 +10165,39 @@
               "end": "2026-08-09"
             },
             {
+              "name": "Herbstferien 2026",
+              "start": "2026-09-26",
+              "end": "2026-10-11"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Sportferien 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Frühlingsferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-04-04"
+            },
+            {
               "name": "Sommerferien 2027",
               "start": "2027-07-03",
-              "end": "2027-08-08"
+              "end": "2027-08-15"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-02",
+              "end": "2027-10-17"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-02"
             }
           ]
         },
@@ -8813,6 +10253,41 @@
               "name": "Vacanze estive 2026",
               "start": "2026-06-29",
               "end": "2026-08-30"
+            },
+            {
+              "name": "Vacanze d'autunno 2026",
+              "start": "2026-10-31",
+              "end": "2026-11-08"
+            },
+            {
+              "name": "Vacanze di Natale 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Vacanze di carnevale 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Vacanze di Pasqua 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
+            },
+            {
+              "name": "Vacanze estive 2027",
+              "start": "2027-06-17",
+              "end": "2027-08-29"
+            },
+            {
+              "name": "Vacanze d'autunno 2027",
+              "start": "2027-10-30",
+              "end": "2027-11-07"
+            },
+            {
+              "name": "Vacanze di Natale 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-09"
             }
           ]
         },
@@ -8868,6 +10343,26 @@
               "name": "Vacanze estive 2026",
               "start": "2026-06-29",
               "end": "2026-08-30"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-10",
+              "end": "2026-10-25"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-05"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-09",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-05"
             }
           ]
         }
@@ -8951,13 +10446,38 @@
             },
             {
               "name": "Weihnachtsferien 2026",
-              "start": "2026-12-21",
+              "start": "2026-12-24",
               "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
             },
             {
               "name": "Sommerferien 2027",
               "start": "2027-07-03",
               "end": "2027-09-05"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9013,6 +10533,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-04",
               "end": "2026-09-06"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-06"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-03",
+              "end": "2027-09-05"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9053,6 +10613,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-04",
               "end": "2026-09-06"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-03",
+              "end": "2027-09-05"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9088,6 +10688,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-20"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9123,6 +10763,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9158,6 +10838,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-20"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9193,6 +10913,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9228,6 +10988,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         },
@@ -9263,6 +11063,46 @@
               "name": "Sommerferien 2026",
               "start": "2026-07-11",
               "end": "2026-09-13"
+            },
+            {
+              "name": "Herbstferien 2026",
+              "start": "2026-10-26",
+              "end": "2026-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-24",
+              "end": "2027-01-06"
+            },
+            {
+              "name": "Semesterferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
+            },
+            {
+              "name": "Pfingstferien 2027",
+              "start": "2027-05-15",
+              "end": "2027-05-17"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-10",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Herbstferien 2027",
+              "start": "2027-10-26",
+              "end": "2027-11-02"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-24",
+              "end": "2028-01-06"
             }
           ]
         }
@@ -9296,8 +11136,8 @@
             },
             {
               "name": "겨울방학 2026-27 (Winter break)",
-              "start": "2026-12-28",
-              "end": "2027-02-26"
+              "start": "2026-12-31",
+              "end": "2027-03-01"
             }
           ]
         }
@@ -9356,8 +11196,18 @@
             },
             {
               "name": "Зимние каникулы 2026-27 (Winter break)",
-              "start": "2026-12-28",
-              "end": "2027-01-08"
+              "start": "2026-12-31",
+              "end": "2027-01-10"
+            },
+            {
+              "name": "Весенние каникулы 2027 (Spring break)",
+              "start": "2027-03-27",
+              "end": "2027-04-04"
+            },
+            {
+              "name": "Летние каникулы 2027 (Summer break)",
+              "start": "2027-05-27",
+              "end": "2027-08-31"
             }
           ]
         }
@@ -9401,8 +11251,28 @@
             },
             {
               "name": "إجازة منتصف العام 2026-27 (Mid-year break)",
-              "start": "2026-12-06",
-              "end": "2026-12-20"
+              "start": "2027-01-08",
+              "end": "2027-01-16"
+            },
+            {
+              "name": "إجازة يوم التأسيس 2027 (Founding Day break)",
+              "start": "2027-02-19",
+              "end": "2027-02-22"
+            },
+            {
+              "name": "إجازة عيد الفطر 2027 (Eid al-Fitr break)",
+              "start": "2027-02-26",
+              "end": "2027-03-13"
+            },
+            {
+              "name": "إجازة عيد الأضحى 2027 (Eid al-Adha break)",
+              "start": "2027-05-07",
+              "end": "2027-05-22"
+            },
+            {
+              "name": "إجازة نهاية العام 2027 (Summer break)",
+              "start": "2027-06-25",
+              "end": "2027-08-21"
             }
           ]
         }
@@ -9436,8 +11306,13 @@
             },
             {
               "name": "寒假 2027 (Winter break)",
-              "start": "2027-01-25",
-              "end": "2027-02-27"
+              "start": "2027-01-18",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "暑假 2027 (Summer break)",
+              "start": "2027-07-06",
+              "end": "2027-08-31"
             }
           ]
         }
@@ -9471,13 +11346,13 @@
             },
             {
               "name": "Διακοπές Πάσχα 2027",
-              "start": "2027-04-27",
+              "start": "2027-04-26",
               "end": "2027-05-09"
             },
             {
               "name": "Θερινές διακοπές 2027",
               "start": "2027-06-16",
-              "end": "2027-09-10"
+              "end": "2027-09-12"
             }
           ]
         }
@@ -9517,12 +11392,12 @@
             {
               "name": "Yarıyıl tatili 2027",
               "start": "2027-01-25",
-              "end": "2027-02-05"
+              "end": "2027-02-07"
             },
             {
               "name": "İkinci dönem ara tatili 2027",
               "start": "2027-03-08",
-              "end": "2027-03-12"
+              "end": "2027-03-14"
             },
             {
               "name": "Yaz tatili 2027",
@@ -9597,7 +11472,12 @@
             {
               "name": "Férias de verão 2026-2027",
               "start": "2026-12-19",
-              "end": "2027-02-01"
+              "end": "2027-02-10"
+            },
+            {
+              "name": "Férias de julho 2027",
+              "start": "2027-07-07",
+              "end": "2027-07-25"
             }
           ]
         }
@@ -9642,12 +11522,27 @@
             {
               "name": "Interrupção da Páscoa 2027",
               "start": "2027-03-22",
-              "end": "2027-04-02"
+              "end": "2027-04-04"
             },
             {
               "name": "Férias de verão 2027",
-              "start": "2027-06-30",
-              "end": "2027-09-10"
+              "start": "2027-07-01",
+              "end": "2027-09-12"
+            },
+            {
+              "name": "Interrupção do Natal 2027",
+              "start": "2027-12-20",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Interrupção do Carnaval 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-01"
+            },
+            {
+              "name": "Interrupção da Páscoa 2028",
+              "start": "2028-04-03",
+              "end": "2028-04-17"
             }
           ]
         }
@@ -9660,19 +11555,19 @@
           "label": "Toàn quốc",
           "periods": [
             {
-              "name": "Nghỉ hè 2026",
-              "start": "2026-06-01",
-              "end": "2026-09-04"
-            },
-            {
               "name": "Nghỉ Tết Nguyên đán 2026",
               "start": "2026-02-16",
               "end": "2026-02-20"
             },
             {
+              "name": "Nghỉ hè 2026",
+              "start": "2026-06-01",
+              "end": "2026-09-04"
+            },
+            {
               "name": "Nghỉ Tết Nguyên đán 2027",
-              "start": "2027-02-05",
-              "end": "2027-02-13"
+              "start": "2027-02-04",
+              "end": "2027-02-10"
             },
             {
               "name": "Nghỉ hè 2027",
