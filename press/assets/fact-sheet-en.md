@@ -27,7 +27,7 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **Leave at the right time:** car, walking or transit, with a Live Activity on the Lock Screen (Pulse Pro) that shows whether you're early or late.
 - **What comes back:** Pulse spots recurring appointments and reminds you when it's time to book.
 - **Weather in your calendar (WeatherKit):** each day's temperature and conditions, a 10-day forecast, and a nudge to move outdoor plans away from the rain.
-- **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders in every calendar view and in your widgets.
+- **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders next to your appointments and in your widgets.
 - **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.
 - **20 add-on modules:** expense reports, shift work, trips, health appointments, classroom and more.
 - **Block my time slots:** your work events show up as “Busy” in a calendar shared with your family, with no title or location, for the next 30 days.

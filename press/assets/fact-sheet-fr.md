@@ -27,7 +27,7 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 - **Partir à la bonne heure :** voiture, à pied ou transports, avec une activité en direct sur l'écran verrouillé (Pulse Pro) qui montre ton avance ou ton retard.
 - **Ce qui revient :** Pulse repère les rendez-vous qui reviennent et te prévient quand il est temps de reprendre rendez-vous.
 - **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, prévisions sur 10 jours, et un rappel pour décaler les sorties les jours de pluie.
-- **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels dans toutes les vues et dans tes widgets.
+- **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels à côté de tes rendez-vous et dans tes widgets.
 - **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
 - **20 modules complémentaires :** notes de frais, horaires décalés, voyages, rendez-vous santé, classe et d'autres.
 - **Bloquer mes créneaux :** tes rendez-vous pro apparaissent en « Occupé » dans un calendrier partagé avec tes proches, sans titre ni lieu, sur les 30 prochains jours.
