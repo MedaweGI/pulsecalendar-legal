@@ -76,13 +76,15 @@
   .dp-metarow strong { font-size: 15px; color: var(--text); font-weight: 700; }
   .dp-metarow span { font-size: 13px; color: var(--text-3); }
 
-  .dp-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 460px; }
+  .dp-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 770px; }
   .dp-glow { position: absolute; width: 360px; height: 360px; border-radius: 50%;
              background: radial-gradient(circle, rgba(123,92,240,0.40), transparent 68%); filter: blur(18px); }
-  .dp-phone { position: relative; z-index: 1; width: 236px; border-radius: 34px; overflow: hidden; background: #000;
-              box-shadow: 0 34px 70px -22px rgba(23,15,60,0.75), 0 0 0 6px #141414, 0 0 0 7px rgba(255,255,255,0.14); }
-  .dp-phone img { display: block; width: 100%; height: auto; }
-  .dp-tile { position: absolute; z-index: 2; left: calc(50% - 205px); bottom: 34px; width: 112px; height: 112px;
+  /* Les mêmes iPhone que Pulse Calendar : le cadre .iphone de shared/home.css (344 × 736). En haut de page il est
+     en taille réelle, comme sur l'accueil de Calendar ; ailleurs il est réduit par transform, et le liseré noir de
+     l'écran est épaissi d'autant pour paraître aussi net. */
+  .dp-frame { position: relative; z-index: 1; flex: 0 0 auto; width: 344px; height: 736px; }
+  .dp-frame > .iphone { position: absolute; top: 0; left: 50%; transform: translateX(-50%); transform-origin: top center; }
+  .dp-tile { position: absolute; z-index: 2; left: calc(50% - 262px); bottom: 40px; width: 112px; height: 112px;
              border-radius: 26px; overflow: hidden; background: #fff;
              box-shadow: 0 24px 50px -18px rgba(98,68,214,0.7), 0 0 0 1px rgba(255,255,255,0.6); }
   .dp-tile img { width: 100%; height: 100%; display: block; }
@@ -110,13 +112,16 @@
   .dp-card .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--violet-400);
                   border: 1px solid rgba(123,92,240,0.4); border-radius: 999px; padding: 2px 8px; margin-bottom: 10px; }
 
-  /* Captures : vraies captures de l'app (iPhone 17 Pro Max), défilement horizontal sur téléphone. */
-  .dp-shots { display: flex; gap: 22px; margin-top: 30px; overflow-x: auto; scroll-snap-type: x mandatory;
-              padding: 6px 4px 20px; -webkit-overflow-scrolling: touch; }
-  .dp-shot { flex: 0 0 auto; width: 214px; scroll-snap-align: start; margin: 0; }
-  .dp-shot img { display: block; width: 100%; height: auto; border-radius: 30px; background: #000;
-                 box-shadow: 0 22px 46px -22px rgba(23,15,60,0.6), 0 0 0 1px var(--border-strong); }
-  .dp-shot figcaption { font-size: 13.5px; color: var(--text-3); margin-top: 12px; text-align: center; }
+  /* Captures : vraies captures de l'app dans le cadre d'iPhone, défilement horizontal sur téléphone. */
+  .dp-shots { display: flex; gap: 24px; margin-top: 30px; overflow-x: auto; scroll-snap-type: x mandatory;
+              padding: 10px 14px 64px; -webkit-overflow-scrolling: touch; }
+  .dp-shot { flex: 0 0 auto; width: 206px; scroll-snap-align: start; margin: 0; }
+  .dp-shot .dp-frame { width: 206px; height: 442px; }
+  .dp-shot .dp-frame > .iphone { transform: translateX(-50%) scale(.6); }
+  .dp-shot .dp-frame .iphone-screen::after { box-shadow: inset 0 0 0 8px #0b0b0c; }
+  /* Ombre courte : celle du grand iPhone serait coupée net par la zone qui défile. */
+  .dp-shot .dp-frame > .iphone { box-shadow: inset 0 0 0 1px rgba(0,0,0,.35), 0 0 0 .5px rgba(99,99,102,.6), 0 26px 34px -22px rgba(0,0,0,.5); }
+  .dp-shot figcaption { font-size: 13.5px; color: var(--text-3); margin-top: 16px; text-align: center; }
 
   .dp-price { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
   .dp-price span { padding: 12px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border);
@@ -151,8 +156,11 @@
 
   @media (max-width: 860px) {
     .dp-hero { grid-template-columns: 1fr; padding-top: 108px; gap: 8px; }
-    .dp-visual { min-height: 420px; margin-top: 24px; }
-    .dp-tile { left: calc(50% - 170px); width: 92px; height: 92px; border-radius: 22px; }
+    .dp-visual { min-height: 630px; margin-top: 24px; }
+    .dp-visual > .dp-frame { width: 282px; height: 604px; }
+    .dp-visual > .dp-frame > .iphone { transform: translateX(-50%) scale(.82); }
+    .dp-visual > .dp-frame .iphone-screen::after { box-shadow: inset 0 0 0 6px #0b0b0c; }
+    .dp-tile { left: calc(50% - 196px); bottom: 34px; width: 92px; height: 92px; border-radius: 22px; }
     .dp-grid { grid-template-columns: 1fr; }
     .dp-privacy { flex-direction: column; text-align: center; gap: 12px; }
   }
@@ -160,9 +168,16 @@
     .dp-hero, .dp-section { padding-left: 16px; padding-right: 16px; }
     .dp-final { margin-left: 16px; margin-right: 16px; padding: 40px 20px; }
     .dp-star { padding: 30px 20px; }
-    .dp-phone { width: 206px; }
-    .dp-tile { left: calc(50% - 150px); }
-    .dp-shot { width: 190px; }
+    .dp-visual { min-height: 540px; }
+    .dp-visual > .dp-frame { width: 241px; height: 516px; }
+    .dp-visual > .dp-frame > .iphone { transform: translateX(-50%) scale(.7); }
+    .dp-visual > .dp-frame .iphone-screen::after { box-shadow: inset 0 0 0 7px #0b0b0c; }
+    .dp-tile { left: calc(50% - 168px); width: 84px; height: 84px; border-radius: 20px; }
+    .dp-shots { gap: 24px; }
+    .dp-shot, .dp-shot .dp-frame { width: 190px; }
+    .dp-shot .dp-frame { height: 405px; }
+    .dp-shot .dp-frame > .iphone { transform: translateX(-50%) scale(.55); }
+    .dp-shot .dp-frame .iphone-screen::after { box-shadow: inset 0 0 0 9px #0b0b0c; }
   }
 </style>
 </head>
@@ -178,7 +193,7 @@
       <span>Pulse</span>
     </a>
     <div class="nav-links" id="nav-links">
-      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="../index.html"><img src="../assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="../family/"><img src="../family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="./" aria-current="page"><img src="depart-icon.png" alt="" width="24" height="24"/>Départ</a></div></details>
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="../index.html"><img src="../assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="../family/"><img src="../family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="./" aria-current="page"><img src="depart-icon.png" alt="" width="24" height="24"/>Départ</a><a href="../drop/"><img src="../drop/drop-icon.png" alt="" width="24" height="24"/>Pulse Drop</a></div></details>
       <a href="#fonctions">Fonctions</a>
       <a href="#pro">Départ Pro</a>
       <a href="#aide">Aide</a>
@@ -207,7 +222,7 @@
 
   <div class="dp-visual">
     <div class="dp-glow"></div>
-    <div class="dp-phone"><img src="screens/accueil.webp?v=2" alt="Accueil de Départ : partez dans 11 min, RER A vers Paris La Défense Arena" width="600" height="1304"/></div>
+    <div class="dp-frame"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="screens/accueil.webp?v=2" alt="Accueil de Départ : partez dans 11 min, RER A vers Paris La Défense Arena" width="600" height="1304"/></div></div></div>
     <div class="dp-tile"><img src="depart-icon-512.webp" alt="Icône de l'application Départ" width="112" height="112"/></div>
   </div>
 </header>
@@ -235,10 +250,10 @@
     <h2 class="dp-h2">Lisible d'un coup d'œil</h2>
     <p class="dp-p">Un panneau clair, comme sur le quai : le nombre de minutes en grand, le train, la voie et l'itinéraire complet en dessous.</p>
     <div class="dp-shots">
-      <figure class="dp-shot"><img src="screens/accueil.webp?v=2" alt="Le compte à rebours avant de partir" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Le compte à rebours</figcaption></figure>
-      <figure class="dp-shot"><img src="screens/itineraire.webp?v=2" alt="L'itinéraire complet, à pied puis en RER A" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>L'itinéraire porte à porte</figcaption></figure>
-      <figure class="dp-shot"><img src="screens/themes.webp?v=2" alt="Le choix des thèmes de Départ" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Treize thèmes</figcaption></figure>
-      <figure class="dp-shot"><img src="screens/theme-pro.webp?v=2" alt="Départ avec le thème Matrice ambre" width="600" height="1304" loading="lazy" decoding="async"/><figcaption>Le thème Matrice ambre</figcaption></figure>
+      <figure class="dp-shot"><div class="dp-frame"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="screens/accueil.webp?v=2" alt="Le compte à rebours avant de partir" width="600" height="1304" loading="lazy" decoding="async"/></div></div></div><figcaption>Le compte à rebours</figcaption></figure>
+      <figure class="dp-shot"><div class="dp-frame"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="screens/itineraire.webp?v=2" alt="L'itinéraire complet, à pied puis en RER A" width="600" height="1304" loading="lazy" decoding="async"/></div></div></div><figcaption>L'itinéraire porte à porte</figcaption></figure>
+      <figure class="dp-shot"><div class="dp-frame"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="screens/themes.webp?v=2" alt="Le choix des thèmes de Départ" width="600" height="1304" loading="lazy" decoding="async"/></div></div></div><figcaption>Treize thèmes</figcaption></figure>
+      <figure class="dp-shot"><div class="dp-frame"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="screens/theme-pro.webp?v=2" alt="Départ avec le thème Matrice ambre" width="600" height="1304" loading="lazy" decoding="async"/></div></div></div><figcaption>Le thème Matrice ambre</figcaption></figure>
     </div>
   </section>
 
@@ -348,6 +363,7 @@
         <li><a href="../index.html">Pulse Calendar</a></li>
         <li><a href="../family/">Pulse Family</a></li>
         <li><a href="./">Départ</a></li>
+        <li><a href="../drop/">Pulse Drop</a></li>
       </ul>
     </div>
     <div class="foot-col">

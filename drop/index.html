@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pulse Drop — rangez vos fichiers d'un geste sur Mac</title>
+<meta name="description" content="Glissez un fichier : vos dossiers s'ouvrent au bord de l'écran, colonne après colonne. Lâchez, c'est rangé. App Mac, 20 rangements gratuits, achat unique."/>
+<link rel="canonical" href="https://pulsecalendar.app/drop/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://pulsecalendar.app/drop/"/>
+<meta property="og:site_name" content="Pulse"/>
+<meta property="og:title" content="Pulse Drop — rangez vos fichiers d'un geste"/>
+<meta property="og:description" content="Glissez un fichier : vos dossiers s'ouvrent au bord de l'écran, colonne après colonne. Lâchez, c'est rangé. App Mac, 20 rangements gratuits, achat unique."/>
+<meta property="og:image" content="https://pulsecalendar.app/drop/og-drop.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Pulse Drop — rangez vos fichiers d'un geste"/>
+<meta name="twitter:description" content="Glissez un fichier : vos dossiers s'ouvrent au bord de l'écran, colonne après colonne. Lâchez, c'est rangé. App Mac, 20 rangements gratuits, achat unique."/>
+<meta name="twitter:image" content="https://pulsecalendar.app/drop/og-drop.jpg"/>
+<meta name="theme-color" content="#7C5CFF"/>
+<link rel="icon" type="image/png" href="drop-icon.png"/>
+<link rel="apple-touch-icon" href="icon-180.png"/>
+
+<!-- Même socle que Départ. Pas d'outil de mesure d'audience ici non plus.
+     L'app n'est pas encore en vente : à la sortie, remplacer les « Bientôt » (bouton du haut, haut et bas de page)
+     par le badge du Mac App Store et le lien vers l'app 6847396747. -->
+<link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/fonts.css?v=1"/>
+<link rel="stylesheet" href="../shared/effects.css?v=2"/>
+<link rel="stylesheet" href="../shared/theme.css?v=flags2"/>
+<link rel="stylesheet" href="../shared/home.css?v=apple10"/>
+<script src="../shared/theme.js?v=light1"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Pulse Drop",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14",
+  "description": "Pulse Drop range vos fichiers d'un geste : glissez un fichier depuis le Finder, vos dossiers s'ouvrent au bord de l'écran, lâchez au bon endroit.",
+  "isPartOf": { "@type": "WebSite", "name": "Pulse", "url": "https://pulsecalendar.app/" }
+}
+</script>
+
+<style>
+  .dp-accent { color: var(--violet-400); }
+
+  /* ---- HERO ---- */
+  .dp-hero { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center;
+             max-width: 1120px; margin: 0 auto; padding: 132px 32px 56px; }
+  .dp-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+                font-size: 13px; font-weight: 600; letter-spacing: .01em; color: var(--violet-400);
+                background: rgba(123,92,240,0.10); border: 1px solid rgba(123,92,240,0.28); }
+  .dp-eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--violet-400);
+                     box-shadow: 0 0 0 4px rgba(123,92,240,0.20); }
+  .dp-h1 { font-size: clamp(34px, 5vw, 58px); font-weight: 800; letter-spacing: -.03em; line-height: 1.06;
+           margin: 20px 0 0; color: var(--text); text-wrap: balance; }
+  .dp-lede { font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: var(--text-2); max-width: 54ch; margin: 20px 0 0; }
+  .dp-lede strong { color: var(--text); }
+  .dp-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 30px; }
+  .dp-soon { display: inline-flex; align-items: center; gap: 12px; padding: 13px 22px; border-radius: 15px;
+             background: var(--pulse-grad); color: #fff; font-weight: 700; box-shadow: 0 14px 34px -12px rgba(98,68,214,0.65); }
+  .dp-soon small { display: block; font-size: 11px; font-weight: 600; opacity: .85; letter-spacing: .02em; }
+  .dp-soon strong { display: block; font-size: 16px; font-weight: 800; margin-top: 1px; }
+  .dp-secondary { color: var(--text); font-weight: 600; padding: 12px 4px; border-bottom: 1.5px solid transparent;
+                  transition: border-color .2s, color .2s; }
+  .dp-secondary:hover { border-bottom-color: var(--violet-400); color: var(--violet-400); }
+  .dp-meta { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 34px; }
+  .dp-metarow { display: flex; flex-direction: column; gap: 2px; }
+  .dp-metarow strong { font-size: 15px; color: var(--text); font-weight: 700; }
+  .dp-metarow span { font-size: 13px; color: var(--text-3); }
+
+  /* ---- SECTIONS ---- */
+  .dp-section { max-width: 1000px; margin: 0 auto; padding: 46px 32px; border-top: 1px solid var(--border); }
+  .dp-star { border-radius: 26px; border: 1px solid rgba(123,92,240,0.28);
+             background: linear-gradient(165deg, rgba(123,92,240,0.09), rgba(123,92,240,0.02)); padding: 40px 34px; }
+  .dp-kicker { font-family: var(--font-mono, ui-monospace, monospace); font-size: 12px; letter-spacing: .08em;
+               text-transform: uppercase; color: var(--violet-400); font-weight: 600; }
+  .dp-h2 { font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15;
+           color: var(--text); margin: 10px 0 14px; text-wrap: balance; }
+  .dp-p { font-size: 17px; line-height: 1.7; color: var(--text-2); margin: 0 0 14px; max-width: 66ch; }
+  .dp-p strong { color: var(--text); font-weight: 600; }
+
+  .dp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 28px; }
+  .dp-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+  /* Nombre impair de cartes : la dernière prend toute la largeur. */
+  .dp-grid .dp-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .dp-card h3 { font-size: 17px; font-weight: 700; color: var(--text); margin: 0 0 7px; }
+  .dp-card p { font-size: 14.5px; line-height: 1.6; color: var(--text-3); margin: 0; }
+
+
+  .dp-note { font-size: 13px; color: var(--text-3); margin-top: 14px; }
+
+  .dp-privacy { display: flex; align-items: center; gap: 20px; background: var(--surface); border: 1px solid var(--border);
+                border-radius: 22px; padding: 28px 30px; }
+  .dp-privacy svg { width: 34px; height: 34px; flex-shrink: 0; color: var(--violet-400); }
+  .dp-privacy p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--text-2); }
+  .dp-privacy p strong { color: var(--text); }
+
+  .dp-faq details { border-bottom: 1px solid var(--border); padding: 18px 0; }
+  .dp-faq summary { cursor: pointer; list-style: none; font-size: 17px; font-weight: 700; color: var(--text);
+                    display: flex; justify-content: space-between; gap: 16px; }
+  .dp-faq summary::-webkit-details-marker { display: none; }
+  .dp-faq summary::after { content: "+"; color: var(--violet-400); font-weight: 600; font-size: 22px; line-height: 1; }
+  .dp-faq details[open] summary::after { content: "−"; }
+  .dp-faq p { font-size: 15.5px; line-height: 1.65; color: var(--text-2); }
+  .dp-faq details p { margin: 12px 0 0; max-width: 68ch; }
+  .dp-faq a, .dp-privacy a { color: var(--violet-400); font-weight: 600; }
+
+  .dp-final { text-align: center; border-radius: 28px; border: 1px solid rgba(123,92,240,0.28);
+              background: linear-gradient(165deg, rgba(123,92,240,0.11), rgba(123,92,240,0.02));
+              padding: 52px 32px; margin: 8px auto 0; max-width: 1000px; }
+  .dp-final .dp-soon { margin: 18px auto 0; }
+
+  @media (max-width: 860px) {
+    .dp-hero { grid-template-columns: 1fr; padding-top: 108px; gap: 8px; }
+    .dp-grid { grid-template-columns: 1fr; }
+    .dp-privacy { flex-direction: column; text-align: center; gap: 12px; }
+  }
+  @media (max-width: 600px) {
+    .dp-hero, .dp-section { padding-left: 16px; padding-right: 16px; }
+    .dp-final { margin-left: 16px; margin-right: 16px; padding: 40px 20px; }
+    .dp-star { padding: 30px 20px; }
+  }
+
+  /* Le cadre MacBook Pro des pages Pulse Calendar et Pulse Family. L'écran est dessiné avec le vrai code des
+     colonnes de l'app, sur un bureau et des dossiers fictifs (AppStore/Outils/captures.sh, SITE=…, dépôt PulseDrop). */
+  .dd-mac { margin: 0; }
+  .dd-mac img { display: block; width: 100%; height: auto; filter: drop-shadow(0 22px 22px rgba(0,0,0,.22)); }
+  .dd-visual { position: relative; padding-bottom: 44px; }
+  .dd-tile { position: absolute; z-index: 2; left: 0; bottom: 0; width: 96px; height: 96px;
+             filter: drop-shadow(0 16px 22px rgba(0,0,0,.28)); }
+  .dd-rows { display: grid; gap: 64px; margin-top: 34px; }
+  .dd-row { display: grid; grid-template-columns: 1fr 1.7fr; gap: 40px; align-items: center; }
+  .dd-row:nth-child(even) { grid-template-columns: 1.7fr 1fr; }
+  .dd-row:nth-child(even) > div { order: 2; }
+  .dd-row h3 { font-size: 23px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; color: var(--text); margin: 0 0 10px; }
+  .dd-row p { font-size: 16px; line-height: 1.65; color: var(--text-2); margin: 0; }
+  @media (max-width: 860px) {
+    .dd-visual { margin-top: 34px; }
+    .dd-tile { width: 76px; height: 76px; left: 4px; }
+    .dd-rows { gap: 46px; }
+    .dd-row, .dd-row:nth-child(even) { grid-template-columns: 1fr; gap: 20px; }
+    .dd-row:nth-child(even) > div { order: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="fx-grain"></div>
+<div class="fx-progress" id="fx-progress"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand">
+      <img src="../assets/pulse-app-icon-v3.png" alt="Pulse" width="28" height="28" style="border-radius:8px;display:block;flex-shrink:0;"/>
+      <span>Pulse</span>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="../index.html"><img src="../assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="../family/"><img src="../family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="../depart/"><img src="../depart/depart-icon.png" alt="" width="24" height="24"/>Départ</a><a href="./" aria-current="page"><img src="drop-icon.png" alt="" width="24" height="24"/>Pulse Drop</a></div></details>
+      <a href="#fonctions">Fonctions</a>
+      <a href="#prix">Prix</a>
+      <a href="#aide">Aide</a>
+    </div>
+    <a class="nav-cta" href="#bientot">Bientôt</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="dp-hero">
+  <div>
+    <div class="dp-eyebrow"><span class="dot"></span><span>Nouvelle app pour Mac</span></div>
+    <h1 class="dp-h1">Rangez vos fichiers <span class="dp-accent">d'un geste</span>.</h1>
+    <p class="dp-lede">Prenez un fichier dans le Finder : vos dossiers apparaissent au bord de l'écran et s'ouvrent l'un après l'autre. <strong>Lâchez au bon endroit, c'est rangé.</strong></p>
+    <div class="dp-ctas">
+      <span class="dp-soon"><span><small>Bientôt sur le</small><strong>Mac App Store</strong></span></span>
+      <a href="#fonctions" class="dp-secondary">Voir comment →</a>
+    </div>
+    <div class="dp-meta">
+      <div class="dp-metarow"><strong>20 rangements gratuits</strong><span>Puis un achat unique</span></div>
+      <div class="dp-metarow"><strong>Annulable</strong><span>Un clic et le fichier revient</span></div>
+      <div class="dp-metarow"><strong>Sans compte</strong><span>Vos fichiers restent à vous</span></div>
+    </div>
+  </div>
+  <div class="dd-visual">
+    <figure class="dd-mac"><img src="screens/profond.webp" alt="Une facture glissée de dossier en dossier : Clients, Café Lumen, 2026, Factures" width="1500" height="860"/></figure>
+    <img class="dd-tile" src="drop-icon-512.webp" alt="Icône de Pulse Drop" width="104" height="104"/>
+  </div>
+</header>
+
+<main>
+  <section class="dp-section reveal" id="fonctions">
+    <div class="dp-kicker">Comment ça marche</div>
+    <h2 class="dp-h2">Quatre dossiers plus loin, sans ouvrir une fenêtre</h2>
+    <div class="dd-rows">
+      <div class="dd-row"><div><h3>Survolez, ça s'ouvre</h3><p>Choisissez une fois vos dossiers de départ. Dès que vous glissez un fichier, ils arrivent au bord de l'écran. Arrêtez-vous sur l'un d'eux : ses sous-dossiers s'ouvrent à côté, puis les suivants.</p></div><figure class="dd-mac"><img src="screens/survol.webp" alt="Les sous-dossiers s&#39;ouvrent en colonnes pendant le glisser" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
+      <div class="dd-row"><div><h3>Rangé, et annulable</h3><p>Arrivé au bon dossier, vous voyez ses fichiers récents : vous savez que vous êtes au bon endroit. Une confirmation vous dit où le fichier est allé, et un clic sur Annuler le ramène.</p></div><figure class="dd-mac"><img src="screens/range.webp" alt="Le fichier est arrivé dans Factures, avec le bouton Annuler" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
+      <div class="dd-row"><div><h3>Ou envoyez-le</h3><p>Lâchez le fichier sur « Envoyer à », puis sur AirDrop, Mail, Messages ou Notes : l'app s'ouvre avec le fichier déjà joint. Vous choisissez la personne et vous confirmez.</p></div><figure class="dd-mac"><img src="screens/envoyer.webp" alt="Envoyer à : AirDrop, Mail, Messages, Notes, Freeform et Raccourcis" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
+    </div>
+  </section>
+
+  <section class="dp-section reveal">
+    <div class="dp-kicker">Pensé pour le geste</div>
+    <h2 class="dp-h2">Là quand il faut, invisible sinon</h2>
+    <div class="dp-grid">
+      <div class="dp-card"><h3>Seulement pendant le glisser</h3><p>Vos dossiers apparaissent quand vous prenez un fichier et disparaissent quand vous le lâchez.</p></div>
+      <div class="dp-card"><h3>Rien n'est remplacé</h3><p>Un fichier du même nom existe déjà ? Pulse Drop garde les deux.</p></div>
+      <div class="dp-card"><h3>Un, plusieurs ou un dossier entier</h3><p>Glissez ce que vous voulez depuis le Finder, en une fois.</p></div>
+      <div class="dp-card"><h3>Une petite icône, rien de plus</h3><p>Pulse Drop vit dans la barre des menus. Mettez-le en pause quand vous voulez, et lancez-le à l'ouverture de session.</p></div>
+    </div>
+  </section>
+
+  <section class="dp-section reveal" id="prix">
+    <div class="dp-star">
+      <div class="dp-kicker">Prix</div>
+      <h2 class="dp-h2">Essayez, puis décidez</h2>
+      <p class="dp-p">Les 20 premiers rangements sont gratuits. Ensuite, <strong>un achat unique débloque Pulse Drop à vie</strong>, sans abonnement, sur tous les Mac qui utilisent le même compte App Store.</p>
+    </div>
+  </section>
+
+  <section class="dp-section reveal">
+    <div class="dp-kicker">Vie privée</div>
+    <h2 class="dp-h2">Vos fichiers restent à vous</h2>
+    <div class="dp-privacy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+      <p><strong>Pas de compte, pas de publicité, pas de pistage.</strong> Pulse Drop n'accède qu'aux dossiers que vous choisissez et aux fichiers que vous glissez. Aucun fichier n'est envoyé sans votre confirmation. Détails dans la <a href="privacy/">politique de confidentialité</a>.</p>
+    </div>
+  </section>
+
+  <section class="dp-section reveal dp-faq" id="aide">
+    <div class="dp-kicker">Aide</div>
+    <h2 class="dp-h2">Questions fréquentes</h2>
+    <details><summary>Dans quelles apps puis-je envoyer un fichier ?</summary><p>AirDrop, Mail, Messages, Notes, Freeform et Raccourcis. Selon le fichier, Photos, Journal ou Rappels s'ajoutent. D'autres apps peuvent apparaître si elles proposent le partage de macOS.</p></details>
+    <details><summary>Que se passe-t-il après les 20 rangements gratuits ?</summary><p>Pulse Drop vous propose l'achat unique. Vos fichiers déjà rangés ne bougent pas.</p></details>
+    <details><summary>Puis-je annuler un rangement ?</summary><p>Oui : cliquez sur « Annuler » dans la confirmation, ou plus tard sur « Annuler le dernier rangement » dans le menu de l'app.</p></details>
+    <details><summary>Quel Mac faut-il ?</summary><p>Un Mac avec macOS 14 ou une version plus récente, puce Apple ou Intel.</p></details>
+    <p class="dp-p" style="margin-top:26px">Une autre question ? La page <a href="support/">Assistance</a> répond aux plus courantes et vous dit comment nous écrire.</p>
+  </section>
+
+  <section class="dp-final reveal" id="bientot">
+    <div class="dp-kicker">Écosystème Pulse</div>
+    <h2 class="dp-h2">Pulse Drop arrive sur le Mac App Store</h2>
+    <p class="dp-p" style="max-width:52ch;margin:0 auto;">La première app de l'écosystème Pulse pensée seulement pour le Mac, aux côtés de Pulse Calendar, Pulse Family et Départ.</p>
+    <span class="dp-soon"><span><small>Bientôt sur le</small><strong>Mac App Store</strong></span></span>
+    <p class="dp-note">macOS 14 ou plus récent</p>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot-inner" style="grid-template-columns: 1.6fr 1fr 1fr;">
+    <div class="foot-brand">
+      <a href="../index.html" class="nav-brand">
+        <img src="../assets/pulse-app-icon-v3.png" alt="Pulse" width="28" height="28" style="border-radius:8px;display:block;flex-shrink:0;"/>
+        <span>Pulse</span>
+      </a>
+      <p>L'écosystème Pulse : Pulse Calendar pour ton temps, Pulse Family pour ton foyer, Départ pour partir à l'heure, Pulse Drop pour ranger ton Mac.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Écosystème</h4>
+      <ul>
+        <li><a href="../index.html">Pulse Calendar</a></li>
+        <li><a href="../family/">Pulse Family</a></li>
+        <li><a href="../depart/">Départ</a></li>
+        <li><a href="./">Pulse Drop</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Pulse Drop</h4>
+      <ul>
+        <li><a href="support/">Assistance</a></li>
+        <li><a href="privacy/">Confidentialité</a></li>
+        <li><a href="mailto:contact@pulsecalendar.app">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Pulse · pulsecalendar.app</span>
+    <span style="white-space:nowrap">Made with ♥ in France</span>
+  </div>
+</footer>
+
+<script defer src="../shared/effects.js"></script>
+<script defer src="../shared/reveal.js"></script>
+<script defer src="../shared/nav-menu.js?v=2"></script>
+</body>
+</html>
