@@ -1,0 +1,24 @@
+/* Page « Nouveautés » (/changelog/). S'appuie sur all-features.css (préfixe af-). */
+.cl-page .cl-head { padding-block-end: 48px; }
+.cl-ver { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; align-items: start; border-top: 1px solid var(--af-line); padding-block: 56px; scroll-margin-top: 70px; }
+.cl-ver.cl-hasart { grid-template-columns: 210px minmax(0, 1fr) 241px; }
+.cl-side { position: sticky; top: 100px; }
+.cl-side p { margin: 0; }
+.cl-num { font-size: 34px; line-height: 1.1; letter-spacing: -.03em; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+.cl-side .cl-date { margin-top: 8px; font-size: 15px; color: var(--text-2); }
+.cl-side .cl-dev { margin-top: 2px; font-size: 13.5px; line-height: 1.45; color: var(--text-3); }
+.cl-main h2 { font-size: 34px; line-height: 1.12; letter-spacing: -.025em; font-weight: 700; margin: 0; color: var(--text); max-width: 19em; text-wrap: balance; }
+.cl-list { list-style: none; margin: 24px 0 0; padding: 0; max-width: 620px; }
+.cl-list li { padding: 15px 0; border-bottom: 1px solid var(--af-line); }
+.cl-list li:last-child { border-bottom: 0; }
+.cl-list h3 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 4px; color: var(--text); display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; }
+.cl-list p { margin: 0; color: var(--text-2); font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+.cl-more { border-top: 1px solid var(--af-line); margin: 0; padding-block: 36px 64px; color: var(--text-2); font-size: 16px; line-height: 1.55; }
+.cl-more a { color: var(--af-accent); }
+.cl-art { top: 100px; }
+@media (max-width: 1000px) {
+  .cl-ver, .cl-ver.cl-hasart { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 40px; }
+  .cl-side { position: static; }
+  .cl-main h2 { font-size: 28px; }
+  .cl-ver .cl-art { display: block; position: static; margin: 12px auto 0; }
+}
