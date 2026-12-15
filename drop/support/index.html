@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assistance — Pulse Drop</title>
+<link rel="canonical" href="https://pulsecalendar.app/drop/support/"/>
+<meta name="description" content="Assistance et contact pour Pulse Drop, l’app Mac qui range vos fichiers par glisser.">
+<meta property="og:title" content="Support — Pulse Drop"/>
+<meta property="og:description" content="Assistance et contact pour Pulse Drop, l’app Mac qui range vos fichiers par glisser."/>
+<meta property="og:url" content="https://pulsecalendar.app/drop/support/"/>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
+<style>
+  :root{--accent:#0071e3;--bg:#ffffff;--surface:#f5f5f7;--border:#d2d2d7;--text:#1d1d1f;--text-mid:#6e6e73;--text-low:#86868b;}@media (prefers-color-scheme: dark){:root{--accent:#2997ff;--bg:#1d1d1f;--surface:#2c2c2e;--border:#3a3a3c;--text:#f5f5f7;--text-mid:#a1a1a6;--text-low:#86868b;}}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{max-width:100vw;overflow-x:hidden;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;
+    background:radial-gradient(800px 600px at 20% -10%,rgba(134,134,139,0.20),transparent 60%),radial-gradient(700px 500px at 90% 10%,rgba(134,134,139,0.14),transparent 60%),var(--bg);background-attachment:fixed;}
+  .lang-switch{position:fixed;top:16px;right:16px;display:flex;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:4px;z-index:10;}
+  .lang-switch button{background:transparent;border:none;color:var(--text-mid);cursor:pointer;padding:6px 10px;border-radius:8px;font-size:13px;font-weight:600;font-family:inherit;transition:all .15s;}
+  .lang-switch button.active{background:var(--accent);color:#fff;}
+  .container{max-width:720px;margin:0 auto;padding:clamp(60px,12vw,100px) clamp(20px,5vw,32px) 60px;}
+  .logo-wrap{display:flex;align-items:center;gap:14px;margin-bottom:40px;text-decoration:none;color:inherit;}
+  .logo-wrap img{width:56px;height:56px;border-radius:14px;box-shadow:0 10px 30px rgba(134,134,139,.3);}
+  .logo-wrap .brand{font-size:22px;font-weight:700;letter-spacing:-0.02em;}
+  h1{font-size:clamp(32px,6vw,48px);font-weight:700;letter-spacing:-0.03em;line-height:1.1;margin-bottom:16px;color:var(--text);}
+  .lead{font-size:clamp(16px,4vw,19px);color:var(--text-mid);margin-bottom:40px;max-width:600px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:clamp(24px,5vw,36px);margin-bottom:24px;}
+  .card h2{font-size:clamp(20px,4.5vw,26px);font-weight:700;margin-bottom:16px;letter-spacing:-0.01em;}
+  .card p{color:var(--text-mid);margin-bottom:14px;}
+  .card p:last-child{margin-bottom:0;}
+  .email-link{display:inline-flex;align-items:center;gap:12px;padding:clamp(14px,3vw,18px) clamp(16px,4vw,28px);background:rgba(134,134,139,.15);border:1px solid rgba(134,134,139,.4);border-radius:14px;color:var(--text);font-family:"SF Mono",monospace;font-size:clamp(14px,3.5vw,17px);text-decoration:none;margin-top:20px;transition:all .2s;word-break:break-all;max-width:100%;}
+  .email-link:hover{background:rgba(134,134,139,.25);border-color:var(--accent);transform:translateY(-2px);}
+  .email-link svg{color:var(--accent);flex-shrink:0;}
+  .faq-q{font-weight:600;color:var(--text);margin-bottom:6px;margin-top:18px;}
+  .faq-q:first-child{margin-top:0;}
+  .faq-a{color:var(--text-mid);margin-bottom:14px;}
+  .footer{text-align:center;margin-top:60px;padding-top:30px;border-top:1px solid var(--border);color:var(--text-low);font-size:14px;}
+  .footer a{color:var(--text-mid);text-decoration:none;margin:0 10px;}
+  .footer a:hover{color:var(--accent);}
+  [data-lang]:not(.visible){display:none;}
+</style>
+</head>
+<body>
+<div class="lang-switch"><button id="btn-fr" class="active">FR</button><button id="btn-en">EN</button></div>
+<div class="container">
+  <a href="https://pulsecalendar.app/" class="logo-wrap"><img src="/drop/icon-180.png" alt="Pulse"><span class="brand">Pulse Drop</span></a>
+
+  <!-- FR -->
+  <div data-lang="fr" class="visible">
+    <h1>Assistance</h1>
+    <p class="lead">Une question, un bug, une idée ? Écrivez-nous, on lit chaque message.</p>
+    <div class="card">
+      <h2>Nous écrire</h2>
+      <a href="mailto:Contact@pulsecalendar.app?subject=Pulse%20Drop" class="email-link">Contact@pulsecalendar.app</a>
+    </div>
+    <div class="card">
+      <h2>Questions fréquentes</h2>
+      <div class="faq-q">Mes dossiers n’apparaissent pas quand je glisse un fichier.</div>
+      <div class="faq-a">Vérifiez qu’au moins un dossier de départ est choisi (icône Pulse Drop dans la barre des menus, « Dossiers de départ ») et que l’app n’est pas en pause. Le glisser doit partir du Finder.</div>
+      <div class="faq-q">J’ai rangé un fichier au mauvais endroit.</div>
+      <div class="faq-a">Cliquez sur « Annuler » dans la confirmation, ou sur « Annuler le dernier rangement » dans le menu de l’app.</div>
+      <div class="faq-q">Que se passe-t-il si un fichier du même nom existe déjà ?</div>
+      <div class="faq-a">Pulse Drop garde les deux et numérote le nouveau. Il ne remplace jamais un fichier.</div>
+      <div class="faq-q">Comment retrouver mon achat sur un autre Mac ?</div>
+      <div class="faq-a">Avec le même compte App Store, ouvrez « Débloquer Pulse Drop… » dans le menu, puis « Restaurer l’achat ».</div>
+      <div class="faq-q">Comment demander un remboursement ?</div>
+      <div class="faq-a">Les remboursements sont gérés par Apple : <a href="https://reportaproblem.apple.com" style="color:var(--accent)">reportaproblem.apple.com</a>.</div>
+    </div>
+    <div class="card">
+      <h2>Signaler un bug</h2>
+      <p>Précisez la version de macOS, ce que vous faisiez et, si possible, joignez une capture d’écran.</p>
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-lang="en">
+    <h1>Support</h1>
+    <p class="lead">A question, a bug, an idea? Write to us, we read every message.</p>
+    <div class="card">
+      <h2>Get in touch</h2>
+      <a href="mailto:Contact@pulsecalendar.app?subject=Pulse%20Drop" class="email-link">Contact@pulsecalendar.app</a>
+    </div>
+    <div class="card">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-q">My folders don’t appear when I drag a file.</div>
+      <div class="faq-a">Check that at least one starting folder is chosen (Pulse Drop icon in the menu bar) and that the app isn’t paused. The drag must start in the Finder.</div>
+      <div class="faq-q">I filed something in the wrong place.</div>
+      <div class="faq-a">Click Undo in the confirmation, or undo the last filing from the app’s menu.</div>
+      <div class="faq-q">What if a file with the same name already exists?</div>
+      <div class="faq-a">Pulse Drop keeps both and numbers the new one. It never replaces a file.</div>
+      <div class="faq-q">How do I get my purchase back on another Mac?</div>
+      <div class="faq-a">With the same App Store account, open the unlock window from the app’s menu, then restore the purchase.</div>
+      <div class="faq-q">How do I request a refund?</div>
+      <div class="faq-a">Refunds are handled by Apple: <a href="https://reportaproblem.apple.com" style="color:var(--accent)">reportaproblem.apple.com</a>.</div>
+    </div>
+    <div class="card">
+      <h2>Report a bug</h2>
+      <p>Include your macOS version, what you were doing and, if you can, a screenshot.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <a href="https://pulsecalendar.app/">Pulse</a>
+    <a href="/drop/privacy">Confidentialité</a>
+  </div>
+</div>
+<script>
+  const set=l=>{document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('visible',e.dataset.lang===l));
+    document.getElementById('btn-fr').classList.toggle('active',l==='fr');document.getElementById('btn-en').classList.toggle('active',l==='en');
+    document.documentElement.lang=l;};
+  document.getElementById('btn-fr').onclick=()=>set('fr');
+  document.getElementById('btn-en').onclick=()=>set('en');
+  set((navigator.language||'fr').startsWith('en')?'en':'fr');
+</script>
+</body>
+</html>
