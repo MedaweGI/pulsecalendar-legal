@@ -13,10 +13,10 @@
                 hu:1, ro:1, hr:1, uk:1, ca:1, he:1, hi:1, th:1, id:1, ms:1, "zh-Hant":1 };
   // Langues qui ont aussi les images des APPAREILS (ipad-device, iphone-device, macbook-device, duo-device).
   var DEV_LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1 };
-  var V = 15;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
-  var DV = 6;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
-  var MACV = 8; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
-  var DUOV = 3; // version de cache de duo-device (iPhone Duo déplié)
+  var V = 16;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
+  var DV = 7;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
+  var MACV = 9; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
+  var DUOV = 4; // version de cache de duo-device (iPhone Duo déplié)
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise garde V).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
   var PV = { brain: 16 };
