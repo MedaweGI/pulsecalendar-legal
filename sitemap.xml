@@ -11,6 +11,14 @@
   </url>
 
 
+  <!-- Nouveautés -->
+  <url>
+    <loc>https://pulsecalendar.app/changelog/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <!-- Press kit (visuels écosystème) -->
   <url>
     <loc>https://pulsecalendar.app/press/</loc>
