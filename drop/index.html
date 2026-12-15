@@ -13,14 +13,14 @@
 <meta property="og:site_name" content="Pulse"/>
 <meta property="og:title" content="Pulse Drop — rangez vos fichiers d'un geste"/>
 <meta property="og:description" content="Glissez un fichier : vos dossiers s'ouvrent au bord de l'écran, colonne après colonne. Lâchez, c'est rangé. App Mac, 20 rangements gratuits, achat unique."/>
-<meta property="og:image" content="https://pulsecalendar.app/drop/og-drop.jpg"/>
+<meta property="og:image" content="https://pulsecalendar.app/drop/og-drop.jpg?v=2"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:locale" content="fr_FR"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Pulse Drop — rangez vos fichiers d'un geste"/>
 <meta name="twitter:description" content="Glissez un fichier : vos dossiers s'ouvrent au bord de l'écran, colonne après colonne. Lâchez, c'est rangé. App Mac, 20 rangements gratuits, achat unique."/>
-<meta name="twitter:image" content="https://pulsecalendar.app/drop/og-drop.jpg"/>
+<meta name="twitter:image" content="https://pulsecalendar.app/drop/og-drop.jpg?v=2"/>
 <meta name="theme-color" content="#7C5CFF"/>
 <link rel="icon" type="image/png" href="drop-icon.png"/>
 <link rel="apple-touch-icon" href="icon-180.png"/>
@@ -51,8 +51,8 @@
   .dp-accent { color: var(--violet-400); }
 
   /* ---- HERO ---- */
-  .dp-hero { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center;
-             max-width: 1120px; margin: 0 auto; padding: 132px 32px 56px; }
+  .dp-hero { display: grid; grid-template-columns: .72fr 1.28fr; gap: 40px; align-items: center;
+             max-width: 1240px; margin: 0 auto; padding: 132px 32px 56px; }
   .dp-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
                 font-size: 13px; font-weight: 600; letter-spacing: .01em; color: var(--violet-400);
                 background: rgba(123,92,240,0.10); border: 1px solid rgba(123,92,240,0.28); }
@@ -128,16 +128,17 @@
     .dp-star { padding: 30px 20px; }
   }
 
-  /* Le cadre MacBook Pro des pages Pulse Calendar et Pulse Family. L'écran est dessiné avec le vrai code des
+  /* Cadre MacBook Pro 14 pouces 2026 noir sidéral, fourni par Apple (Design Resources). L'écran est dessiné avec le vrai code des
      colonnes de l'app, sur un bureau et des dossiers fictifs (AppStore/Outils/captures.sh, SITE=…, dépôt PulseDrop). */
   .dd-mac { margin: 0; }
   .dd-mac img { display: block; width: 100%; height: auto; filter: drop-shadow(0 22px 22px rgba(0,0,0,.22)); }
   .dd-visual { position: relative; padding-bottom: 44px; }
   .dd-tile { position: absolute; z-index: 2; left: 0; bottom: 0; width: 96px; height: 96px;
              filter: drop-shadow(0 16px 22px rgba(0,0,0,.28)); }
-  .dd-rows { display: grid; gap: 64px; margin-top: 34px; }
-  .dd-row { display: grid; grid-template-columns: 1fr 1.7fr; gap: 40px; align-items: center; }
-  .dd-row:nth-child(even) { grid-template-columns: 1.7fr 1fr; }
+  .dd-wide { max-width: 1240px; }
+  .dd-rows { display: grid; gap: 72px; margin-top: 34px; }
+  .dd-row { display: grid; grid-template-columns: 1fr 2.5fr; gap: 48px; align-items: center; }
+  .dd-row:nth-child(even) { grid-template-columns: 2.5fr 1fr; }
   .dd-row:nth-child(even) > div { order: 2; }
   .dd-row h3 { font-size: 23px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; color: var(--text); margin: 0 0 10px; }
   .dd-row p { font-size: 16px; line-height: 1.65; color: var(--text-2); margin: 0; }
@@ -189,19 +190,19 @@
     </div>
   </div>
   <div class="dd-visual">
-    <figure class="dd-mac"><img src="screens/profond.webp" alt="Une facture glissée de dossier en dossier : Clients, Café Lumen, 2026, Factures" width="1500" height="860"/></figure>
+    <figure class="dd-mac"><img src="screens/profond.webp?v=2" alt="Une facture glissée de dossier en dossier : Clients, Café Lumen, 2026, Factures" width="1900" height="1164"/></figure>
     <img class="dd-tile" src="drop-icon-512.webp" alt="Icône de Pulse Drop" width="104" height="104"/>
   </div>
 </header>
 
 <main>
-  <section class="dp-section reveal" id="fonctions">
+  <section class="dp-section dd-wide reveal" id="fonctions">
     <div class="dp-kicker">Comment ça marche</div>
     <h2 class="dp-h2">Quatre dossiers plus loin, sans ouvrir une fenêtre</h2>
     <div class="dd-rows">
-      <div class="dd-row"><div><h3>Survolez, ça s'ouvre</h3><p>Choisissez une fois vos dossiers de départ. Dès que vous glissez un fichier, ils arrivent au bord de l'écran. Arrêtez-vous sur l'un d'eux : ses sous-dossiers s'ouvrent à côté, puis les suivants.</p></div><figure class="dd-mac"><img src="screens/survol.webp" alt="Les sous-dossiers s&#39;ouvrent en colonnes pendant le glisser" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
-      <div class="dd-row"><div><h3>Rangé, et annulable</h3><p>Arrivé au bon dossier, vous voyez ses fichiers récents : vous savez que vous êtes au bon endroit. Une confirmation vous dit où le fichier est allé, et un clic sur Annuler le ramène.</p></div><figure class="dd-mac"><img src="screens/range.webp" alt="Le fichier est arrivé dans Factures, avec le bouton Annuler" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
-      <div class="dd-row"><div><h3>Ou envoyez-le</h3><p>Lâchez le fichier sur « Envoyer à », puis sur AirDrop, Mail, Messages ou Notes : l'app s'ouvre avec le fichier déjà joint. Vous choisissez la personne et vous confirmez.</p></div><figure class="dd-mac"><img src="screens/envoyer.webp" alt="Envoyer à : AirDrop, Mail, Messages, Notes, Freeform et Raccourcis" width="1500" height="860" loading="lazy" decoding="async"/></figure></div>
+      <div class="dd-row"><div><h3>Survolez, ça s'ouvre</h3><p>Choisissez une fois vos dossiers de départ. Dès que vous glissez un fichier, ils arrivent au bord de l'écran. Arrêtez-vous sur l'un d'eux : ses sous-dossiers s'ouvrent à côté, puis les suivants.</p></div><figure class="dd-mac"><img src="screens/survol.webp?v=2" alt="Les sous-dossiers s&#39;ouvrent en colonnes pendant le glisser" width="1900" height="1164" loading="lazy" decoding="async"/></figure></div>
+      <div class="dd-row"><div><h3>Rangé, et annulable</h3><p>Arrivé au bon dossier, vous voyez ses fichiers récents : vous savez que vous êtes au bon endroit. Une confirmation vous dit où le fichier est allé, et un clic sur Annuler le ramène.</p></div><figure class="dd-mac"><img src="screens/range.webp?v=2" alt="Le fichier est arrivé dans Factures, avec le bouton Annuler" width="1900" height="1164" loading="lazy" decoding="async"/></figure></div>
+      <div class="dd-row"><div><h3>Ou envoyez-le</h3><p>Lâchez le fichier sur « Envoyer à », puis sur AirDrop, Mail, Messages ou Notes : l'app s'ouvre avec le fichier déjà joint. Vous choisissez la personne et vous confirmez.</p></div><figure class="dd-mac"><img src="screens/envoyer.webp?v=2" alt="Envoyer à : AirDrop, Mail, Messages, Notes, Freeform et Raccourcis" width="1900" height="1164" loading="lazy" decoding="async"/></figure></div>
     </div>
   </section>
 
