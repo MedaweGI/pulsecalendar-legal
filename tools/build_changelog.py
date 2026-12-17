@@ -24,7 +24,7 @@ V = [
   ("Importer depuis fichier", "", "Un fichier .ics avec plusieurs rendez-vous s'importe en entier, sans doublon."),
   ("Collections", "", "Tes abonnements affichent le logo du service."),
  ]),
- dict(v="2.3.18", iso="2026-12-16", date="16 décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
+ dict(v="2.3.18", iso="2026-12-16", date="16 décembre 2026", dev="iPhone · iPad · Mac (2.4.0) · Apple Watch",
   t="Le sport entre dans ton agenda, et le Mois change de visage.", img="month", items=[
   ("Sport", PRO, "Choisis tes sports parmi 39 et planifie ta semaine : tes séances se placent dans ton agenda. Séance guidée : séries, poids et repos pour la musculation ; distance, temps et allure pour la course, la marche, le vélo et la natation."),
   ("Page de calendrier", "", "Le jour choisi s'affiche comme une page de calendrier."),
@@ -81,7 +81,8 @@ head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*',
 head = re.sub(r'(property="og:title" content=")[^"]*', lambda m: m[1]+"Quoi de neuf dans Pulse", head)
 head = head.replace("https://pulsecalendar.app/features/", "https://pulsecalendar.app/changelog/")
 head = re.sub(r"<!-- Page « Toutes les fonctions ».*?-->", "<!-- Page « Nouveautés », générée par tools/build_changelog.py -->", head, flags=re.S)
-head = head.replace('<link rel="stylesheet" href="/shared/all-features.css?v=3"/>', '<link rel="stylesheet" href="/shared/all-features.css?v=3"/>\n<link rel="stylesheet" href="/shared/changelog.css?v=1"/>')
+head, n = re.subn(r'(<link rel="stylesheet" href="/shared/all-features\.css\?v=\d+"/>)', r'\1\n<link rel="stylesheet" href="/shared/changelog.css?v=1"/>', head)
+assert n == 1
 nav = s[s.index('<nav class="nav">'):s.index('</nav>', s.index('<nav class="nav">'))+6]
 end = s[s.index('<div class="af-wrap af-end">'):].replace('<script defer src="/shared/all-features.js?v=1"></script>\n', "")
 body = f'''<header class="af-wrap af-head cl-head">

@@ -1,16 +1,16 @@
 # Communiqué de presse
 
-## Pulse Calendar 2.3.18 : tes rendez-vous, sans rien oublier
+## Pulse Calendar 2.4.0 : tes rendez-vous, sans rien oublier
 
-**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.3.18 sort en décembre 2026 sur l'App Store.
+**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.4.0 sort en décembre 2026 sur l'App Store.
 
 La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé (Pulse Pro). Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
 
-La version 2.3.18 apporte Sport, un nouveau module. Choisis tes sports parmi 39, planifie ta semaine et tes séances se placent dans ton agenda. La séance est guidée : séries, poids et repos pour la musculation ; distance, temps et allure pour la course, la marche, le vélo et la natation. Sur iPhone, un bilan t'attend à la fin, avec le rythme cardiaque et les pas si tu portes une Apple Watch. Sport est compris dans Pulse Pro, et se vend aussi à l'unité en achat unique.
+La version 2.4.0 apporte Lieux, compris dans Pulse Pro. Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Choisis une catégorie, comme les restaurants ou la santé, et la carte suit. Dans Analyse, plus un rond est gros, plus tu y vas : touche-le pour en savoir plus. Le même endroit écrit de deux façons ne compte qu'une fois, et une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas.
 
-Le Mois change de visage : le jour choisi s'affiche comme une page de calendrier. Sur iPhone, la météo passe au-dessus des dates et un appui long sur une date montre toute la journée en grand. Sous tes rendez-vous, tu vois l'heure de départ, les personnes, la visio à rejoindre et les choses à apporter. Les alertes vont jusqu'à 30 jours avant, et une recherche dans tes contacts ajoute plusieurs personnes d'un coup. Avec Apple Intelligence, Pulse reconnaît les rendez-vous de même sens et te propose de suivre l'habitude. Sur iPad et Mac, Aujourd'hui s'ouvre sur ton prochain rendez-vous, la vue Liste de l'Agenda garde la rangée des jours en haut et Organiser montre la charge de chaque jour. S'y ajoutent une icône Auto, qui passe du clair au sombre avec ton appareil, et Blanc et Noir, un nouveau thème gratuit. Les vacances scolaires et les jours fériés ont été vérifiés et corrigés.
+Pulse te dit aussi avec qui tu étais, quand et où, d'après tes invités et des titres comme « Déjeuner avec Emma ». Deux nouveaux widgets montrent tes moments libres : l'un cette semaine, l'autre les cinq prochaines. Dans l'Année, tes congés et les jours fériés se voient sans ouvrir un seul mois. Pour un rendez-vous loin de chez toi, l'onglet Avion estime la durée du vol. La recherche trouve malgré les majuscules, les accents et les petites fautes, et tu peux renommer, reclasser ou supprimer plusieurs rendez-vous d'un coup. Sur iPad et Mac, passe la souris ou l'Apple Pencil sur un rendez-vous : sa fiche s'affiche à côté.
 
-La 2.3.18 s'ajoute à la 2.3.17, qui a mis tes rappels dans les widgets, refait le trajet avec une Activité en direct redessinée et porté la météo à 10 jours.
+La 2.4.0 s'ajoute à la 2.3.18, qui a apporté Sport, un module avec 39 sports et des séances guidées, et un Mois où le jour choisi s'affiche comme une page de calendrier. Sur Mac, la 2.4.0 comprend toutes les nouveautés de la 2.3.18.
 
 ### Ce que fait Pulse
 - Transforme une confirmation de réservation ou une capture d'écran en rendez-vous, avec ce qu'il faut apporter.
