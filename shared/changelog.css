@@ -22,3 +22,9 @@
   .cl-main h2 { font-size: 28px; }
   .cl-ver .cl-art { display: block; position: static; margin: 12px auto 0; }
 }
+/* Les widgets sous « Tes moments libres » (17/12/2026). */
+.cl-wide{margin:16px 0 10px}
+.cl-all a{color:var(--violet-400,#0071e3);font-weight:500;text-decoration:none}
+.cl-all a:hover{text-decoration:underline}
+/* À côté de l'iPhone, la colonne est étroite : l'image tient entière au lieu de défiler. */
+@media(min-width:760px){.cl-wide.af-widgets img{min-width:0;width:100%}}

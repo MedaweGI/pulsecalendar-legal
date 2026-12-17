@@ -100,3 +100,4 @@ html:not([data-theme="light"]) .af-new { color: #79b8ff; background: rgba(41,151
 /* Image des widgets (17/12/2026) : large, et sur téléphone on la fait glisser plutôt que de la réduire. */
 .af-widgets{margin:22px 0 26px;border-radius:24px;overflow-x:auto;background:#ececf1;-webkit-overflow-scrolling:touch}
 .af-widgets img.screen-photo{position:static;display:block;width:100%;min-width:760px;height:auto;object-fit:contain;border-radius:0}
+.af-lieux img.screen-photo{min-width:560px}

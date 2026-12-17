@@ -1305,6 +1305,9 @@
   .families-more a { color: var(--violet-400, #0071e3); font-size: 17px; font-weight: 500; text-decoration: none; }
   .families-more a::after { content: " ›"; }
   .families-more a:hover { text-decoration: underline; }
+  /* Les widgets sur l'accueil (17/12/2026). */
+  .home-widgets { max-width: 1080px; margin: 40px auto 0; border-radius: 28px; overflow-x: auto; background: #ececf1; -webkit-overflow-scrolling: touch; }
+  .home-widgets img.screen-photo { position: static; display: block; width: 100%; min-width: 760px; height: auto; object-fit: contain; border-radius: 0; }
 
   /* ==========================================================================
      MODULES COMPLÉMENTAIRES (section #modules, 2.3.9).

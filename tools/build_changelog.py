@@ -11,6 +11,7 @@ V = [
  dict(v="2.4.0", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac",
   t="Tes lieux sur une carte.", img="places", items=[
   ("Lieux", PRO, "Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Les catégories s'ouvrent sur le côté : touches-en une ou plusieurs, la carte suit. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus. Le même endroit écrit autrement ne fait plus qu'une ligne. Une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas."),
+  ("À la télé", PRO, "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes."),
   ("Avec qui tu étais", "", "Suivi et Ton mois te disent qui tu as vu, quand et où. Un prénom dans un titre ne suffit pas : Pulse compte tes invités, et les titres comme « Déjeuner avec Emma »."),
   ("Tes moments libres", "", "Sur ton écran d'accueil : quand tu es libre cette semaine, et où il reste de la place dans les cinq prochaines."),
   ("Temps de vol", "", "Pour un rendez-vous loin de chez toi, l'onglet Avion estime la durée du vol."),
@@ -22,6 +23,7 @@ V = [
   ("Une recherche plus souple", "", "Majuscules, accents, petites fautes : elle trouve quand même."),
   ("Modifier en masse", "", "Renomme, change de catégorie ou supprime plusieurs rendez-vous, depuis la loupe ou Lieux. Remplace un mot dans plusieurs rendez-vous d'un coup, ou efface-le."),
   ("Importer depuis fichier", "", "Un fichier .ics avec plusieurs rendez-vous s'importe en entier, sans doublon."),
+  ("Notes", "", "Crée des sous-dossiers dans tes dossiers."),
   ("Collections", "", "Tes abonnements affichent le logo du service."),
  ]),
  dict(v="2.3.18", iso="2026-12-16", date="16 décembre 2026", dev="iPhone · iPad · Mac (2.4.0) · Apple Watch",
@@ -66,8 +68,10 @@ def tag(p):
     return "" if not p else '<span class="af-tag af-pro">Pro</span>' if p == PRO else f'<span class="af-dev">{p}</span>'
 def nom(a):
     return " · ".join(f"<span>{e(z)}</span>" for z in ([a] if isinstance(a, str) else a))
+# Grande image sous une nouveauté, par son nom.
+IMG = {"Tes moments libres": '<figure class="af-widgets cl-wide"><img class="screen-photo" src="/assets/screens/widgetsdec.jpg?v=16" width="2400" height="1660" alt="" loading="lazy" decoding="async"/></figure><p class="cl-all"><a href="/features/#widgets">Voir tous les widgets</a></p>'}
 def ver(x):
-    it = "".join(f'<li><h3><span>{nom(a)}</span>{tag(p)}</h3><p>{e(d)}</p></li>' for a,p,d in x["items"])
+    it = "".join(f'<li><h3><span>{nom(a)}</span>{tag(p)}</h3><p>{e(d)}</p>{IMG.get(a, "") if isinstance(a, str) else ""}</li>' for a,p,d in x["items"])
     i = x["v"].replace(".","-")
     return (f'<article class="cl-ver{" cl-hasart" if x.get("img") else ""}" id="v{i}" aria-labelledby="t{i}">'
             f'<div class="cl-side"><p class="cl-num">{x["v"]}</p><p class="cl-date"><time datetime="{x["iso"]}">{e(x["date"])}</time></p><p class="cl-dev">{e(x["dev"])}</p></div>'
@@ -81,7 +85,7 @@ head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*',
 head = re.sub(r'(property="og:title" content=")[^"]*', lambda m: m[1]+"Quoi de neuf dans Pulse", head)
 head = head.replace("https://pulsecalendar.app/features/", "https://pulsecalendar.app/changelog/")
 head = re.sub(r"<!-- Page « Toutes les fonctions ».*?-->", "<!-- Page « Nouveautés », générée par tools/build_changelog.py -->", head, flags=re.S)
-head, n = re.subn(r'(<link rel="stylesheet" href="/shared/all-features\.css\?v=\d+"/>)', r'\1\n<link rel="stylesheet" href="/shared/changelog.css?v=1"/>', head)
+head, n = re.subn(r'(<link rel="stylesheet" href="/shared/all-features\.css\?v=\d+"/>)', r'\1\n<link rel="stylesheet" href="/shared/changelog.css?v=2"/>', head)
 assert n == 1
 nav = s[s.index('<nav class="nav">'):s.index('</nav>', s.index('<nav class="nav">'))+6]
 end = s[s.index('<div class="af-wrap af-end">'):].replace('<script defer src="/shared/all-features.js?v=1"></script>\n', "")

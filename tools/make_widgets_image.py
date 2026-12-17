@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Image de la rubrique Widgets (/features/), une par langue, à partir des VRAIS widgets rendus par le banc d'essai.
-Usage : python3 tools/make_widgets_image.py <dossier des rendus> [langues…]  → assets/screens/[<langue>/]widgets.jpg"""
+Usage : python3 tools/make_widgets_image.py <dossier des rendus> [langues…]  → assets/screens/[<langue>/]widgetsdec.jpg"""
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
@@ -30,5 +30,5 @@ for d in sorted(SRC.iterdir()):
     l = d.name
     if not (d/"density.png").exists() or (only and l not in only): continue
     out = R/"assets/screens"/("" if l == "en" else l); assert out.is_dir(), out
-    build(d).save(out/"widgets.jpg", quality=84, optimize=True, progressive=True)
-    print(l, round((out/"widgets.jpg").stat().st_size/1024), "Ko")
+    build(d).save(out/"widgetsdec.jpg", quality=84, optimize=True, progressive=True)
+    print(l, round((out/"widgetsdec.jpg").stat().st_size/1024), "Ko")
