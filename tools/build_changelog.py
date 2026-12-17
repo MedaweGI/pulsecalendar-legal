@@ -8,7 +8,23 @@ import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 PRO = "pro"
 V = [
- dict(v="2.3.18", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
+ dict(v="2.4.0", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac",
+  t="Tes lieux sur une carte.", img="places", items=[
+  ("Lieux", PRO, "Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Les catégories s'ouvrent sur le côté : touches-en une ou plusieurs, la carte suit. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus. Le même endroit écrit autrement ne fait plus qu'une ligne. Une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas."),
+  ("Avec qui tu étais", "", "Suivi et Ton mois te disent qui tu as vu, quand et où. Un prénom dans un titre ne suffit pas : Pulse compte tes invités, et les titres comme « Déjeuner avec Emma »."),
+  ("Tes moments libres", "", "Sur ton écran d'accueil : quand tu es libre cette semaine, et où il reste de la place dans les cinq prochaines."),
+  ("Temps de vol", "", "Pour un rendez-vous loin de chez toi, l'onglet Avion estime la durée du vol."),
+  ("L'année en un coup d'œil", "", "Tes congés et les jours fériés se voient sans ouvrir un seul mois. Les jours fériés sont en orange."),
+  ("Le titre change de vue", "iPhone", "Plus besoin de chercher Jour, Semaine ou Mois : tout est sous le titre de l'agenda. Touche le titre : tu choisis ta vue. Reste appuyé : tu choisis le mois et l'année."),
+  ("Un rendez-vous en un geste", "iPhone", "Le + ouvre tout de suite un nouvel événement. Le reste est à un appui long. Reste appuyé : notes, rappels, anniversaires et les autres actions rapides. Avant, c'était l'inverse. Les deux gestes ont échangé leur place."),
+  ("Le détail au passage", "iPad · Mac", "Passe la souris ou l'Apple Pencil sur un rendez-vous : sa fiche s'affiche à côté. Clique pour l'ouvrir en entier."),
+  ("Pulse range pour toi", "", "Pulse repère ce qui revient dans ton agenda et te propose une catégorie. Rien ne bouge sans ton accord."),
+  ("Une recherche plus souple", "", "Majuscules, accents, petites fautes : elle trouve quand même."),
+  ("Modifier en masse", "", "Renomme, change de catégorie ou supprime plusieurs rendez-vous, depuis la loupe ou Lieux. Remplace un mot dans plusieurs rendez-vous d'un coup, ou efface-le."),
+  ("Importer depuis fichier", "", "Un fichier .ics avec plusieurs rendez-vous s'importe en entier, sans doublon."),
+  ("Collections", "", "Tes abonnements affichent le logo du service."),
+ ]),
+ dict(v="2.3.18", iso="2026-12-16", date="16 décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
   t="Le sport entre dans ton agenda, et le Mois change de visage.", img="month", items=[
   ("Sport", PRO, "Choisis tes sports parmi 39 et planifie ta semaine : tes séances se placent dans ton agenda. Séance guidée : séries, poids et repos pour la musculation ; distance, temps et allure pour la course, la marche, le vélo et la natation."),
   ("Page de calendrier", "", "Le jour choisi s'affiche comme une page de calendrier."),

@@ -22,7 +22,7 @@ Site pages are written in French, except the guides under /en/ and the press kit
 
 - [Pulse Calendar on the App Store](https://apps.apple.com/app/pulsecalendar/id6764295184): download page, current pricing per country
 - [Homepage](https://pulsecalendar.app/): overview, themes, pricing and FAQ
-- [All features](https://pulsecalendar.app/features/): the complete list of Pulse Calendar features (154), searchable, with what is free and what needs Pulse Pro
+- [All features](https://pulsecalendar.app/features/): the complete list of Pulse Calendar features (182), searchable, with what is free and what needs Pulse Pro
 
 ## Guides in English
 

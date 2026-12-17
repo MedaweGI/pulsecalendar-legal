@@ -70,6 +70,12 @@ const SCROLLY_STEPS = [
 ];
 const GALLERY_FEATURES = [
   {
+    eyebrow: "Lieux",
+    title: "Tes lieux sur une carte.",
+    desc: "Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.",
+    img: PCSrc("places")
+  },
+  {
     eyebrow: "Organisateur de ponts",
     title: "Optimise tes cong\xE9s.",
     desc: "Rep\xE8re les meilleurs ponts par pays et te dit combien poser : \xAB 1 jour pos\xE9 = 4 jours off \xBB. Les vacances scolaires sont d\xE9j\xE0 charg\xE9es.",

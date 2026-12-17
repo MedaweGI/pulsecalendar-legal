@@ -81,6 +81,12 @@ const SCROLLY_STEPS = [
 // === GALERIE — features secondaires (vraies captures laiton) ===
 const GALLERY_FEATURES = [
   {
+    eyebrow: 'Lieux',
+    title: 'Tes lieux sur une carte.',
+    desc: 'Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.',
+    img: '/assets/screens/places.jpg?v=15',
+  },
+  {
     eyebrow: 'Organisateur de ponts',
     title: 'Optimise tes congés.',
     desc: 'Repère les meilleurs ponts par pays et te dit combien poser : « 1 jour posé = 4 jours off ». Les vacances scolaires sont déjà chargées.',
