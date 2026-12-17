@@ -17,9 +17,10 @@
   var DV = 7;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
   var MACV = 9; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
   var DUOV = 4; // version de cache de duo-device (iPhone Duo déplié)
-  // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise garde V).
+  // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise suit aussi depuis le 17/12/2026).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
-  var PV = { brain: 16 };
+  // lieux et widgetsdec 17 (17/12/2026) : sans fond gris.
+  var PV = { brain: 16, lieux: 17, widgetsdec: 17 };
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
   function curLang() {
@@ -46,7 +47,7 @@
       var m = (img.getAttribute("src") || img.getAttribute("data-scr") || "").match(re);
       if (!m) continue;
       var name = m[1];
-      var root = "/assets/screens/" + name + "." + ext + "?v=" + ver;
+      var root = "/assets/screens/" + name + "." + ext + "?v=" + (per[name] || ver);
       var useLang = !!langs[lang] && img.getAttribute("data-scr-fb") !== "1";
       var want = useLang ? ("/assets/screens/" + lang + "/" + name + "." + ext + "?v=" + (per[name] || ver)) : root;
       if (useLang) {
@@ -68,6 +69,9 @@
     var devLang = lang === "en-US" ? "en" : lang;
     swapList(document.querySelectorAll("img.screen-photo"),
              /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg", LANGS, PV);
+    // Appareils dans leurs cadres, sans fond (Lieux et widgets, 17/12/2026) : WebP, dans toutes les langues.
+    swapList(document.querySelectorAll("img.screen-alpha"),
+             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.webp/, V, lang, "webp", LANGS, PV);
     // Badge App Store : français pour le français, anglais pour toutes les autres langues
     // (avant : script dans la page, bloqué par la politique de sécurité, le badge restait en français).
     var badges = document.querySelectorAll("img.as-badge"), fr = lang.slice(0, 2) === "fr";
@@ -88,7 +92,7 @@
   window.PCScreenSrc = function (name) {
     var lang = curLang();
     return LANGS[lang] ? "/assets/screens/" + lang + "/" + name + ".jpg?v=" + (PV[name] || V)
-                       : "/assets/screens/" + name + ".jpg?v=" + V;
+                       : "/assets/screens/" + name + ".jpg?v=" + (PV[name] || V);
   };
 
   var lastLang = " ";

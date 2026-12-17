@@ -69,7 +69,7 @@ def tag(p):
 def nom(a):
     return " · ".join(f"<span>{e(z)}</span>" for z in ([a] if isinstance(a, str) else a))
 # Grande image sous une nouveauté, par son nom.
-IMG = {"Tes moments libres": '<figure class="af-widgets cl-wide"><img class="screen-photo" src="/assets/screens/widgetsdec.jpg?v=16" width="2400" height="1660" alt="" loading="lazy" decoding="async"/></figure><p class="cl-all"><a href="/features/#widgets">Voir tous les widgets</a></p>'}
+IMG = {"Tes moments libres": '<figure class="af-widgets cl-wide"><img class="screen-alpha" src="/assets/screens/widgetsdec.webp?v=17" width="2368" height="1628" alt="" loading="lazy" decoding="async"/></figure><p class="cl-all"><a href="/features/#widgets">Voir tous les widgets</a></p>'}
 def ver(x):
     it = "".join(f'<li><h3><span>{nom(a)}</span>{tag(p)}</h3><p>{e(d)}</p>{IMG.get(a, "") if isinstance(a, str) else ""}</li>' for a,p,d in x["items"])
     i = x["v"].replace(".","-")

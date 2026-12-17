@@ -42,7 +42,7 @@ if 'id="lieux"' not in s:
     arts = "".join(f'<article class="af-item" data-pro="1" data-new="1" data-dev=""><h3><span class="af-name">{E(n(F))}</span><span class="af-tag af-pro">Pro</span><span class="af-tag af-new">Nouveau</span></h3>'
                    f'<p>{E(sans(F[k]) if k=="news.places.stats" else X["P"]["fr"][3] if k=="tv" else FR[k])}</p></article>' for n, k in I)
     sec = (f'<section class="af-cat" id="lieux" aria-labelledby="h-lieux"><div class="af-grid af-noart"><div><h2 id="h-lieux">Lieux</h2><p class="af-intro">{E(clean(F[INTRO]))}</p>'
-           '<figure class="af-widgets af-lieux"><img class="screen-photo" src="/assets/screens/lieux.jpg?v=16" width="2027" height="1620" alt="" loading="lazy" decoding="async"/></figure>'
+           '<figure class="af-widgets af-lieux"><img class="screen-alpha" src="/assets/screens/lieux.webp?v=17" width="2080" height="1660" alt="" loading="lazy" decoding="async"/></figure>'
            f'<div class="af-list">{arts}</div></div></div></section>\n')
     i = s.index("</section>", s.index('<section class="af-cat" id="suivis"'))+10
     s = s[:i]+"\n"+sec.rstrip("\n")+s[i:]
@@ -71,7 +71,7 @@ p = R/"index.html"; s = p.read_text(encoding="utf-8"); s = s.replace(f"Voir les 
 if 'id="widgets"' not in s:
     sec = ('<!-- ===== WIDGETS ===== -->\n<section class="block" id="widgets">\n  <div class="reveal">\n    <span class="section-eyebrow">Widgets</span>\n'
            '    <h2 class="section-title">L\'essentiel sans ouvrir l\'app.</h2>\n  </div>\n'
-           '  <figure class="home-widgets reveal"><img class="screen-photo" src="/assets/screens/widgetsdec.jpg?v=16" width="2400" height="1660" alt="" loading="lazy" decoding="async"/></figure>\n'
+           '  <figure class="home-widgets reveal"><img class="screen-alpha" src="/assets/screens/widgetsdec.webp?v=17" width="2368" height="1628" alt="" loading="lazy" decoding="async"/></figure>\n'
            '  <p class="families-more reveal"><a href="features/#widgets">Voir tous les widgets</a></p>\n</section>\n\n')
     i = s.index("<!-- ===== THEMES ===== -->"); s = s[:i]+sec+s[i:]
 p.write_text(s, encoding="utf-8")
