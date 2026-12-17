@@ -873,7 +873,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "The bigger the circle, the more often you go. Tap it to learn more.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Turn on this filter to see the races and games you watch on the map.",
   "Crée des sous-dossiers dans tes dossiers.": "Create subfolders inside your folders.",
-  "Nouveau sous-dossier": "New subfolder"
+  "Nouveau sous-dossier": "New subfolder",
+  "17 décembre 2026": "December 17, 2026"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1748,7 +1749,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Je größer der Kreis, desto öfter bist du dort. Tippe darauf, um mehr zu erfahren.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Schalte diesen Filter ein, um die Rennen und Spiele, die du schaust, auf der Karte zu sehen.",
   "Crée des sous-dossiers dans tes dossiers.": "Lege Unterordner in deinen Ordnern an.",
-  "Nouveau sous-dossier": "Neuer Unterordner"
+  "Nouveau sous-dossier": "Neuer Unterordner",
+  "17 décembre 2026": "17. Dezember 2026"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2622,7 +2624,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Cuanto más grande es el círculo, más vas. Tócalo para saber más.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activa este filtro para ver en el mapa las carreras y los partidos que ves.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea subcarpetas dentro de tus carpetas.",
-  "Nouveau sous-dossier": "Nueva subcarpeta"
+  "Nouveau sous-dossier": "Nueva subcarpeta",
+  "17 décembre 2026": "17 de diciembre de 2026"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -3505,7 +3508,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "円が大きいほど、よく行く場所です。タップすると詳しく見られます。",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "このフィルタをオンにすると、観戦するレースや試合が地図に表示されます。",
   "Crée des sous-dossiers dans tes dossiers.": "フォルダの中にサブフォルダを作れます。",
-  "Nouveau sous-dossier": "新規サブフォルダ"
+  "Nouveau sous-dossier": "新規サブフォルダ",
+  "17 décembre 2026": "2026年12月17日"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -4395,7 +4399,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "원이 클수록 자주 간 곳이에요. 눌러서 자세히 보세요.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "이 필터를 켜면 시청하는 레이스와 경기를 지도에서 볼 수 있어요.",
   "Crée des sous-dossiers dans tes dossiers.": "폴더 안에 하위 폴더를 만드세요.",
-  "Nouveau sous-dossier": "새 하위 폴더"
+  "Nouveau sous-dossier": "새 하위 폴더",
+  "17 décembre 2026": "2026년 12월 17일"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -5280,7 +5285,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "كلما كبرت الدائرة، زادت زياراتك للمكان. المسها لمعرفة المزيد.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "فعّل هذا الفلتر لترى على الخريطة السباقات والمباريات التي تشاهدها.",
   "Crée des sous-dossiers dans tes dossiers.": "أنشئ مجلدات فرعية داخل مجلداتك.",
-  "Nouveau sous-dossier": "مجلد فرعي جديد"
+  "Nouveau sous-dossier": "مجلد فرعي جديد",
+  "17 décembre 2026": "17 ديسمبر 2026"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -6162,7 +6168,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Чем больше круг, тем чаще ты там бываешь. Коснись его, чтобы узнать больше.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Включи этот фильтр, чтобы видеть на карте гонки и матчи, которые смотришь.",
   "Crée des sous-dossiers dans tes dossiers.": "Создавай подпапки в своих папках.",
-  "Nouveau sous-dossier": "Новая вложенная папка"
+  "Nouveau sous-dossier": "Новая вложенная папка",
+  "17 décembre 2026": "17 декабря 2026"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -7052,7 +7059,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "圆圈越大，说明你去得越多。点一下查看详情。",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "打开这个筛选，就能在地图上看到你观看的赛事。",
   "Crée des sous-dossiers dans tes dossiers.": "在文件夹里创建子文件夹。",
-  "Nouveau sous-dossier": "新建子文件夹"
+  "Nouveau sous-dossier": "新建子文件夹",
+  "17 décembre 2026": "2026年12月17日"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -7985,7 +7993,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Più il cerchio è grande, più ci vai. Toccalo per saperne di più.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Attiva questo filtro per vedere sulla mappa le gare e le partite che guardi.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea sottocartelle nelle tue cartelle.",
-  "Nouveau sous-dossier": "Nuova sottocartella"
+  "Nouveau sous-dossier": "Nuova sottocartella",
+  "17 décembre 2026": "17 dicembre 2026"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -8878,7 +8887,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Quanto maior o círculo, mais você vai lá. Toque nele para saber mais.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ative este filtro para ver no mapa as corridas e os jogos que você assiste.",
   "Crée des sous-dossiers dans tes dossiers.": "Crie subpastas dentro das suas pastas.",
-  "Nouveau sous-dossier": "Nova subpasta"
+  "Nouveau sous-dossier": "Nova subpasta",
+  "17 décembre 2026": "17 de dezembro de 2026"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -9771,7 +9781,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Quanto maior o círculo, mais lá vais. Toca nele para saberes mais.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ativa este filtro para veres no mapa as corridas e os jogos a que assistes.",
   "Crée des sous-dossiers dans tes dossiers.": "Cria subpastas dentro das tuas pastas.",
-  "Nouveau sous-dossier": "Nova subpasta"
+  "Nouveau sous-dossier": "Nova subpasta",
+  "17 décembre 2026": "17 de dezembro de 2026"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -10664,7 +10675,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Daire ne kadar büyükse oraya o kadar sık gidiyorsun. Daha fazlası için dokun.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "İzlediğin yarışları ve maçları haritada görmek için bu filtreyi aç.",
   "Crée des sous-dossiers dans tes dossiers.": "Klasörlerinin içinde alt klasörler oluştur.",
-  "Nouveau sous-dossier": "Yeni alt klasör"
+  "Nouveau sous-dossier": "Yeni alt klasör",
+  "17 décembre 2026": "17 Aralık 2026"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -11557,7 +11569,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Όσο μεγαλύτερος ο κύκλος, τόσο πιο συχνά πας. Άγγιξέ τον για περισσότερα.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Άναψε αυτό το φίλτρο για να δεις στον χάρτη τους αγώνες που παρακολουθείς.",
   "Crée des sous-dossiers dans tes dossiers.": "Φτιάξε υποφακέλους μέσα στους φακέλους σου.",
-  "Nouveau sous-dossier": "Νέος υποφάκελος"
+  "Nouveau sous-dossier": "Νέος υποφάκελος",
+  "17 décembre 2026": "17 Δεκεμβρίου 2026"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -12450,7 +12463,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Vòng tròn càng lớn, bạn càng hay đến đó. Chạm vào để xem thêm.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Bật bộ lọc này để xem trên bản đồ các cuộc đua và trận đấu bạn theo dõi.",
   "Crée des sous-dossiers dans tes dossiers.": "Tạo thư mục con trong các thư mục của bạn.",
-  "Nouveau sous-dossier": "Thư mục con mới"
+  "Nouveau sous-dossier": "Thư mục con mới",
+  "17 décembre 2026": "17 tháng 12, 2026"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -13343,7 +13357,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Jo større cirklen er, jo oftere kommer du der. Tryk på den for at se mere.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå dette filter til for at se de løb og kampe, du følger, på kortet.",
   "Crée des sous-dossiers dans tes dossiers.": "Opret undermapper i dine mapper.",
-  "Nouveau sous-dossier": "Ny undermappe"
+  "Nouveau sous-dossier": "Ny undermappe",
+  "17 décembre 2026": "17. december 2026"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -14236,7 +14251,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Hoe groter de cirkel, hoe vaker je er komt. Tik erop voor meer.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zet dit filter aan om de races en wedstrijden die je kijkt op de kaart te zien.",
   "Crée des sous-dossiers dans tes dossiers.": "Maak submappen in je mappen.",
-  "Nouveau sous-dossier": "Nieuwe submap"
+  "Nouveau sous-dossier": "Nieuwe submap",
+  "17 décembre 2026": "17 december 2026"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -15129,7 +15145,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Mitä suurempi ympyrä, sitä useammin käyt siellä. Napauta sitä nähdäksesi lisää.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ota tämä suodatin käyttöön, niin näet katsomasi kisat ja ottelut kartalla.",
   "Crée des sous-dossiers dans tes dossiers.": "Luo alikansioita kansioihisi.",
-  "Nouveau sous-dossier": "Uusi alikansio"
+  "Nouveau sous-dossier": "Uusi alikansio",
+  "17 décembre 2026": "17. joulukuuta 2026"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -16022,7 +16039,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "ככל שהעיגול גדול יותר, כך הולכים לשם יותר. נגיעה בו מציגה פרטים נוספים.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "הפעלת המסנן הזה מציגה על המפה את המרוצים והמשחקים שבצפייה שלך.",
   "Crée des sous-dossiers dans tes dossiers.": "יצירת תיקיות משנה בתוך התיקיות שלך.",
-  "Nouveau sous-dossier": "תיקיית משנה חדשה"
+  "Nouveau sous-dossier": "תיקיית משנה חדשה",
+  "17 décembre 2026": "17 בדצמבר 2026"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -16915,7 +16933,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "गोला जितना बड़ा, आप वहाँ उतना ज़्यादा जाते हैं। ज़्यादा जानने के लिए उसे छुएँ।",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "आप जो रेस और मैच देखते हैं, उन्हें मैप पर देखने के लिए यह फ़िल्टर चालू करें।",
   "Crée des sous-dossiers dans tes dossiers.": "अपने फ़ोल्डर के अंदर सबफ़ोल्डर बनाएँ।",
-  "Nouveau sous-dossier": "नया सबफ़ोल्डर"
+  "Nouveau sous-dossier": "नया सबफ़ोल्डर",
+  "17 décembre 2026": "17 दिसंबर 2026"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -17808,7 +17827,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Minél nagyobb a kör, annál többször jársz ott. Koppints rá a részletekért.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Kapcsold be ezt a szűrőt, és a térképen látod a versenyeket és meccseket, amelyeket nézel.",
   "Crée des sous-dossiers dans tes dossiers.": "Hozz létre almappákat a mappáidban.",
-  "Nouveau sous-dossier": "Új almappa"
+  "Nouveau sous-dossier": "Új almappa",
+  "17 décembre 2026": "2026. december 17."
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -18701,7 +18721,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Makin besar lingkarannya, makin sering kamu ke sana. Ketuk untuk tahu lebih banyak.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Aktifkan filter ini untuk melihat balapan dan pertandingan yang kamu tonton di peta.",
   "Crée des sous-dossiers dans tes dossiers.": "Buat subfolder di dalam foldermu.",
-  "Nouveau sous-dossier": "Subfolder baru"
+  "Nouveau sous-dossier": "Subfolder baru",
+  "17 décembre 2026": "17 Desember 2026"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -19594,7 +19615,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Lebih besar bulatannya, lebih kerap anda ke sana. Ketik untuk tahu lebih lanjut.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Hidupkan penapis ini untuk melihat perlumbaan dan perlawanan yang anda tonton pada peta.",
   "Crée des sous-dossiers dans tes dossiers.": "Cipta subfolder di dalam folder anda.",
-  "Nouveau sous-dossier": "Subfolder baharu"
+  "Nouveau sous-dossier": "Subfolder baharu",
+  "17 décembre 2026": "17 Disember 2026"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -20487,7 +20509,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Jo større sirkelen er, jo oftere er du der. Trykk på den for å se mer.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå på dette filteret for å se løpene og kampene du følger, på kartet.",
   "Crée des sous-dossiers dans tes dossiers.": "Lag undermapper i mappene dine.",
-  "Nouveau sous-dossier": "Ny undermappe"
+  "Nouveau sous-dossier": "Ny undermappe",
+  "17 décembre 2026": "17. desember 2026"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -21380,7 +21403,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Im większe kółko, tym częściej tam bywasz. Dotknij go, aby dowiedzieć się więcej.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Włącz ten filtr, aby zobaczyć na mapie wyścigi i mecze, które oglądasz.",
   "Crée des sous-dossiers dans tes dossiers.": "Twórz podfoldery w swoich folderach.",
-  "Nouveau sous-dossier": "Nowy podfolder"
+  "Nouveau sous-dossier": "Nowy podfolder",
+  "17 décembre 2026": "17 grudnia 2026"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -22273,7 +22297,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Cu cât cercul e mai mare, cu atât mergi mai des. Atinge-l ca să afli mai multe.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activează acest filtru ca să vezi pe hartă cursele și meciurile la care te uiți.",
   "Crée des sous-dossiers dans tes dossiers.": "Creează subdosare în dosarele tale.",
-  "Nouveau sous-dossier": "Subfolder nou"
+  "Nouveau sous-dossier": "Subfolder nou",
+  "17 décembre 2026": "17 decembrie 2026"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -23166,7 +23191,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Čím väčší kruh, tým častejšie tam chodíš. Klepni naň a dozvieš sa viac.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zapni tento filter a na mape uvidíš preteky a zápasy, ktoré sleduješ.",
   "Crée des sous-dossiers dans tes dossiers.": "Vytváraj podpriečinky vo svojich priečinkoch.",
-  "Nouveau sous-dossier": "Nový podpriečinok"
+  "Nouveau sous-dossier": "Nový podpriečinok",
+  "17 décembre 2026": "17. decembra 2026"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -24059,7 +24085,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Ju större cirkeln är, desto oftare är du där. Tryck på den för att se mer.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå på filtret för att se loppen och matcherna du tittar på på kartan.",
   "Crée des sous-dossiers dans tes dossiers.": "Skapa undermappar i dina mappar.",
-  "Nouveau sous-dossier": "Ny undermapp"
+  "Nouveau sous-dossier": "Ny undermapp",
+  "17 décembre 2026": "17 december 2026"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -24952,7 +24979,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "วงกลมยิ่งใหญ่ แปลว่าคุณไปที่นั่นบ่อย แตะเพื่อดูเพิ่มเติม",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "เปิดตัวกรองนี้เพื่อดูการแข่งขันที่คุณติดตามชมบนแผนที่",
   "Crée des sous-dossiers dans tes dossiers.": "สร้างโฟลเดอร์ย่อยในโฟลเดอร์ของคุณ",
-  "Nouveau sous-dossier": "โฟลเดอร์ย่อยใหม่"
+  "Nouveau sous-dossier": "โฟลเดอร์ย่อยใหม่",
+  "17 décembre 2026": "17 ธันวาคม 2026"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -25845,7 +25873,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Що більше коло, то частіше ти там буваєш. Торкнися його, щоб дізнатися більше.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Увімкни цей фільтр, щоб бачити на карті перегони й матчі, які дивишся.",
   "Crée des sous-dossiers dans tes dossiers.": "Створюй підпапки у своїх папках.",
-  "Nouveau sous-dossier": "Нова вкладена папка"
+  "Nouveau sous-dossier": "Нова вкладена папка",
+  "17 décembre 2026": "17 грудня 2026"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -26738,7 +26767,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "圓圈越大，代表你越常去。點一下查看詳情。",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "開啟這個篩選，就能在地圖上看到你觀看的賽事。",
   "Crée des sous-dossiers dans tes dossiers.": "在檔案夾裡建立子檔案夾。",
-  "Nouveau sous-dossier": "新增子資料夾"
+  "Nouveau sous-dossier": "新增子資料夾",
+  "17 décembre 2026": "2026年12月17日"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -27631,7 +27661,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Com més gran és el cercle, més hi vas. Toca'l per saber-ne més.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activa aquest filtre per veure al mapa les curses i els partits que mires.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea subcarpetes dins de les teves carpetes.",
-  "Nouveau sous-dossier": "Subcarpeta nova"
+  "Nouveau sous-dossier": "Subcarpeta nova",
+  "17 décembre 2026": "17 de desembre del 2026"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -28524,7 +28555,8 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Što je krug veći, to češće ideš onamo. Dodirni ga za više.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Uključi ovaj filtar i na karti vidi utrke i utakmice koje gledaš.",
   "Crée des sous-dossiers dans tes dossiers.": "Stvaraj podmape u svojim mapama.",
-  "Nouveau sous-dossier": "Nova podmapa"
+  "Nouveau sous-dossier": "Nova podmapa",
+  "17 décembre 2026": "17. prosinca 2026."
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -29417,6 +29449,7 @@ window.PC_I18N = {
   "Plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.": "Čím větší kruh, tím častěji tam chodíš. Klepni na něj a dozvíš se víc.",
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zapni tento filtr a uvidíš na mapě závody a zápasy, které sleduješ.",
   "Crée des sous-dossiers dans tes dossiers.": "Vytvářej podsložky ve svých složkách.",
-  "Nouveau sous-dossier": "Nová podsložka"
+  "Nouveau sous-dossier": "Nová podsložka",
+  "17 décembre 2026": "17. prosince 2026"
  }
 };

@@ -8,7 +8,7 @@ import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 PRO = "pro"
 V = [
- dict(v="2.4.0", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac",
+ dict(v="2.4.0", iso="2026-12-17", date="17 décembre 2026", dev="iPhone · iPad · Mac",
   t="Tes lieux sur une carte.", img="places", items=[
   ("Lieux", PRO, "Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Les catégories s'ouvrent sur le côté : touches-en une ou plusieurs, la carte suit. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus. Le même endroit écrit autrement ne fait plus qu'une ligne. Une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas."),
   ("À la télé", PRO, "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes."),
