@@ -8,7 +8,7 @@ import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 PRO = "pro"
 V = [
- dict(v="2.5.0", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
+ dict(v="2.4.1", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
   t="Un assistant qui connaît ton agenda.", img="assistant", items=[
   ("Conseil du jour", "", "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour."),
   ("Un plan à valider", "", "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord."),

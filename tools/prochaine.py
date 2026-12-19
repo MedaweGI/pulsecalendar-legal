@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Version qui suit la 2.4.0 : nouveautés, fonctions, accueil, presse, llms.txt et confidentialité, en 34 langues.
-Une seule exécution, sur les pages de la 2.4.0 :  python3 tools/prochaine.py 2.5.0 2026-12      (date pas encore connue)
-                                                  python3 tools/prochaine.py 2.5.0 2027-01-12   (jour de la sortie)
+Une seule exécution, sur les pages de la 2.4.0 :  python3 tools/prochaine.py 2.4.1 2026-12      (date pas encore connue)
+                                                  python3 tools/prochaine.py 2.4.1 2027-01-12   (jour de la sortie)
 Pour changer le numéro ou la date, le jour venu : tools/sortie.sh <version> <jour>  (repart des pages en ligne, puis relance ceci).
 Les noms viennent de l'app, déjà traduits ; les phrases sont dans prochaine_phrases_1/2/3.py."""
 import json, re, html, subprocess, pathlib, sys, zipfile

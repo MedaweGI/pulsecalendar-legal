@@ -1,5 +1,5 @@
 #!/bin/sh
-# Jour de la sortie : sh tools/sortie.sh 2.5.0 2027-01-12
+# Jour de la sortie : sh tools/sortie.sh 2.4.1 2027-01-12
 # Reprend les pages telles qu'elles sont en ligne, puis relance prochaine.py avec le vrai numéro et le vrai jour.
 # Ne publie rien : relire, puis commit et push à la main.
 set -e

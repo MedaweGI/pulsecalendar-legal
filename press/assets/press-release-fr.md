@@ -1,12 +1,12 @@
 # Communiqué de presse
 
-## Pulse Calendar 2.5.0 : tes rendez-vous, sans rien oublier
+## Pulse Calendar 2.4.1 : tes rendez-vous, sans rien oublier
 
-**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.5.0 sort en décembre 2026 sur l'App Store.
+**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.4.1 sort en décembre 2026 sur l'App Store.
 
 La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé (Pulse Pro). Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
 
-La version 2.5.0 apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute.
+La version 2.4.1 apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute.
 
 Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, un globe avec tes pays et tes vols, et un petit film de ton année. Deux nouveaux widgets montrent tes lieux et ton prochain voyage. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.
 
