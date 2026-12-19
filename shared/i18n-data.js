@@ -882,6 +882,8 @@ window.PC_I18N = {
   "Conseil du jour": "Tip of the day",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Not enough travel time, two events at once: Pulse tells you in your calendar and suggests a fix. Just one tip a day.",
   "Un plan à valider": "A plan you approve",
+  "Parler à Pulse": "Talk to Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tap the microphone and talk: Pulse answers out loud and reads you your day. A widget for the Home Screen and the Lock Screen: one tap, and Pulse is listening.",
   "Ce que Pulse sait de toi": "What Pulse knows about you",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Your rules, like \"no appointments before 10 AM\". You choose what Pulse can read, and you can erase everything. Health is off to begin with.",
   "À côté de ton agenda": "Next to your calendar",
@@ -917,7 +919,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "When none of your categories fits, Pulse suggests one with Apple Intelligence. You keep only the ones you check.",
   "Partager tes lieux": "Share your places",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Only names, addresses and a map are sent. Never your dates or appointments.",
-  "Voir les 212 fonctions": "See all 212 features"
+  "Voir les 213 fonctions": "See all 213 features"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1801,6 +1803,8 @@ window.PC_I18N = {
   "Conseil du jour": "Tipp des Tages",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Zu wenig Zeit für den Weg, zwei Termine gleichzeitig: Pulse sagt es dir im Kalender und schlägt eine Lösung vor. Nur ein Tipp pro Tag.",
   "Un plan à valider": "Ein Plan, den du bestätigst",
+  "Parler à Pulse": "Mit Pulse sprechen",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tippe auf das Mikrofon und sprich: Pulse antwortet laut und liest dir deinen Tag vor. Ein Widget für den Home-Bildschirm und den Sperrbildschirm: einmal tippen, und Pulse hört zu.",
   "Ce que Pulse sait de toi": "Was Pulse über dich weiß",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Deine Regeln, zum Beispiel „keine Termine vor 10 Uhr“. Du bestimmst, was Pulse lesen darf, und kannst alles löschen. Health ist anfangs aus.",
   "À côté de ton agenda": "Neben deinem Kalender",
@@ -1836,7 +1840,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Wenn keine deiner Kategorien passt, schlägt Pulse mit Apple Intelligence eine vor. Du behältst nur, was du ankreuzt.",
   "Partager tes lieux": "Deine Orte teilen",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Es werden nur Namen, Adressen und eine Karte gesendet. Nie deine Daten oder Termine.",
-  "Voir les 212 fonctions": "Alle 212 Funktionen ansehen"
+  "Voir les 213 fonctions": "Alle 213 Funktionen ansehen"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2719,6 +2723,8 @@ window.PC_I18N = {
   "Conseil du jour": "Consejo del día",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Un trayecto sin tiempo suficiente, dos citas a la vez: Pulse te avisa en tu agenda y propone una solución. Un solo consejo al día.",
   "Un plan à valider": "Un plan que tú apruebas",
+  "Parler à Pulse": "Hablar con Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Toca el micrófono y habla: Pulse te responde en voz alta y te lee tu día. Un widget para la pantalla de inicio y la pantalla bloqueada: un toque y Pulse te escucha.",
   "Ce que Pulse sait de toi": "Lo que Pulse sabe de ti",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Tus reglas, como «nada de citas antes de las 10». Tú eliges lo que Pulse puede leer y puedes borrarlo todo. Salud está desactivado al principio.",
   "À côté de ton agenda": "Junto a tu agenda",
@@ -2754,7 +2760,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Cuando ninguna de tus categorías encaja, Pulse te propone una con Apple Intelligence. Solo te quedas con las que marcas.",
   "Partager tes lieux": "Compartir tus lugares",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Solo se envían nombres, direcciones y un mapa. Nunca tus fechas ni tus citas.",
-  "Voir les 212 fonctions": "Ver las 212 funciones"
+  "Voir les 213 fonctions": "Ver las 213 funciones"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -3646,6 +3652,8 @@ window.PC_I18N = {
   "Conseil du jour": "今日のアドバイス",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "移動時間が足りない、予定が重なっている。そんなときPulseがカレンダーで知らせ、解決策を提案します。アドバイスは1日1つだけ。",
   "Un plan à valider": "あなたが承認するプラン",
+  "Parler à Pulse": "Pulseと話す",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "マイクをタップして話すと、Pulseが声で答え、今日の予定を読み上げます。ホーム画面とロック画面用のウィジェット。ワンタップでPulseが聞き取りを始めます。",
   "Ce que Pulse sait de toi": "Pulseが知っていること",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "「10時より前に予定を入れない」のような、あなたのルール。Pulseが読めるものを選べて、すべて消去できます。ヘルスケアは最初はオフです。",
   "À côté de ton agenda": "カレンダーの隣に",
@@ -3681,7 +3689,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "合うカテゴリがないとき、PulseがApple Intelligenceで新しいカテゴリを提案します。残るのは選んだものだけです。",
   "Partager tes lieux": "場所を共有",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "送られるのは名前、住所、地図だけです。日付や予定は送られません。",
-  "Voir les 212 fonctions": "212の機能をすべて見る"
+  "Voir les 213 fonctions": "213の機能をすべて見る"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -4580,6 +4588,8 @@ window.PC_I18N = {
   "Conseil du jour": "오늘의 조언",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "이동 시간이 부족하거나 일정 두 개가 겹치면 Pulse가 캘린더에서 알려 주고 해결책을 제안합니다. 조언은 하루에 하나뿐입니다.",
   "Un plan à valider": "내가 승인하는 계획",
+  "Parler à Pulse": "Pulse와 대화하기",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "마이크를 탭하고 말하면 Pulse가 소리 내어 답하고 오늘 일정을 읽어 줍니다. 홈 화면과 잠금 화면용 위젯: 한 번만 탭하면 Pulse가 듣습니다.",
   "Ce que Pulse sait de toi": "Pulse가 나에 대해 아는 것",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "“10시 전에는 일정 없음” 같은 나만의 규칙. Pulse가 읽을 수 있는 것을 직접 고르고, 모두 지울 수도 있습니다. 건강은 처음에 꺼져 있습니다.",
   "À côté de ton agenda": "캘린더 바로 옆에",
@@ -4615,7 +4625,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "맞는 카테고리가 없으면 Pulse가 Apple Intelligence로 하나를 제안합니다. 직접 선택한 것만 남습니다.",
   "Partager tes lieux": "내 장소 공유",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "이름, 주소, 지도만 전송됩니다. 날짜나 일정은 전송되지 않습니다.",
-  "Voir les 212 fonctions": "212가지 기능 모두 보기"
+  "Voir les 213 fonctions": "213가지 기능 모두 보기"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -5509,6 +5519,8 @@ window.PC_I18N = {
   "Conseil du jour": "نصيحة اليوم",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "وقت الطريق لا يكفي، أو موعدان في الوقت نفسه: يخبرك Pulse في تقويمك ويقترح حلًا. نصيحة واحدة فقط في اليوم.",
   "Un plan à valider": "خطة توافق عليها أنت",
+  "Parler à Pulse": "تحدّث مع Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "المس الميكروفون وتحدّث: يجيبك Pulse بصوت مسموع ويقرأ لك يومك. أداة للشاشة الرئيسية وشاشة القفل: لمسة واحدة ويستمع إليك Pulse.",
   "Ce que Pulse sait de toi": "ما يعرفه Pulse عنك",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "قواعدك، مثل «لا مواعيد قبل الساعة 10». أنت تختار ما يمكن لـ Pulse قراءته، ويمكنك مسح كل شيء. الصحة متوقفة في البداية.",
   "À côté de ton agenda": "بجانب تقويمك",
@@ -5544,7 +5556,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "عندما لا تناسب أي من فئاتك، يقترح Pulse فئة جديدة بفضل Apple Intelligence. لا يبقى إلا ما تحدده أنت.",
   "Partager tes lieux": "مشاركة أماكنك",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "تُرسل الأسماء والعناوين والخريطة فقط، ولا تُرسل تواريخك أو مواعيدك أبدًا.",
-  "Voir les 212 fonctions": "عرض الميزات الـ 212"
+  "Voir les 213 fonctions": "عرض الميزات الـ 213"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -6435,6 +6447,8 @@ window.PC_I18N = {
   "Conseil du jour": "Совет дня",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Мало времени на дорогу, две встречи одновременно: Pulse скажет об этом в календаре и предложит решение. Всего один совет в день.",
   "Un plan à valider": "План, который утверждаешь ты",
+  "Parler à Pulse": "Поговорить с Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Коснись микрофона и говори: Pulse отвечает вслух и читает твой день. Виджет для экрана «Домой» и экрана блокировки: одно касание, и Pulse слушает.",
   "Ce que Pulse sait de toi": "Что Pulse знает о тебе",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Твои правила, например «никаких встреч до 10:00». Ты выбираешь, что Pulse может читать, и можешь всё стереть. Здоровье изначально выключено.",
   "À côté de ton agenda": "Рядом с календарём",
@@ -6470,7 +6484,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Если ни одна категория не подходит, Pulse предложит новую с помощью Apple Intelligence. Останутся только те, что ты отметишь.",
   "Partager tes lieux": "Поделиться местами",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Отправляются только названия, адреса и карта. Никогда твои даты и встречи.",
-  "Voir les 212 fonctions": "Смотреть все 212 функции"
+  "Voir les 213 fonctions": "Смотреть все 213 функции"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -7369,6 +7383,8 @@ window.PC_I18N = {
   "Conseil du jour": "每日建议",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "路上时间不够，或两个日程撞在一起：Pulse 会在日历里提醒你，并给出解决办法。每天只有一条建议。",
   "Un plan à valider": "由你批准的计划",
+  "Parler à Pulse": "和 Pulse 对话",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "轻点麦克风说话：Pulse 会出声回答，并为你朗读当天的安排。适用于主屏幕和锁定屏幕的小组件：轻点一下，Pulse 就开始聆听。",
   "Ce que Pulse sait de toi": "Pulse 对你的了解",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "你的规则，例如“10 点前不安排日程”。Pulse 能读取什么由你决定，也可以全部清除。健康一开始是关闭的。",
   "À côté de ton agenda": "就在日历旁边",
@@ -7404,7 +7420,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "当没有合适的分类时，Pulse 会通过 Apple 智能推荐一个。只保留你勾选的。",
   "Partager tes lieux": "分享你的地点",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "只会发送名称、地址和地图，绝不会发送你的日期或日程。",
-  "Voir les 212 fonctions": "查看全部 212 项功能"
+  "Voir les 213 fonctions": "查看全部 213 项功能"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -8346,6 +8362,8 @@ window.PC_I18N = {
   "Conseil du jour": "Consiglio del giorno",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Un tragitto troppo stretto, due appuntamenti insieme: Pulse ti avvisa nell'agenda e propone una soluzione. Un solo consiglio al giorno.",
   "Un plan à valider": "Un piano da approvare",
+  "Parler à Pulse": "Parla con Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tocca il microfono e parla: Pulse ti risponde a voce alta e ti legge la tua giornata. Un widget per la schermata Home e la schermata di blocco: un tocco e Pulse ti ascolta.",
   "Ce que Pulse sait de toi": "Cosa Pulse sa di te",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Le tue regole, come «niente appuntamenti prima delle 10». Scegli tu cosa può leggere Pulse e puoi cancellare tutto. Salute è disattivata all'inizio.",
   "À côté de ton agenda": "Accanto alla tua agenda",
@@ -8381,7 +8399,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nessuna delle tue categorie va bene, Pulse ne propone una con Apple Intelligence. Tieni solo quelle che selezioni.",
   "Partager tes lieux": "Condividere i tuoi luoghi",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Vengono inviati solo nomi, indirizzi e una mappa. Mai le tue date o i tuoi appuntamenti.",
-  "Voir les 212 fonctions": "Vedi tutte le 212 funzioni"
+  "Voir les 213 fonctions": "Vedi tutte le 213 funzioni"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -9283,6 +9301,8 @@ window.PC_I18N = {
   "Conseil du jour": "Dica do dia",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Pouco tempo de trajeto, dois compromissos ao mesmo tempo: o Pulse avisa na sua agenda e propõe uma solução. Só uma dica por dia.",
   "Un plan à valider": "Um plano que você aprova",
+  "Parler à Pulse": "Falar com o Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Toque no microfone e fale: o Pulse responde em voz alta e lê o seu dia. Um widget para a Tela de Início e a Tela Bloqueada: um toque e o Pulse escuta.",
   "Ce que Pulse sait de toi": "O que o Pulse sabe sobre você",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Suas regras, como “nada de compromissos antes das 10h”. Você escolhe o que o Pulse pode ler e pode apagar tudo. Saúde começa desativado.",
   "À côté de ton agenda": "Ao lado da sua agenda",
@@ -9318,7 +9338,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nenhuma das suas categorias serve, o Pulse sugere uma com a Apple Intelligence. Você fica só com as que marcar.",
   "Partager tes lieux": "Compartilhar seus lugares",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Só são enviados nomes, endereços e um mapa. Nunca suas datas nem seus compromissos.",
-  "Voir les 212 fonctions": "Ver os 212 recursos"
+  "Voir les 213 fonctions": "Ver os 213 recursos"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -10220,6 +10240,8 @@ window.PC_I18N = {
   "Conseil du jour": "Conselho do dia",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Pouco tempo para o trajeto, dois compromissos ao mesmo tempo: o Pulse avisa-te na agenda e propõe uma solução. Só um conselho por dia.",
   "Un plan à valider": "Um plano que tu aprovas",
+  "Parler à Pulse": "Falar com o Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Toca no microfone e fala: o Pulse responde em voz alta e lê-te o teu dia. Um widget para o ecrã principal e o ecrã bloqueado: um toque e o Pulse ouve-te.",
   "Ce que Pulse sait de toi": "O que o Pulse sabe de ti",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "As tuas regras, como «nada de compromissos antes das 10h». Escolhes o que o Pulse pode ler e podes apagar tudo. A Saúde está desativada no início.",
   "À côté de ton agenda": "Ao lado da tua agenda",
@@ -10255,7 +10277,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nenhuma das tuas categorias serve, o Pulse propõe uma com a Apple Intelligence. Ficas só com as que assinalares.",
   "Partager tes lieux": "Partilhar os teus locais",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Só são enviados nomes, moradas e um mapa. Nunca as tuas datas nem os teus compromissos.",
-  "Voir les 212 fonctions": "Ver as 212 funcionalidades"
+  "Voir les 213 fonctions": "Ver as 213 funcionalidades"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -11157,6 +11179,8 @@ window.PC_I18N = {
   "Conseil du jour": "Günün önerisi",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Yol için az zaman, aynı anda iki randevu: Pulse bunu takviminde söyler ve bir çözüm önerir. Günde yalnızca bir öneri.",
   "Un plan à valider": "Onayladığın bir plan",
+  "Parler à Pulse": "Pulse ile konuş",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Mikrofona dokun ve konuş: Pulse sesli yanıt verir ve gününü okur. Ana Ekran ve Kilit Ekranı için bir widget: tek dokunuş, Pulse seni dinler.",
   "Ce que Pulse sait de toi": "Pulse'un senin hakkında bildikleri",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "“10.00'dan önce randevu yok” gibi kuralların. Pulse'un neyi okuyabileceğini sen seçersin ve her şeyi silebilirsin. Sağlık başta kapalıdır.",
   "À côté de ton agenda": "Takviminin yanında",
@@ -11192,7 +11216,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kategorilerinden hiçbiri uymadığında Pulse, Apple Intelligence ile bir tane önerir. Yalnızca işaretlediklerin kalır.",
   "Partager tes lieux": "Yerlerini paylaş",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Yalnızca adlar, adresler ve bir harita gönderilir. Tarihlerin ve randevuların asla gönderilmez.",
-  "Voir les 212 fonctions": "212 özelliğin tümünü gör"
+  "Voir les 213 fonctions": "213 özelliğin tümünü gör"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -12094,6 +12118,8 @@ window.PC_I18N = {
   "Conseil du jour": "Συμβουλή της ημέρας",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Λίγος χρόνος για τη διαδρομή, δύο ραντεβού μαζί: το Pulse σου το λέει στο ημερολόγιο και προτείνει λύση. Μία συμβουλή την ημέρα.",
   "Un plan à valider": "Ένα σχέδιο που εγκρίνεις εσύ",
+  "Parler à Pulse": "Μίλα στο Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Πάτα το μικρόφωνο και μίλα: το Pulse απαντά φωναχτά και σου διαβάζει τη μέρα σου. Ένα widget για την οθόνη Αφετηρίας και την οθόνη κλειδώματος: ένα άγγιγμα και το Pulse σε ακούει.",
   "Ce que Pulse sait de toi": "Τι ξέρει το Pulse για σένα",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Οι κανόνες σου, όπως «όχι ραντεβού πριν τις 10». Εσύ διαλέγεις τι μπορεί να διαβάζει το Pulse και μπορείς να τα σβήσεις όλα. Η Υγεία είναι απενεργοποιημένη στην αρχή.",
   "À côté de ton agenda": "Δίπλα στο ημερολόγιό σου",
@@ -12129,7 +12155,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Όταν καμία κατηγορία σου δεν ταιριάζει, το Pulse προτείνει μία με το Apple Intelligence. Κρατάς μόνο όσες τσεκάρεις.",
   "Partager tes lieux": "Μοιράσου τα μέρη σου",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Στέλνονται μόνο ονόματα, διευθύνσεις και ένας χάρτης. Ποτέ οι ημερομηνίες ή τα ραντεβού σου.",
-  "Voir les 212 fonctions": "Δες και τις 212 λειτουργίες"
+  "Voir les 213 fonctions": "Δες και τις 213 λειτουργίες"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -13031,6 +13057,8 @@ window.PC_I18N = {
   "Conseil du jour": "Lời khuyên trong ngày",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Không đủ thời gian di chuyển, hai lịch hẹn cùng lúc: Pulse báo ngay trong lịch và đề xuất cách xử lý. Mỗi ngày chỉ một lời khuyên.",
   "Un plan à valider": "Kế hoạch do bạn duyệt",
+  "Parler à Pulse": "Nói chuyện với Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Chạm vào micrô và nói: Pulse trả lời thành tiếng và đọc lịch trong ngày cho bạn. Một widget cho Màn hình chính và Màn hình khóa: chạm một lần là Pulse lắng nghe.",
   "Ce que Pulse sait de toi": "Pulse biết gì về bạn",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Quy tắc của bạn, như “không có lịch hẹn trước 10 giờ”. Bạn chọn Pulse được đọc gì và có thể xóa tất cả. Sức khỏe ban đầu được tắt.",
   "À côté de ton agenda": "Ngay cạnh lịch của bạn",
@@ -13066,7 +13094,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Khi không danh mục nào phù hợp, Pulse đề xuất một danh mục nhờ Apple Intelligence. Bạn chỉ giữ những mục mình chọn.",
   "Partager tes lieux": "Chia sẻ địa điểm của bạn",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Chỉ gửi tên, địa chỉ và bản đồ. Không bao giờ gửi ngày giờ hay lịch hẹn của bạn.",
-  "Voir les 212 fonctions": "Xem tất cả 212 tính năng"
+  "Voir les 213 fonctions": "Xem tất cả 213 tính năng"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -13968,6 +13996,8 @@ window.PC_I18N = {
   "Conseil du jour": "Dagens råd",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "For kort transporttid, to aftaler på samme tid: Pulse siger det i din kalender og foreslår en løsning. Kun ét råd om dagen.",
   "Un plan à valider": "En plan, du godkender",
+  "Parler à Pulse": "Tal med Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tryk på mikrofonen, og tal: Pulse svarer højt og læser din dag op. En widget til hjemmeskærmen og låseskærmen: ét tryk, og Pulse lytter.",
   "Ce que Pulse sait de toi": "Hvad Pulse ved om dig",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Dine regler, som »ingen aftaler før kl. 10«. Du vælger, hvad Pulse må læse, og du kan slette det hele. Sundhed er slået fra til at begynde med.",
   "À côté de ton agenda": "Ved siden af din kalender",
@@ -14003,7 +14033,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Når ingen af dine kategorier passer, foreslår Pulse en med Apple Intelligence. Du beholder kun dem, du markerer.",
   "Partager tes lieux": "Del dine steder",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Kun navne, adresser og et kort sendes. Aldrig dine datoer eller aftaler.",
-  "Voir les 212 fonctions": "Se alle 212 funktioner"
+  "Voir les 213 fonctions": "Se alle 213 funktioner"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -14905,6 +14935,8 @@ window.PC_I18N = {
   "Conseil du jour": "Tip van de dag",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Te weinig reistijd, twee afspraken tegelijk: Pulse zegt het in je agenda en stelt een oplossing voor. Eén tip per dag.",
   "Un plan à valider": "Een plan dat jij goedkeurt",
+  "Parler à Pulse": "Praat met Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tik op de microfoon en praat: Pulse antwoordt hardop en leest je dag voor. Een widget voor het beginscherm en het toegangsscherm: één tik en Pulse luistert.",
   "Ce que Pulse sait de toi": "Wat Pulse over je weet",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Jouw regels, zoals “geen afspraken voor 10 uur”. Jij kiest wat Pulse mag lezen en je kunt alles wissen. Gezondheid staat eerst uit.",
   "À côté de ton agenda": "Naast je agenda",
@@ -14940,7 +14972,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Past geen van je categorieën, dan stelt Pulse er een voor met Apple Intelligence. Je houdt alleen wat je aanvinkt.",
   "Partager tes lieux": "Je plekken delen",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Alleen namen, adressen en een kaart worden verstuurd. Nooit je datums of afspraken.",
-  "Voir les 212 fonctions": "Bekijk alle 212 functies"
+  "Voir les 213 fonctions": "Bekijk alle 213 functies"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -15842,6 +15874,8 @@ window.PC_I18N = {
   "Conseil du jour": "Päivän vinkki",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Liian vähän matka-aikaa, kaksi tapaamista yhtä aikaa: Pulse kertoo siitä kalenterissa ja ehdottaa ratkaisua. Vain yksi vinkki päivässä.",
   "Un plan à valider": "Suunnitelma, jonka hyväksyt",
+  "Parler à Pulse": "Puhu Pulselle",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Napauta mikrofonia ja puhu: Pulse vastaa ääneen ja lukee päiväsi. Widgeti Koti-valikkoon ja lukitulle näytölle: yksi napautus, ja Pulse kuuntelee.",
   "Ce que Pulse sait de toi": "Mitä Pulse tietää sinusta",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Omat sääntösi, kuten ”ei tapaamisia ennen klo 10”. Sinä valitset, mitä Pulse saa lukea, ja voit poistaa kaiken. Terveys on aluksi pois päältä.",
   "À côté de ton agenda": "Kalenterisi vieressä",
@@ -15877,7 +15911,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kun mikään luokkasi ei sovi, Pulse ehdottaa uutta Apple Intelligencen avulla. Pidät vain ne, jotka merkitset.",
   "Partager tes lieux": "Jaa paikkasi",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Vain nimet, osoitteet ja kartta lähetetään. Ei koskaan päivämääriä tai tapaamisia.",
-  "Voir les 212 fonctions": "Katso kaikki 212 toimintoa"
+  "Voir les 213 fonctions": "Katso kaikki 213 toimintoa"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -16779,6 +16813,8 @@ window.PC_I18N = {
   "Conseil du jour": "הטיפ היומי",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "אין מספיק זמן לדרך, שתי פגישות באותה שעה: Pulse אומר לך ביומן ומציע פתרון. רק טיפ אחד ביום.",
   "Un plan à valider": "תוכנית באישורך",
+  "Parler à Pulse": "לדבר עם Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "נוגעים במיקרופון ומדברים: Pulse עונה בקול ומקריא את היום שלך. ווידג'ט למסך הבית ולמסך הנעול: נגיעה אחת ו-Pulse מקשיב.",
   "Ce que Pulse sait de toi": "מה Pulse יודע עליך",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "הכללים שלך, כמו \"בלי פגישות לפני 10:00\". הבחירה מה Pulse יכול לקרוא היא שלך, ואפשר למחוק הכול. בריאות כבויה בהתחלה.",
   "À côté de ton agenda": "ליד היומן שלך",
@@ -16814,7 +16850,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "כשאף קטגוריה לא מתאימה, Pulse מציע אחת חדשה בעזרת Apple Intelligence. נשארות רק אלה שסימנת.",
   "Partager tes lieux": "שיתוף המקומות שלך",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "נשלחים רק שמות, כתובות ומפה. לעולם לא התאריכים או הפגישות שלך.",
-  "Voir les 212 fonctions": "לכל 212 התכונות"
+  "Voir les 213 fonctions": "לכל 213 התכונות"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -17716,6 +17752,8 @@ window.PC_I18N = {
   "Conseil du jour": "दिन की सलाह",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "रास्ते के लिए कम समय, एक साथ दो अपॉइंटमेंट: Pulse आपको कैलेंडर में बताता है और हल सुझाता है। दिन में सिर्फ़ एक सलाह।",
   "Un plan à valider": "आपकी मंज़ूरी वाली योजना",
+  "Parler à Pulse": "Pulse से बात करें",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "माइक्रोफ़ोन पर टैप करें और बोलें: Pulse बोलकर जवाब देता है और आपका दिन पढ़कर सुनाता है। होम स्क्रीन और लॉक स्क्रीन के लिए एक विजेट: एक टैप, और Pulse सुनने लगता है।",
   "Ce que Pulse sait de toi": "Pulse आपके बारे में क्या जानता है",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "आपके नियम, जैसे “सुबह 10 बजे से पहले कोई अपॉइंटमेंट नहीं”। Pulse क्या पढ़ सकता है यह आप चुनते हैं, और सब कुछ मिटा सकते हैं। सेहत शुरू में बंद रहती है।",
   "À côté de ton agenda": "आपके कैलेंडर के साथ",
@@ -17751,7 +17789,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "जब आपकी कोई श्रेणी ठीक न बैठे, Pulse Apple Intelligence से एक सुझाता है। सिर्फ़ वही रहती हैं जिन्हें आप चुनते हैं।",
   "Partager tes lieux": "अपनी जगहें साझा करें",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "सिर्फ़ नाम, पते और एक नक्शा भेजे जाते हैं। आपकी तारीखें या अपॉइंटमेंट कभी नहीं।",
-  "Voir les 212 fonctions": "सभी 212 फ़ीचर देखें"
+  "Voir les 213 fonctions": "सभी 213 फ़ीचर देखें"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -18653,6 +18691,8 @@ window.PC_I18N = {
   "Conseil du jour": "A nap tanácsa",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Kevés idő az útra, két esemény egyszerre: a Pulse szól a naptárban, és megoldást javasol. Naponta csak egy tanács.",
   "Un plan à valider": "Egy terv, amit te hagysz jóvá",
+  "Parler à Pulse": "Beszélgetés a Pulse-szal",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Koppints a mikrofonra, és beszélj: a Pulse hangosan válaszol, és felolvassa a napodat. Widget a Főképernyőre és a Zárolási képernyőre: egy koppintás, és a Pulse figyel.",
   "Ce que Pulse sait de toi": "Amit a Pulse tud rólad",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "A szabályaid, például „10 előtt semmi”. Te döntöd el, mit olvashat a Pulse, és mindent törölhetsz. Az Egészség kezdetben ki van kapcsolva.",
   "À côté de ton agenda": "A naptárad mellett",
@@ -18688,7 +18728,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Ha egyik kategóriád sem illik, a Pulse az Apple Intelligence segítségével javasol egyet. Csak az marad meg, amit bejelölsz.",
   "Partager tes lieux": "A helyeid megosztása",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Csak neveket, címeket és egy térképet küldünk. A dátumaidat és a találkozóidat soha.",
-  "Voir les 212 fonctions": "Mind a 212 funkció megtekintése"
+  "Voir les 213 fonctions": "Mind a 213 funkció megtekintése"
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -19590,6 +19630,8 @@ window.PC_I18N = {
   "Conseil du jour": "Saran hari ini",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Waktu perjalanan kurang, dua janji temu bersamaan: Pulse memberi tahu di kalendermu dan mengusulkan solusi. Hanya satu saran per hari.",
   "Un plan à valider": "Rencana yang kamu setujui",
+  "Parler à Pulse": "Bicara dengan Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Ketuk mikrofon lalu bicara: Pulse menjawab dengan suara dan membacakan harimu. Widget untuk Layar Utama dan Layar Terkunci: satu ketukan, dan Pulse mendengarkan.",
   "Ce que Pulse sait de toi": "Yang Pulse tahu tentangmu",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Aturanmu, seperti “tidak ada janji temu sebelum pukul 10”. Kamu memilih apa yang boleh dibaca Pulse, dan bisa menghapus semuanya. Kesehatan awalnya dimatikan.",
   "À côté de ton agenda": "Di samping kalendermu",
@@ -19625,7 +19667,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Jika tidak ada kategorimu yang cocok, Pulse mengusulkan satu dengan Apple Intelligence. Hanya yang kamu centang yang disimpan.",
   "Partager tes lieux": "Bagikan tempatmu",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Hanya nama, alamat, dan peta yang dikirim. Tanggal dan janji temumu tidak pernah dikirim.",
-  "Voir les 212 fonctions": "Lihat semua 212 fitur"
+  "Voir les 213 fonctions": "Lihat semua 213 fitur"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -20527,6 +20569,8 @@ window.PC_I18N = {
   "Conseil du jour": "Nasihat hari ini",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Masa perjalanan tidak cukup, dua janji temu serentak: Pulse memberitahu anda dalam kalendar dan mencadangkan penyelesaian. Hanya satu nasihat sehari.",
   "Un plan à valider": "Pelan yang anda luluskan",
+  "Parler à Pulse": "Bercakap dengan Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Ketik mikrofon dan bercakap: Pulse menjawab dengan suara dan membacakan hari anda. Widget untuk Skrin Utama dan Skrin Kunci: satu ketikan, dan Pulse mendengar.",
   "Ce que Pulse sait de toi": "Apa yang Pulse tahu tentang anda",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Peraturan anda, seperti “tiada janji temu sebelum 10 pagi”. Anda memilih apa yang Pulse boleh baca, dan boleh memadam semuanya. Kesihatan dimatikan pada mulanya.",
   "À côté de ton agenda": "Di sebelah kalendar anda",
@@ -20562,7 +20606,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Apabila tiada kategori anda yang sesuai, Pulse mencadangkan satu dengan Apple Intelligence. Anda hanya menyimpan yang anda tandakan.",
   "Partager tes lieux": "Kongsi tempat anda",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Hanya nama, alamat dan peta dihantar. Tarikh dan janji temu anda tidak pernah dihantar.",
-  "Voir les 212 fonctions": "Lihat kesemua 212 fungsi"
+  "Voir les 213 fonctions": "Lihat kesemua 213 fungsi"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -21464,6 +21508,8 @@ window.PC_I18N = {
   "Conseil du jour": "Dagens råd",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "For kort reisetid, to avtaler samtidig: Pulse sier fra i kalenderen og foreslår en løsning. Bare ett råd om dagen.",
   "Un plan à valider": "En plan du godkjenner",
+  "Parler à Pulse": "Snakk med Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Trykk på mikrofonen og snakk: Pulse svarer høyt og leser opp dagen din. En widget for Hjem-skjermen og låseskjermen: ett trykk, og Pulse lytter.",
   "Ce que Pulse sait de toi": "Hva Pulse vet om deg",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Reglene dine, som «ingen avtaler før kl. 10». Du velger hva Pulse kan lese, og du kan slette alt. Helse er slått av til å begynne med.",
   "À côté de ton agenda": "Ved siden av kalenderen",
@@ -21499,7 +21545,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Når ingen av kategoriene dine passer, foreslår Pulse en med Apple Intelligence. Du beholder bare dem du krysser av.",
   "Partager tes lieux": "Del stedene dine",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Bare navn, adresser og et kart sendes. Aldri datoene eller avtalene dine.",
-  "Voir les 212 fonctions": "Se alle 212 funksjoner"
+  "Voir les 213 fonctions": "Se alle 213 funksjoner"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -22401,6 +22447,8 @@ window.PC_I18N = {
   "Conseil du jour": "Rada dnia",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Za mało czasu na dojazd, dwa spotkania naraz: Pulse mówi o tym w kalendarzu i proponuje rozwiązanie. Tylko jedna rada dziennie.",
   "Un plan à valider": "Plan, który zatwierdzasz",
+  "Parler à Pulse": "Porozmawiaj z Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Stuknij mikrofon i mów: Pulse odpowiada na głos i czyta ci twój dzień. Widżet na ekran początkowy i ekran blokady: jedno stuknięcie i Pulse słucha.",
   "Ce que Pulse sait de toi": "Co Pulse o tobie wie",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Twoje zasady, na przykład „żadnych spotkań przed 10:00”. Wybierasz, co Pulse może czytać, i możesz wszystko usunąć. Zdrowie jest na początku wyłączone.",
   "À côté de ton agenda": "Obok twojego kalendarza",
@@ -22436,7 +22484,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Gdy żadna z twoich kategorii nie pasuje, Pulse proponuje nową dzięki Apple Intelligence. Zostają tylko te, które zaznaczysz.",
   "Partager tes lieux": "Udostępnianie miejsc",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Wysyłane są tylko nazwy, adresy i mapa. Nigdy twoje daty ani spotkania.",
-  "Voir les 212 fonctions": "Zobacz wszystkie 212 funkcje"
+  "Voir les 213 fonctions": "Zobacz wszystkie 213 funkcje"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -23338,6 +23386,8 @@ window.PC_I18N = {
   "Conseil du jour": "Sfatul zilei",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Prea puțin timp pe drum, două programări în același timp: Pulse te anunță în agendă și propune o soluție. Un singur sfat pe zi.",
   "Un plan à valider": "Un plan pe care îl aprobi",
+  "Parler à Pulse": "Vorbește cu Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Atinge microfonul și vorbește: Pulse îți răspunde cu voce tare și îți citește ziua. Un widget pentru ecranul principal și ecranul de blocare: o atingere și Pulse te ascultă.",
   "Ce que Pulse sait de toi": "Ce știe Pulse despre tine",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Regulile tale, cum ar fi „fără programări înainte de ora 10”. Alegi ce poate citi Pulse și poți șterge tot. Sănătate este dezactivată la început.",
   "À côté de ton agenda": "Lângă agenda ta",
@@ -23373,7 +23423,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Când nicio categorie nu se potrivește, Pulse propune una cu Apple Intelligence. Păstrezi doar ce bifezi.",
   "Partager tes lieux": "Distribuie locurile tale",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Se trimit doar nume, adrese și o hartă. Niciodată datele sau programările tale.",
-  "Voir les 212 fonctions": "Vezi toate cele 212 de funcții"
+  "Voir les 213 fonctions": "Vezi toate cele 213 de funcții"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -24275,6 +24325,8 @@ window.PC_I18N = {
   "Conseil du jour": "Rada dňa",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Málo času na cestu, dve stretnutia naraz: Pulse ti to povie v kalendári a navrhne riešenie. Len jedna rada denne.",
   "Un plan à valider": "Plán, ktorý schváliš",
+  "Parler à Pulse": "Hovoriť s Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Ťukni na mikrofón a hovor: Pulse odpovie nahlas a prečíta ti tvoj deň. Widget na plochu aj zamknutú obrazovku: jedno ťuknutie a Pulse počúva.",
   "Ce que Pulse sait de toi": "Čo o tebe Pulse vie",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Tvoje pravidlá, napríklad „žiadne stretnutia pred 10:00“. Ty vyberáš, čo môže Pulse čítať, a môžeš všetko vymazať. Zdravie je na začiatku vypnuté.",
   "À côté de ton agenda": "Vedľa tvojho kalendára",
@@ -24310,7 +24362,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Keď sa žiadna z tvojich kategórií nehodí, Pulse navrhne novú pomocou Apple Intelligence. Ostanú ti len tie, ktoré zaškrtneš.",
   "Partager tes lieux": "Zdieľanie tvojich miest",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Odosielajú sa len názvy, adresy a mapa. Nikdy tvoje dátumy ani stretnutia.",
-  "Voir les 212 fonctions": "Pozrieť všetkých 212 funkcií"
+  "Voir les 213 fonctions": "Pozrieť všetkých 213 funkcií"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -25212,6 +25264,8 @@ window.PC_I18N = {
   "Conseil du jour": "Dagens råd",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "För kort restid, två bokningar samtidigt: Pulse säger till i kalendern och föreslår en lösning. Bara ett råd om dagen.",
   "Un plan à valider": "En plan du godkänner",
+  "Parler à Pulse": "Prata med Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Tryck på mikrofonen och prata: Pulse svarar högt och läser upp din dag. En widget för hemskärmen och låsskärmen: ett tryck och Pulse lyssnar.",
   "Ce que Pulse sait de toi": "Vad Pulse vet om dig",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Dina regler, som ”inga bokningar före kl. 10”. Du väljer vad Pulse får läsa och kan radera allt. Hälsa är avstängt från början.",
   "À côté de ton agenda": "Bredvid din kalender",
@@ -25247,7 +25301,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "När ingen av dina kategorier passar föreslår Pulse en med Apple Intelligence. Du behåller bara dem du markerar.",
   "Partager tes lieux": "Dela dina platser",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Bara namn, adresser och en karta skickas. Aldrig dina datum eller bokningar.",
-  "Voir les 212 fonctions": "Se alla 212 funktioner"
+  "Voir les 213 fonctions": "Se alla 213 funktioner"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -26149,6 +26203,8 @@ window.PC_I18N = {
   "Conseil du jour": "คำแนะนำประจำวัน",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "เวลาเดินทางไม่พอ หรือมีสองนัดพร้อมกัน Pulse จะบอกคุณในปฏิทินและเสนอทางแก้ เพียงวันละหนึ่งคำแนะนำ",
   "Un plan à valider": "แผนที่คุณเป็นคนอนุมัติ",
+  "Parler à Pulse": "คุยกับ Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "แตะไมโครโฟนแล้วพูด: Pulse ตอบเป็นเสียงและอ่านวันของคุณให้ฟัง วิดเจ็ตสำหรับหน้าจอโฮมและหน้าจอล็อก: แตะครั้งเดียว Pulse ก็ฟังคุณ",
   "Ce que Pulse sait de toi": "สิ่งที่ Pulse รู้เกี่ยวกับคุณ",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "กฎของคุณ เช่น “ไม่มีนัดก่อน 10:00 น.” คุณเลือกได้ว่า Pulse อ่านอะไรได้บ้าง และลบทั้งหมดได้ สุขภาพจะปิดอยู่ในตอนแรก",
   "À côté de ton agenda": "ข้างปฏิทินของคุณ",
@@ -26184,7 +26240,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "เมื่อไม่มีหมวดหมู่ไหนเหมาะ Pulse จะเสนอหมวดหมู่ใหม่ด้วย Apple Intelligence คุณเก็บเฉพาะที่เลือกไว้",
   "Partager tes lieux": "แชร์สถานที่ของคุณ",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "ส่งเฉพาะชื่อ ที่อยู่ และแผนที่เท่านั้น ไม่ส่งวันที่หรือนัดหมายของคุณ",
-  "Voir les 212 fonctions": "ดูฟังก์ชันทั้ง 212 รายการ"
+  "Voir les 213 fonctions": "ดูฟังก์ชันทั้ง 213 รายการ"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -27086,6 +27142,8 @@ window.PC_I18N = {
   "Conseil du jour": "Порада дня",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Замало часу на дорогу, дві зустрічі водночас: Pulse скаже про це в календарі й запропонує рішення. Лише одна порада на день.",
   "Un plan à valider": "План, який затверджуєш ти",
+  "Parler à Pulse": "Поговорити з Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Торкнися мікрофона й говори: Pulse відповідає вголос і читає твій день. Віджет для початкового й замкненого екрана: один дотик, і Pulse слухає.",
   "Ce que Pulse sait de toi": "Що Pulse знає про тебе",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Твої правила, наприклад «жодних зустрічей до 10:00». Ти обираєш, що Pulse може читати, і можеш усе стерти. Здоров'я спочатку вимкнено.",
   "À côté de ton agenda": "Поруч із календарем",
@@ -27121,7 +27179,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Якщо жодна категорія не підходить, Pulse запропонує нову за допомогою Apple Intelligence. Залишаться лише ті, які ти позначиш.",
   "Partager tes lieux": "Поділитися місцями",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Надсилаються лише назви, адреси та карта. Ніколи твої дати чи зустрічі.",
-  "Voir les 212 fonctions": "Переглянути всі 212 функції"
+  "Voir les 213 fonctions": "Переглянути всі 213 функції"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -28023,6 +28081,8 @@ window.PC_I18N = {
   "Conseil du jour": "每日建議",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "路程時間不夠，或兩個行程撞在一起：Pulse 會在行事曆裡提醒你，並提出解決辦法。每天只有一則建議。",
   "Un plan à valider": "由你核准的計畫",
+  "Parler à Pulse": "和 Pulse 對話",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "點一下麥克風說話：Pulse 會出聲回答，並為你唸出當天的行程。適用於主畫面和鎖定畫面的小工具：點一下，Pulse 就開始聆聽。",
   "Ce que Pulse sait de toi": "Pulse 對你的了解",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "你的規則，例如「10 點前不排行程」。Pulse 能讀取什麼由你決定，也可以全部清除。健康一開始是關閉的。",
   "À côté de ton agenda": "就在行事曆旁邊",
@@ -28058,7 +28118,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "當沒有合適的類別時，Pulse 會透過 Apple Intelligence 建議一個。只保留你勾選的。",
   "Partager tes lieux": "分享你的地點",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "只會傳送名稱、地址和地圖，絕不會傳送你的日期或行程。",
-  "Voir les 212 fonctions": "查看全部 212 項功能"
+  "Voir les 213 fonctions": "查看全部 213 項功能"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -28960,6 +29020,8 @@ window.PC_I18N = {
   "Conseil du jour": "Consell del dia",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Un trajecte massa just, dues cites alhora: Pulse t'avisa a l'agenda i proposa una solució. Un sol consell al dia.",
   "Un plan à valider": "Un pla que aproves tu",
+  "Parler à Pulse": "Parlar amb Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Toca el micròfon i parla: Pulse et respon en veu alta i et llegeix el dia. Un giny per a la pantalla d'inici i la pantalla bloquejada: un toc i Pulse t'escolta.",
   "Ce que Pulse sait de toi": "El que Pulse sap de tu",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Les teves regles, com «cap cita abans de les 10». Tries què pot llegir Pulse i ho pots esborrar tot. Salut està desactivat al principi.",
   "À côté de ton agenda": "Al costat de la teva agenda",
@@ -28995,7 +29057,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quan cap de les teves categories no encaixa, Pulse te'n proposa una amb Apple Intelligence. Només et quedes les que marques.",
   "Partager tes lieux": "Compartir els teus llocs",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Només s’envien noms, adreces i un mapa. Mai les teves dates ni les teves cites.",
-  "Voir les 212 fonctions": "Veure les 212 funcions"
+  "Voir les 213 fonctions": "Veure les 213 funcions"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -29897,6 +29959,8 @@ window.PC_I18N = {
   "Conseil du jour": "Savjet dana",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Premalo vremena za put, dva termina istodobno: Pulse ti to kaže u kalendaru i predloži rješenje. Samo jedan savjet dnevno.",
   "Un plan à valider": "Plan koji ti odobravaš",
+  "Parler à Pulse": "Razgovaraj s Pulseom",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Dodirni mikrofon i govori: Pulse odgovara naglas i čita ti tvoj dan. Widget za početni i zaključani zaslon: jedan dodir i Pulse sluša.",
   "Ce que Pulse sait de toi": "Što Pulse zna o tebi",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Tvoja pravila, poput „nema termina prije 10 h“. Ti biraš što Pulse smije čitati i možeš sve izbrisati. Zdravlje je na početku isključeno.",
   "À côté de ton agenda": "Uz tvoj kalendar",
@@ -29932,7 +29996,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kad nijedna tvoja kategorija ne odgovara, Pulse predloži novu uz Apple Intelligence. Ostaju samo one koje označiš.",
   "Partager tes lieux": "Dijeljenje tvojih mjesta",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Šalju se samo nazivi, adrese i karta. Nikad tvoji datumi ni termini.",
-  "Voir les 212 fonctions": "Pogledaj sve 212 funkcije"
+  "Voir les 213 fonctions": "Pogledaj sve 213 funkcije"
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -30834,6 +30898,8 @@ window.PC_I18N = {
   "Conseil du jour": "Rada dne",
   "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour.": "Málo času na cestu, dvě schůzky najednou: Pulse ti to řekne v kalendáři a navrhne řešení. Jen jedna rada denně.",
   "Un plan à valider": "Plán, který schválíš",
+  "Parler à Pulse": "Mluvit s Pulse",
+  "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute.": "Klepni na mikrofon a mluv: Pulse odpoví nahlas a přečte ti tvůj den. Widget na plochu i zamčenou obrazovku: jedno klepnutí a Pulse poslouchá.",
   "Ce que Pulse sait de toi": "Co o tobě Pulse ví",
   "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ.": "Tvá pravidla, třeba „žádné schůzky před 10:00“. Ty vybíráš, co může Pulse číst, a můžeš vše smazat. Zdraví je na začátku vypnuté.",
   "À côté de ton agenda": "Vedle tvého kalendáře",
@@ -30869,6 +30935,6 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Když se žádná z tvých kategorií nehodí, Pulse navrhne novou pomocí Apple Intelligence. Zůstanou ti jen ty, které zaškrtneš.",
   "Partager tes lieux": "Sdílení tvých míst",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Odesílají se jen názvy, adresy a mapa. Nikdy tvá data ani schůzky.",
-  "Voir les 212 fonctions": "Zobrazit všech 212 funkcí"
+  "Voir les 213 fonctions": "Zobrazit všech 213 funkcí"
  }
 };

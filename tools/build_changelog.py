@@ -12,6 +12,7 @@ V = [
   t="Un assistant qui connaît ton agenda.", img="assistant", items=[
   ("Conseil du jour", "", "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour."),
   ("Un plan à valider", "", "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord."),
+  ("Parler à Pulse", "", "Touche le micro et parle : Pulse te répond à voix haute et te lit ta journée. Un widget pour l'écran d'accueil et l'écran verrouillé : un geste, et Pulse t'écoute."),
   ("Ce que Pulse sait de toi", "", "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ."),
   ("À côté de ton agenda", "iPad · Mac", "Sur grand écran, l'assistant s'ouvre dans une colonne à droite."),
   ("Ta semaine qui arrive", PRO, "Ta plus grosse journée à venir, et ce que tu peux déplacer pour l'alléger. Seulement ce qui ne dépend que de toi."),
