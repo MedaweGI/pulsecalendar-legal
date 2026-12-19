@@ -81,6 +81,13 @@ const SCROLLY_STEPS = [
 // === GALERIE — features secondaires (vraies captures laiton) ===
 const GALLERY_FEATURES = [
   {
+    eyebrow: "Ask Pulse",
+    title: "Un assistant qui connaît ton agenda.",
+    desc: "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord.",
+    note: "Il faut un appareil compatible avec Apple Intelligence.",
+    img: '/assets/screens/assistant.jpg?v=15'
+  },
+  {
     eyebrow: 'Lieux',
     title: 'Tes lieux sur une carte.',
     desc: 'Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.',
@@ -211,6 +218,7 @@ function FeatureGallery() {
               <div className="gallery-eyebrow">{feat.eyebrow}</div>
               <h4>{feat.title}</h4>
               <p>{feat.desc}</p>
+              {feat.note && <p className="gallery-note">{feat.note}</p>}
             </div>
           </div>
         ))}

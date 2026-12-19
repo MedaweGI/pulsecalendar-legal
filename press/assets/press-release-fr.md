@@ -1,16 +1,16 @@
 # Communiqué de presse
 
-## Pulse Calendar 2.4.0 : tes rendez-vous, sans rien oublier
+## Pulse Calendar 2.4.1 : tes rendez-vous, sans rien oublier
 
-**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.4.0 sort en décembre 2026 sur l'App Store.
+**Paris, décembre 2026.** Pulse Calendar, l'agenda pour iPhone, iPad, Mac et Apple Watch, est désormais pensé pour tes rendez-vous. Partage une confirmation de réservation et elle devient un événement, avec la date, le lieu et ce qu'il faut apporter. La version 2.4.1 sort en décembre 2026 sur l'App Store.
 
 La veille, Pulse te prépare : la liste des documents à prendre et ta note de la dernière fois, directement sur le rendez-vous. Le jour même, il te dit quand partir, en voiture, à pied ou en transports, avec une activité en direct sur l'écran verrouillé (Pulse Pro). Ensuite, il repère ce qui revient, comme le dentiste ou la révision de la voiture, et te rappelle de reprendre le suivant.
 
-La version 2.4.0 apporte Lieux, compris dans Pulse Pro. Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Choisis une catégorie, comme les restaurants ou la santé, et la carte suit. Dans Analyse, plus un rond est gros, plus tu y vas : touche-le pour en savoir plus. Le même endroit écrit de deux façons ne compte qu'une fois, et une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas. Le filtre À la télé montre les circuits et les stades de ce que tu regardes.
+La version 2.4.1 apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute, et demande un appareil et une langue pris en charge par Apple Intelligence.
 
-Pulse te dit aussi avec qui tu étais, quand et où, d'après tes invités et des titres comme « Déjeuner avec Emma ». Deux nouveaux widgets montrent tes moments libres : l'un cette semaine, l'autre les cinq prochaines. Dans l'Année, tes congés et les jours fériés se voient sans ouvrir un seul mois. Pour un rendez-vous loin de chez toi, l'onglet Avion estime la durée du vol. La recherche trouve malgré les majuscules, les accents et les petites fautes, et tu peux renommer, reclasser ou supprimer plusieurs rendez-vous d'un coup. Les notes se rangent en sous-dossiers. Sur iPad et Mac, passe la souris ou l'Apple Pencil sur un rendez-vous : sa fiche s'affiche à côté.
+Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, et un globe avec tes pays et tes vols. Deux nouveaux widgets montrent tes lieux et ton prochain voyage. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.
 
-La 2.4.0 s'ajoute à la 2.3.18, qui a apporté Sport, un module avec 39 sports et des séances guidées, et un Mois où le jour choisi s'affiche comme une page de calendrier. Sur Mac, la 2.4.0 comprend toutes les nouveautés de la 2.3.18.
+Elle s'ajoute à la 2.4.0, qui a apporté Lieux, les adresses de tes rendez-vous passés sur une carte.
 
 ### Ce que fait Pulse
 - Transforme une confirmation de réservation ou une capture d'écran en rendez-vous, avec ce qu'il faut apporter.

@@ -466,8 +466,8 @@
 
   /* GALLERY (App Store style) */
   .gallery-wrap { max-width: 1400px; margin: 0 auto; padding: 0 32px 40px; }
-  .gallery-track { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; align-items: start; }
-  .gallery-card { display: flex; flex-direction: column; transition: transform 0.4s ease; align-items: center; }
+  .gallery-track { --n: 5; --g: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--g); align-items: flex-start; }
+  .gallery-card { flex: 0 0 calc((100% - (var(--n) - 1) * var(--g)) / var(--n) - .1px); min-width: 0; display: flex; flex-direction: column; transition: transform 0.4s ease; align-items: center; }
   .gallery-card:hover { transform: translateY(-6px); }
   /* Phone is 340x736; scale to 0.55 → 187x405 displayed */
   .gallery-phone-wrap {
@@ -487,9 +487,10 @@
   .gallery-eyebrow { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--violet-300); margin-bottom: 10px; }
   .gallery-meta h4 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 8px; }
   .gallery-meta p { font-size: 13.5px; color: var(--text-2); line-height: 1.5; }
-  @media (max-width: 1100px) { .gallery-track { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+  .gallery-meta .gallery-note { font-size: 12px; margin-top: 8px; }
+  @media (max-width: 1100px) { .gallery-track { --n: 3; --g: 40px; } }
   @media (max-width: 760px) {
-    .gallery-track { grid-template-columns: 1fr; gap: 50px; }
+    .gallery-track { --n: 1; --g: 50px; }
     .gallery-phone-wrap { width: 238px; height: 515px; }
     .gallery-phone-wrap > .iphone { transform: translateX(-50%) scale(0.7); }
   }
