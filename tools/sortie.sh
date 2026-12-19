@@ -6,7 +6,8 @@ set -e
 cd "$(dirname "$0")/.."
 [ $# -eq 2 ] || { echo "usage : sh tools/sortie.sh <version> <AAAA-MM-JJ>"; exit 1; }
 git fetch -q origin main
-git checkout origin/main -- changelog features index.html llms.txt press privacy privacy.html tools/build_changelog.py \
+git checkout origin/main -- changelog features compare index.html llms.txt press privacy privacy.html tools/build_changelog.py \
   shared/home.css src/PhoneFrame.js src/PhoneFrame.jsx shared/i18n.js shared/i18n-boot.js shared/i18n-data.js shared/i18n
 python3 tools/titre_fonctions.py
+python3 tools/comparatif.py
 python3 tools/prochaine.py "$1" "$2"
