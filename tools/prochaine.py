@@ -40,10 +40,10 @@ PRO, DESK, WATCH = "pro", "iPad · Mac", "Apple Watch"
 I = [(1, 2, "", "ia", 1), (3, 4, "", "ia", 1), ("assistant.memory.title", 5, "", "ia", 1), (6, 7, DESK, "appareils", 1),
      ("insights.ahead.title", 8, PRO, "analyses", 1), ("insights.yearAgo.title", 9, "", "analyses", 1),
      ("places.wish", 10, PRO, "lieux", 1), ("places.day", 11, PRO, "lieux", 1), ("wishlist.title", "wishlist.intro", PRO, "lieux", 1),
-     ("places.globe", 12, PRO, "lieux", 1), ("places.film", 13, PRO, "lieux", 1), ("=Voyages", 14, PRO, "lieux", 1),
+     ("places.globe", 12, PRO, "lieux", 1), ("=Voyages", 14, PRO, "lieux", 1),
      ("wg.places.name", "wg.places.desc", PRO, "widgets", 1), ("wg.trip.name", "wg.trip.desc", PRO, "widgets", 1),
      (16, 17, "", "rendez-vous", 1), ("tv.channel", 19, "", "agenda", 1), ("travel.flight.route", 20, "", "rendez-vous", 1),
-     (22, 23, "", "rendez-vous", 1), ("w.watch.week.title", 21, WATCH, "appareils", 1),
+     (22, 23, "", "rendez-vous", 0), ("w.watch.week.title", 21, WATCH, "appareils", 1),
      ("places.org.new", 18, PRO, "lieux", 0), (15, "places.share.hint", PRO, "lieux", 0)]
 def val(x, l):
     if isinstance(x, int): return FR[x] if l == "fr" else T[l][x]

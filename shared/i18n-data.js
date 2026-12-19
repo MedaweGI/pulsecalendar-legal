@@ -895,8 +895,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "A list of places to see with someone. You both add and give hearts, Pulse finds when you’re both free.",
   "Mon globe": "My globe",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "The countries of your events fill with color, and your flights appear as dotted lines.",
-  "Mon année en film": "My year on film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Your places of the year in a short video, to keep or share. Health places are never in it.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Your stays are grouped by destination, and your flight paths appear on the map. Pick a year to see only that one.",
   "Ma carte": "My map",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "The places you go, on a real map. You choose the period and the category.",
@@ -916,7 +914,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "When none of your categories fits, Pulse suggests one with Apple Intelligence. You keep only the ones you check.",
   "Partager tes lieux": "Share your places",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Only names, addresses and a map are sent. Never your dates or appointments.",
-  "Voir les 213 fonctions": "See all 213 features"
+  "Voir les 212 fonctions": "See all 212 features"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1813,8 +1811,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Eine Liste mit Orten, die ihr zusammen sehen wollt. Beide fügen hinzu und geben Herzen, Pulse findet, wann ihr beide frei seid.",
   "Mon globe": "Mein Globus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Die Länder deiner Termine werden farbig, deine Flüge erscheinen als gepunktete Linien.",
-  "Mon année en film": "Mein Jahr im Film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Deine Orte des Jahres in einem kurzen Video, zum Behalten oder Teilen. Gesundheitsorte sind nie dabei.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Deine Aufenthalte werden nach Reiseziel gruppiert, und deine Flugstrecken erscheinen auf der Karte. Wähle ein Jahr, um nur dieses zu sehen.",
   "Ma carte": "Meine Karte",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Die Orte, die du besuchst, auf einer echten Karte. Du wählst Zeitraum und Kategorie.",
@@ -1834,7 +1830,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Wenn keine deiner Kategorien passt, schlägt Pulse mit Apple Intelligence eine vor. Du behältst nur, was du ankreuzt.",
   "Partager tes lieux": "Deine Orte teilen",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Es werden nur Namen, Adressen und eine Karte gesendet. Nie deine Daten oder Termine.",
-  "Voir les 213 fonctions": "Alle 213 Funktionen ansehen"
+  "Voir les 212 fonctions": "Alle 212 Funktionen ansehen"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2730,8 +2726,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Una lista de lugares por ver con alguien. Cada uno añade y pone corazones, Pulse encuentra cuándo estáis libres.",
   "Mon globe": "Mi globo",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Los países de tus citas se colorean y tus vuelos se dibujan con una línea de puntos.",
-  "Mon année en film": "Mi año en película",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tus lugares del año en un vídeo corto, para guardar o compartir. Los lugares de salud nunca aparecen.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Tus estancias se agrupan por destino y el recorrido de tus vuelos aparece en el mapa. Elige un año para ver solo ese.",
   "Ma carte": "Mi mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Los lugares a los que vas, en un mapa real. Tú eliges el periodo y la categoría.",
@@ -2751,7 +2745,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Cuando ninguna de tus categorías encaja, Pulse te propone una con Apple Intelligence. Solo te quedas con las que marcas.",
   "Partager tes lieux": "Compartir tus lugares",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Solo se envían nombres, direcciones y un mapa. Nunca tus fechas ni tus citas.",
-  "Voir les 213 fonctions": "Ver las 213 funciones"
+  "Voir les 212 fonctions": "Ver las 212 funciones"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -3656,8 +3650,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "誰かと一緒に行きたい場所のリストです。ふたりで追加してハートを付けると、Pulseがふたりとも空いている日時を見つけます。",
   "Mon globe": "私の地球儀",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "予定のあった国に色がつき、フライトは点線で表示されます。",
-  "Mon année en film": "私の一年ムービー",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "一年の場所を短い動画に。保存も共有もできます。医療関係の場所は決して入りません。",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "滞在は目的地ごとにまとまり、フライトの経路が地図に表示されます。年を選ぶと、その年だけを見られます。",
   "Ma carte": "マイマップ",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "訪れた場所を本物の地図に表示します。期間とカテゴリを選べます。",
@@ -3677,7 +3669,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "合うカテゴリがないとき、PulseがApple Intelligenceで新しいカテゴリを提案します。残るのは選んだものだけです。",
   "Partager tes lieux": "場所を共有",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "送られるのは名前、住所、地図だけです。日付や予定は送られません。",
-  "Voir les 213 fonctions": "213の機能をすべて見る"
+  "Voir les 212 fonctions": "212の機能をすべて見る"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -4589,8 +4581,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "누군가와 함께 가고 싶은 곳의 목록이에요. 둘 다 추가하고 하트를 누르면 Pulse가 둘 다 비는 시간을 찾아요.",
   "Mon globe": "나의 지구본",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "일정이 있던 나라에 색이 칠해지고, 비행은 점선으로 표시됩니다.",
-  "Mon année en film": "나의 한 해 영상",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "한 해 동안 간 곳을 짧은 영상으로. 간직하거나 공유하세요. 의료 관련 장소는 절대 들어가지 않습니다.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "여행은 목적지별로 묶이고 비행 경로가 지도에 나타납니다. 연도를 고르면 그해만 볼 수 있습니다.",
   "Ma carte": "내 지도",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "다녀온 장소를 실제 지도에서 봅니다. 기간과 카테고리를 고를 수 있습니다.",
@@ -4610,7 +4600,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "맞는 카테고리가 없으면 Pulse가 Apple Intelligence로 하나를 제안합니다. 직접 선택한 것만 남습니다.",
   "Partager tes lieux": "내 장소 공유",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "이름, 주소, 지도만 전송됩니다. 날짜나 일정은 전송되지 않습니다.",
-  "Voir les 213 fonctions": "213가지 기능 모두 보기"
+  "Voir les 212 fonctions": "212가지 기능 모두 보기"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -5517,8 +5507,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "قائمة أماكن تريد زيارتها مع شخص آخر. كلاكما يضيف ويضع قلوبًا، ويجد Pulse متى تكونان متفرغين.",
   "Mon globe": "كرتي الأرضية",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "تتلوّن بلدان مواعيدك، وتظهر رحلاتك الجوية بخطوط منقّطة.",
-  "Mon année en film": "سنتي في فيلم",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "أماكن سنتك في فيديو قصير، للاحتفاظ به أو مشاركته. الأماكن الصحية لا تظهر فيه أبدًا.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "تُجمع رحلاتك حسب الوجهة، ويظهر مسار طيرانك على الخريطة. اختر سنة لترى تلك السنة فقط.",
   "Ma carte": "خريطتي",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "الأماكن التي تزورها على خريطة حقيقية. أنت تختار الفترة والفئة.",
@@ -5538,7 +5526,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "عندما لا تناسب أي من فئاتك، يقترح Pulse فئة جديدة بفضل Apple Intelligence. لا يبقى إلا ما تحدده أنت.",
   "Partager tes lieux": "مشاركة أماكنك",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "تُرسل الأسماء والعناوين والخريطة فقط، ولا تُرسل تواريخك أو مواعيدك أبدًا.",
-  "Voir les 213 fonctions": "عرض الميزات الـ 213"
+  "Voir les 212 fonctions": "عرض الميزات الـ 212"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -6442,8 +6430,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Список мест, которые хочется увидеть вдвоём. Оба добавляете и ставите сердечки, а Pulse находит, когда вы свободны.",
   "Mon globe": "Мой глобус",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Страны твоих встреч окрашиваются, а перелёты показаны пунктиром.",
-  "Mon année en film": "Мой год в фильме",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Твои места за год в коротком видео: сохранить или поделиться. Медицинских мест в нём никогда нет.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Поездки собираются по направлениям, а маршруты перелётов видны на карте. Выбери год, чтобы видеть только его.",
   "Ma carte": "Моя карта",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Места, где ты бываешь, на настоящей карте. Период и категорию выбираешь ты.",
@@ -6463,7 +6449,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Если ни одна категория не подходит, Pulse предложит новую с помощью Apple Intelligence. Останутся только те, что ты отметишь.",
   "Partager tes lieux": "Поделиться местами",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Отправляются только названия, адреса и карта. Никогда твои даты и встречи.",
-  "Voir les 213 fonctions": "Смотреть все 213 функции"
+  "Voir les 212 fonctions": "Смотреть все 212 функции"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -7375,8 +7361,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "和另一个人一起想去的地点清单。两人都可以添加和点红心，Pulse 会找出你们都有空的时间。",
   "Mon globe": "我的地球仪",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "你有日程的国家会着色，航班以虚线显示。",
-  "Mon année en film": "我的一年影片",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "把这一年去过的地方做成短片，可以保存或分享。医疗场所绝不会出现。",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "行程按目的地归类，航线显示在地图上。选择一个年份，就只看那一年。",
   "Ma carte": "我的地图",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "把你去过的地方放在真实的地图上。时间范围和类别由你选择。",
@@ -7396,7 +7380,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "当没有合适的分类时，Pulse 会通过 Apple 智能推荐一个。只保留你勾选的。",
   "Partager tes lieux": "分享你的地点",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "只会发送名称、地址和地图，绝不会发送你的日期或日程。",
-  "Voir les 213 fonctions": "查看全部 213 项功能"
+  "Voir les 212 fonctions": "查看全部 212 项功能"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -8351,8 +8335,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Una lista di luoghi da vedere con qualcuno. Ognuno aggiunge e mette un cuore, Pulse trova quando siete liberi.",
   "Mon globe": "Il mio globo",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "I paesi dei tuoi appuntamenti si colorano e i tuoi voli appaiono come linee punteggiate.",
-  "Mon année en film": "Il mio anno in un film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "I tuoi luoghi dell'anno in un breve video, da tenere o condividere. I luoghi di salute non ci sono mai.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "I tuoi soggiorni si raggruppano per destinazione e le rotte dei tuoi voli appaiono sulla mappa. Scegli un anno per vedere solo quello.",
   "Ma carte": "La mia mappa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "I luoghi in cui vai, su una vera mappa. Scegli tu il periodo e la categoria.",
@@ -8372,7 +8354,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nessuna delle tue categorie va bene, Pulse ne propone una con Apple Intelligence. Tieni solo quelle che selezioni.",
   "Partager tes lieux": "Condividere i tuoi luoghi",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Vengono inviati solo nomi, indirizzi e una mappa. Mai le tue date o i tuoi appuntamenti.",
-  "Voir les 213 fonctions": "Vedi tutte le 213 funzioni"
+  "Voir les 212 fonctions": "Vedi tutte le 212 funzioni"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -9287,8 +9269,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Uma lista de lugares para conhecer com alguém. Cada um adiciona e dá corações, o Pulse encontra quando vocês estão livres.",
   "Mon globe": "Meu globo",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Os países dos seus compromissos ganham cor, e seus voos aparecem em linhas pontilhadas.",
-  "Mon année en film": "Meu ano em filme",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Seus lugares do ano em um vídeo curto, para guardar ou compartilhar. Lugares de saúde nunca aparecem.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Suas estadias são agrupadas por destino, e o trajeto dos seus voos aparece no mapa. Escolha um ano para ver só ele.",
   "Ma carte": "Meu mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Os lugares aonde você vai, em um mapa de verdade. Você escolhe o período e a categoria.",
@@ -9308,7 +9288,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nenhuma das suas categorias serve, o Pulse sugere uma com a Apple Intelligence. Você fica só com as que marcar.",
   "Partager tes lieux": "Compartilhar seus lugares",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Só são enviados nomes, endereços e um mapa. Nunca suas datas nem seus compromissos.",
-  "Voir les 213 fonctions": "Ver os 213 recursos"
+  "Voir les 212 fonctions": "Ver os 212 recursos"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -10223,8 +10203,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Uma lista de locais a ver com alguém. Cada um adiciona e dá corações, o Pulse encontra quando estão livres.",
   "Mon globe": "O meu globo",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Os países dos teus compromissos ganham cor, e os teus voos aparecem a tracejado.",
-  "Mon année en film": "O meu ano em filme",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Os teus locais do ano num vídeo curto, para guardar ou partilhar. Os locais de saúde nunca aparecem.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "As tuas estadias são agrupadas por destino, e o trajeto dos teus voos aparece no mapa. Escolhe um ano para veres só esse.",
   "Ma carte": "O meu mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Os locais onde vais, num mapa a sério. Tu escolhes o período e a categoria.",
@@ -10244,7 +10222,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quando nenhuma das tuas categorias serve, o Pulse propõe uma com a Apple Intelligence. Ficas só com as que assinalares.",
   "Partager tes lieux": "Partilhar os teus locais",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Só são enviados nomes, moradas e um mapa. Nunca as tuas datas nem os teus compromissos.",
-  "Voir les 213 fonctions": "Ver as 213 funcionalidades"
+  "Voir les 212 fonctions": "Ver as 212 funcionalidades"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -11159,8 +11137,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Biriyle görmek istediğin yerlerin listesi. İkiniz de ekleyip kalp verirsiniz, Pulse ikinizin de boş olduğu zamanı bulur.",
   "Mon globe": "Kürem",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Randevularının ülkeleri renklenir, uçuşların noktalı çizgiyle görünür.",
-  "Mon année en film": "Yılım film oldu",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Yılın yerleri kısa bir videoda, saklamak ya da paylaşmak için. Sağlık yerleri asla içinde olmaz.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Seyahatlerin gidilen yere göre gruplanır, uçuş rotaların haritada görünür. Yalnızca bir yılı görmek için onu seç.",
   "Ma carte": "Haritam",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Gittiğin yerler gerçek bir haritada. Dönemi ve kategoriyi sen seçersin.",
@@ -11180,7 +11156,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kategorilerinden hiçbiri uymadığında Pulse, Apple Intelligence ile bir tane önerir. Yalnızca işaretlediklerin kalır.",
   "Partager tes lieux": "Yerlerini paylaş",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Yalnızca adlar, adresler ve bir harita gönderilir. Tarihlerin ve randevuların asla gönderilmez.",
-  "Voir les 213 fonctions": "213 özelliğin tümünü gör"
+  "Voir les 212 fonctions": "212 özelliğin tümünü gör"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -12095,8 +12071,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Μια λίστα με μέρη που θέλετε να δείτε μαζί. Προσθέτετε και βάζετε καρδιές και οι δύο, και το Pulse βρίσκει πότε είστε ελεύθεροι.",
   "Mon globe": "Η υδρόγειός μου",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Οι χώρες των ραντεβού σου χρωματίζονται και οι πτήσεις σου φαίνονται με διακεκομμένη γραμμή.",
-  "Mon année en film": "Η χρονιά μου σε ταινία",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Τα μέρη της χρονιάς σου σε ένα σύντομο βίντεο, για να το κρατήσεις ή να το μοιραστείς. Τα μέρη υγείας δεν υπάρχουν ποτέ σε αυτό.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Τα ταξίδια σου ομαδοποιούνται ανά προορισμό και οι διαδρομές των πτήσεων φαίνονται στον χάρτη. Διάλεξε μια χρονιά για να δεις μόνο αυτήν.",
   "Ma carte": "Ο χάρτης μου",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Τα μέρη όπου πηγαίνεις, σε αληθινό χάρτη. Εσύ επιλέγεις περίοδο και κατηγορία.",
@@ -12116,7 +12090,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Όταν καμία κατηγορία σου δεν ταιριάζει, το Pulse προτείνει μία με το Apple Intelligence. Κρατάς μόνο όσες τσεκάρεις.",
   "Partager tes lieux": "Μοιράσου τα μέρη σου",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Στέλνονται μόνο ονόματα, διευθύνσεις και ένας χάρτης. Ποτέ οι ημερομηνίες ή τα ραντεβού σου.",
-  "Voir les 213 fonctions": "Δες και τις 213 λειτουργίες"
+  "Voir les 212 fonctions": "Δες και τις 212 λειτουργίες"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -13031,8 +13005,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Danh sách những nơi muốn đến cùng ai đó. Cả hai cùng thêm và thả tim, Pulse tìm lúc hai người cùng rảnh.",
   "Mon globe": "Quả địa cầu của tôi",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Các quốc gia trong lịch hẹn được tô màu, còn các chuyến bay hiện bằng đường chấm.",
-  "Mon année en film": "Một năm của tôi thành phim",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Những nơi bạn đến trong năm trong một video ngắn, để giữ lại hoặc chia sẻ. Địa điểm y tế không bao giờ xuất hiện.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Các chuyến đi được nhóm theo điểm đến, và đường bay hiện trên bản đồ. Chọn một năm để chỉ xem năm đó.",
   "Ma carte": "Bản đồ của tôi",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Những nơi bạn đến, trên bản đồ thật. Bạn chọn khoảng thời gian và danh mục.",
@@ -13052,7 +13024,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Khi không danh mục nào phù hợp, Pulse đề xuất một danh mục nhờ Apple Intelligence. Bạn chỉ giữ những mục mình chọn.",
   "Partager tes lieux": "Chia sẻ địa điểm của bạn",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Chỉ gửi tên, địa chỉ và bản đồ. Không bao giờ gửi ngày giờ hay lịch hẹn của bạn.",
-  "Voir les 213 fonctions": "Xem tất cả 213 tính năng"
+  "Voir les 212 fonctions": "Xem tất cả 212 tính năng"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -13967,8 +13939,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "En liste over steder, I vil se sammen. I tilføjer og giver hjerter begge to, og Pulse finder, hvornår I har tid.",
   "Mon globe": "Min globus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Landene fra dine aftaler får farve, og dine fly vises som prikkede linjer.",
-  "Mon année en film": "Mit år på film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Årets steder i en kort video, som du kan gemme eller dele. Sundhedssteder er aldrig med.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Dine ophold samles efter rejsemål, og dine flyruter vises på kortet. Vælg et år for kun at se det.",
   "Ma carte": "Mit kort",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "De steder du besøger, på et rigtigt kort. Du vælger periode og kategori.",
@@ -13988,7 +13958,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Når ingen af dine kategorier passer, foreslår Pulse en med Apple Intelligence. Du beholder kun dem, du markerer.",
   "Partager tes lieux": "Del dine steder",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Kun navne, adresser og et kort sendes. Aldrig dine datoer eller aftaler.",
-  "Voir les 213 fonctions": "Se alle 213 funktioner"
+  "Voir les 212 fonctions": "Se alle 212 funktioner"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -14903,8 +14873,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Een lijst met plaatsen om samen met iemand te zien. Jullie voegen allebei toe en geven hartjes, Pulse vindt wanneer jullie vrij zijn.",
   "Mon globe": "Mijn wereldbol",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "De landen van je afspraken krijgen kleur en je vluchten verschijnen als stippellijnen.",
-  "Mon année en film": "Mijn jaar in een film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Je plekken van het jaar in een korte video, om te bewaren of te delen. Zorglocaties staan er nooit in.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Je verblijven worden per bestemming gegroepeerd en je vluchtroutes staan op de kaart. Kies een jaar om alleen dat te zien.",
   "Ma carte": "Mijn kaart",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "De plekken waar je komt, op een echte kaart. Jij kiest de periode en de categorie.",
@@ -14924,7 +14892,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Past geen van je categorieën, dan stelt Pulse er een voor met Apple Intelligence. Je houdt alleen wat je aanvinkt.",
   "Partager tes lieux": "Je plekken delen",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Alleen namen, adressen en een kaart worden verstuurd. Nooit je datums of afspraken.",
-  "Voir les 213 fonctions": "Bekijk alle 213 functies"
+  "Voir les 212 fonctions": "Bekijk alle 212 functies"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -15839,8 +15807,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Lista paikoista, jotka haluatte nähdä yhdessä. Molemmat lisäävät ja antavat sydämiä, ja Pulse löytää yhteisen vapaan ajan.",
   "Mon globe": "Maapalloni",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Tapaamistesi maat saavat värin, ja lentosi näkyvät pisteviivoina.",
-  "Mon année en film": "Vuoteni elokuvana",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Vuoden paikkasi lyhyenä videona, säilytettäväksi tai jaettavaksi. Terveyspaikat eivät ole siinä koskaan.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Matkasi ryhmitellään kohteen mukaan, ja lentoreittisi näkyvät kartalla. Valitse vuosi nähdäksesi vain sen.",
   "Ma carte": "Oma kartta",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Paikat, joissa käyt, oikealla kartalla. Sinä valitset ajanjakson ja kategorian.",
@@ -15860,7 +15826,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kun mikään luokkasi ei sovi, Pulse ehdottaa uutta Apple Intelligencen avulla. Pidät vain ne, jotka merkitset.",
   "Partager tes lieux": "Jaa paikkasi",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Vain nimet, osoitteet ja kartta lähetetään. Ei koskaan päivämääriä tai tapaamisia.",
-  "Voir les 213 fonctions": "Katso kaikki 213 toimintoa"
+  "Voir les 212 fonctions": "Katso kaikki 212 toimintoa"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -16775,8 +16741,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "רשימת מקומות לראות עם מישהו. שניכם מוסיפים ונותנים לבבות, ו‑Pulse מוצא מתי שניכם פנויים.",
   "Mon globe": "הגלובוס שלי",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "המדינות של הפגישות שלך נצבעות, והטיסות מופיעות בקו מנוקד.",
-  "Mon année en film": "השנה שלי בסרט",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "המקומות שלך מהשנה בסרטון קצר, לשמירה או לשיתוף. מקומות רפואיים אף פעם לא מופיעים בו.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "השהיות שלך מקובצות לפי יעד, ומסלולי הטיסה מופיעים על המפה. אפשר לבחור שנה ולראות רק אותה.",
   "Ma carte": "המפה שלי",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "המקומות שבהם ביקרת, על מפה אמיתית. התקופה והקטגוריה לבחירתך.",
@@ -16796,7 +16760,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "כשאף קטגוריה לא מתאימה, Pulse מציע אחת חדשה בעזרת Apple Intelligence. נשארות רק אלה שסימנת.",
   "Partager tes lieux": "שיתוף המקומות שלך",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "נשלחים רק שמות, כתובות ומפה. לעולם לא התאריכים או הפגישות שלך.",
-  "Voir les 213 fonctions": "לכל 213 התכונות"
+  "Voir les 212 fonctions": "לכל 212 התכונות"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -17711,8 +17675,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "किसी के साथ देखने वाली जगहों की सूची। दोनों जोड़ते हैं और दिल देते हैं, Pulse बताता है कि दोनों कब ख़ाली हैं।",
   "Mon globe": "मेरा ग्लोब",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "आपके अपॉइंटमेंट वाले देश रंग जाते हैं, और आपकी उड़ानें बिंदीदार रेखा में दिखती हैं।",
-  "Mon année en film": "फ़िल्म में मेरा साल",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "साल भर की आपकी जगहें एक छोटे वीडियो में, सहेजने या साझा करने के लिए। स्वास्थ्य से जुड़ी जगहें इसमें कभी नहीं होतीं।",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "आपकी यात्राएँ गंतव्य के अनुसार इकट्ठी होती हैं, और उड़ानों का रास्ता नक्शे पर दिखता है। सिर्फ़ एक साल देखने के लिए उसे चुनें।",
   "Ma carte": "मेरा नक्शा",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "जिन जगहों पर आप जाते हैं, असली नक्शे पर। अवधि और श्रेणी आप चुनते हैं।",
@@ -17732,7 +17694,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "जब आपकी कोई श्रेणी ठीक न बैठे, Pulse Apple Intelligence से एक सुझाता है। सिर्फ़ वही रहती हैं जिन्हें आप चुनते हैं।",
   "Partager tes lieux": "अपनी जगहें साझा करें",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "सिर्फ़ नाम, पते और एक नक्शा भेजे जाते हैं। आपकी तारीखें या अपॉइंटमेंट कभी नहीं।",
-  "Voir les 213 fonctions": "सभी 213 फ़ीचर देखें"
+  "Voir les 212 fonctions": "सभी 212 फ़ीचर देखें"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -18647,8 +18609,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Helyek listája, amelyeket együtt néznétek meg. Mindketten hozzáadtok és szívet adtok, a Pulse pedig megtalálja, mikor értek rá.",
   "Mon globe": "A földgömböm",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Az eseményeid országai kiszíneződnek, a repüléseid pontozott vonallal jelennek meg.",
-  "Mon année en film": "Az évem filmen",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Az év helyszínei egy rövid videóban, emlékbe vagy megosztásra. Egészségügyi hely soha nincs benne.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Az utazásaid úti cél szerint csoportosulnak, a repülési útvonalaid a térképen látszanak. Válassz egy évet, és csak azt látod.",
   "Ma carte": "Az én térképem",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "A helyek, ahová jársz, egy igazi térképen. Te választod az időszakot és a kategóriát.",
@@ -18668,7 +18628,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Ha egyik kategóriád sem illik, a Pulse az Apple Intelligence segítségével javasol egyet. Csak az marad meg, amit bejelölsz.",
   "Partager tes lieux": "A helyeid megosztása",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Csak neveket, címeket és egy térképet küldünk. A dátumaidat és a találkozóidat soha.",
-  "Voir les 213 fonctions": "Mind a 213 funkció megtekintése"
+  "Voir les 212 fonctions": "Mind a 212 funkció megtekintése"
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -19583,8 +19543,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Daftar tempat untuk dilihat bersama seseorang. Kalian berdua menambah dan memberi hati, Pulse menemukan waktu luang kalian.",
   "Mon globe": "Globeku",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Negara dari janji temumu menjadi berwarna, dan penerbanganmu tampak sebagai garis putus-putus.",
-  "Mon année en film": "Tahunku dalam film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tempat-tempatmu sepanjang tahun dalam video singkat, untuk disimpan atau dibagikan. Tempat kesehatan tidak pernah ada di dalamnya.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Perjalananmu dikelompokkan per tujuan, dan rute penerbanganmu tampil di peta. Pilih satu tahun untuk melihat tahun itu saja.",
   "Ma carte": "Peta saya",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Tempat yang kamu datangi, di peta sungguhan. Kamu yang memilih periode dan kategorinya.",
@@ -19604,7 +19562,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Jika tidak ada kategorimu yang cocok, Pulse mengusulkan satu dengan Apple Intelligence. Hanya yang kamu centang yang disimpan.",
   "Partager tes lieux": "Bagikan tempatmu",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Hanya nama, alamat, dan peta yang dikirim. Tanggal dan janji temumu tidak pernah dikirim.",
-  "Voir les 213 fonctions": "Lihat semua 213 fitur"
+  "Voir les 212 fonctions": "Lihat semua 212 fitur"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -20519,8 +20477,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Senarai tempat untuk dilihat bersama seseorang. Anda berdua menambah dan memberi hati, Pulse mencari masa anda lapang.",
   "Mon globe": "Glob saya",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Negara janji temu anda diwarnakan, dan penerbangan anda dipaparkan sebagai garis bertitik.",
-  "Mon année en film": "Tahun saya dalam filem",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tempat anda sepanjang tahun dalam video pendek, untuk disimpan atau dikongsi. Tempat kesihatan tidak pernah ada di dalamnya.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Perjalanan anda dikumpulkan mengikut destinasi, dan laluan penerbangan dipaparkan pada peta. Pilih satu tahun untuk melihat tahun itu sahaja.",
   "Ma carte": "Peta saya",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Tempat yang anda kunjungi, pada peta sebenar. Anda memilih tempoh dan kategori.",
@@ -20540,7 +20496,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Apabila tiada kategori anda yang sesuai, Pulse mencadangkan satu dengan Apple Intelligence. Anda hanya menyimpan yang anda tandakan.",
   "Partager tes lieux": "Kongsi tempat anda",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Hanya nama, alamat dan peta dihantar. Tarikh dan janji temu anda tidak pernah dihantar.",
-  "Voir les 213 fonctions": "Lihat kesemua 213 fungsi"
+  "Voir les 212 fonctions": "Lihat kesemua 212 fungsi"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -21455,8 +21411,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "En liste over steder dere vil se sammen. Begge legger til og gir hjerter, og Pulse finner når dere er ledige.",
   "Mon globe": "Globusen min",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Landene fra avtalene dine får farge, og flyreisene dine vises som prikkede linjer.",
-  "Mon année en film": "Året mitt på film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Årets steder i en kort video, til å beholde eller dele. Helsesteder er aldri med.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Oppholdene dine samles etter reisemål, og flyrutene vises på kartet. Velg et år for å se bare det.",
   "Ma carte": "Kartet mitt",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Stedene du besøker, på et ekte kart. Du velger periode og kategori.",
@@ -21476,7 +21430,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Når ingen av kategoriene dine passer, foreslår Pulse en med Apple Intelligence. Du beholder bare dem du krysser av.",
   "Partager tes lieux": "Del stedene dine",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Bare navn, adresser og et kart sendes. Aldri datoene eller avtalene dine.",
-  "Voir les 213 fonctions": "Se alle 213 funksjoner"
+  "Voir les 212 fonctions": "Se alle 212 funksjoner"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -22391,8 +22345,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Lista miejsc do zobaczenia z kimś. Oboje dodajecie i dajecie serca, a Pulse znajduje, kiedy macie wolne.",
   "Mon globe": "Mój globus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Kraje z twoich spotkań nabierają koloru, a loty widać jako kropkowane linie.",
-  "Mon année en film": "Mój rok na filmie",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Twoje miejsca z całego roku w krótkim filmie, do zachowania lub udostępnienia. Miejsc związanych ze zdrowiem nigdy w nim nie ma.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Pobyty są pogrupowane według celu podróży, a trasy lotów widać na mapie. Wybierz rok, aby zobaczyć tylko jego.",
   "Ma carte": "Moja mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Miejsca, w których bywasz, na prawdziwej mapie. Okres i kategorię wybierasz ty.",
@@ -22412,7 +22364,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Gdy żadna z twoich kategorii nie pasuje, Pulse proponuje nową dzięki Apple Intelligence. Zostają tylko te, które zaznaczysz.",
   "Partager tes lieux": "Udostępnianie miejsc",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Wysyłane są tylko nazwy, adresy i mapa. Nigdy twoje daty ani spotkania.",
-  "Voir les 213 fonctions": "Zobacz wszystkie 213 funkcje"
+  "Voir les 212 fonctions": "Zobacz wszystkie 212 funkcje"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -23327,8 +23279,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "O listă de locuri de văzut cu cineva. Amândoi adăugați și dați inimi, iar Pulse găsește când sunteți liberi.",
   "Mon globe": "Globul meu",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Țările programărilor tale se colorează, iar zborurile apar cu linie punctată.",
-  "Mon année en film": "Anul meu în film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Locurile tale din acest an într-un scurt video, de păstrat sau de distribuit. Locurile medicale nu apar niciodată.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Sejururile se grupează după destinație, iar traseele zborurilor apar pe hartă. Alege un an ca să-l vezi doar pe acela.",
   "Ma carte": "Harta mea",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Locurile în care mergi, pe o hartă adevărată. Tu alegi perioada și categoria.",
@@ -23348,7 +23298,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Când nicio categorie nu se potrivește, Pulse propune una cu Apple Intelligence. Păstrezi doar ce bifezi.",
   "Partager tes lieux": "Distribuie locurile tale",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Se trimit doar nume, adrese și o hartă. Niciodată datele sau programările tale.",
-  "Voir les 213 fonctions": "Vezi toate cele 213 de funcții"
+  "Voir les 212 fonctions": "Vezi toate cele 212 de funcții"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -24263,8 +24213,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Zoznam miest, ktoré chcete vidieť spolu. Obaja pridávate a dávate srdiečka, Pulse nájde, kedy máte voľno.",
   "Mon globe": "Môj glóbus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Krajiny tvojich stretnutí sa vyfarbia a tvoje lety sa kreslia bodkovanou čiarou.",
-  "Mon année en film": "Môj rok vo filme",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tvoje miesta za celý rok v krátkom videu, na pamiatku alebo na zdieľanie. Zdravotnícke miesta v ňom nikdy nie sú.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Pobyty sa zoskupia podľa cieľa a trasy letov uvidíš na mape. Vyber rok a uvidíš len ten.",
   "Ma carte": "Moja mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Miesta, kam chodíš, na skutočnej mape. Obdobie a kategóriu si vyberáš ty.",
@@ -24284,7 +24232,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Keď sa žiadna z tvojich kategórií nehodí, Pulse navrhne novú pomocou Apple Intelligence. Ostanú ti len tie, ktoré zaškrtneš.",
   "Partager tes lieux": "Zdieľanie tvojich miest",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Odosielajú sa len názvy, adresy a mapa. Nikdy tvoje dátumy ani stretnutia.",
-  "Voir les 213 fonctions": "Pozrieť všetkých 213 funkcií"
+  "Voir les 212 fonctions": "Pozrieť všetkých 212 funkcií"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -25199,8 +25147,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "En lista med platser att se tillsammans. Ni lägger till och ger hjärtan båda två, och Pulse hittar när ni är lediga.",
   "Mon globe": "Min jordglob",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Länderna från dina bokningar får färg, och dina flyg visas som prickade linjer.",
-  "Mon année en film": "Mitt år på film",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Årets platser i en kort video, att spara eller dela. Vårdplatser är aldrig med.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Dina vistelser grupperas efter resmål, och dina flygrutter visas på kartan. Välj ett år för att bara se det.",
   "Ma carte": "Min karta",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Platserna du besöker, på en riktig karta. Du väljer period och kategori.",
@@ -25220,7 +25166,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "När ingen av dina kategorier passar föreslår Pulse en med Apple Intelligence. Du behåller bara dem du markerar.",
   "Partager tes lieux": "Dela dina platser",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Bara namn, adresser och en karta skickas. Aldrig dina datum eller bokningar.",
-  "Voir les 213 fonctions": "Se alla 213 funktioner"
+  "Voir les 212 fonctions": "Se alla 212 funktioner"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -26135,8 +26081,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "รายการสถานที่ที่อยากไปกับใครสักคน ทั้งคู่เพิ่มและกดหัวใจได้ แล้ว Pulse จะหาเวลาที่ว่างตรงกัน",
   "Mon globe": "ลูกโลกของฉัน",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "ประเทศในนัดหมายของคุณจะมีสีสัน และเที่ยวบินจะแสดงเป็นเส้นประ",
-  "Mon année en film": "หนึ่งปีของฉันในภาพยนตร์",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "สถานที่ตลอดปีของคุณในวิดีโอสั้นๆ เก็บไว้หรือแชร์ก็ได้ ไม่มีสถานพยาบาลอยู่ในนั้นเลย",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "ทริปของคุณจัดกลุ่มตามจุดหมาย และเส้นทางบินจะแสดงบนแผนที่ เลือกปีเพื่อดูเฉพาะปีนั้น",
   "Ma carte": "แผนที่ของฉัน",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "สถานที่ที่คุณไป บนแผนที่จริง คุณเลือกช่วงเวลาและหมวดหมู่ได้เอง",
@@ -26156,7 +26100,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "เมื่อไม่มีหมวดหมู่ไหนเหมาะ Pulse จะเสนอหมวดหมู่ใหม่ด้วย Apple Intelligence คุณเก็บเฉพาะที่เลือกไว้",
   "Partager tes lieux": "แชร์สถานที่ของคุณ",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "ส่งเฉพาะชื่อ ที่อยู่ และแผนที่เท่านั้น ไม่ส่งวันที่หรือนัดหมายของคุณ",
-  "Voir les 213 fonctions": "ดูฟังก์ชันทั้ง 213 รายการ"
+  "Voir les 212 fonctions": "ดูฟังก์ชันทั้ง 212 รายการ"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -27071,8 +27015,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Список місць, які хочеться побачити вдвох. Обоє додаєте і ставите серця, а Pulse знаходить, коли ви вільні.",
   "Mon globe": "Мій глобус",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Країни твоїх зустрічей забарвлюються, а перельоти показано пунктиром.",
-  "Mon année en film": "Мій рік у фільмі",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Твої місця за рік у короткому відео: зберегти або поділитися. Медичних місць у ньому ніколи немає.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Подорожі групуються за напрямками, а маршрути перельотів видно на карті. Обери рік, щоб бачити лише його.",
   "Ma carte": "Моя карта",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Місця, де ти буваєш, на справжній карті. Період і категорію обираєш ти.",
@@ -27092,7 +27034,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Якщо жодна категорія не підходить, Pulse запропонує нову за допомогою Apple Intelligence. Залишаться лише ті, які ти позначиш.",
   "Partager tes lieux": "Поділитися місцями",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Надсилаються лише назви, адреси та карта. Ніколи твої дати чи зустрічі.",
-  "Voir les 213 fonctions": "Переглянути всі 213 функції"
+  "Voir les 212 fonctions": "Переглянути всі 212 функції"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -28007,8 +27949,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "和另一個人一起想去的地點清單。兩人都可以加入和按愛心，Pulse 會找出你們都有空的時間。",
   "Mon globe": "我的地球儀",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "你有行程的國家會上色，航班以虛線顯示。",
-  "Mon année en film": "我的一年影片",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "把這一年去過的地方做成短片，可以保存或分享。醫療場所絕不會出現。",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "旅程依目的地歸類，航線顯示在地圖上。選擇一個年份，就只看那一年。",
   "Ma carte": "我的地圖",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "把你去過的地方放在真實的地圖上。時間範圍和類別由你選擇。",
@@ -28028,7 +27968,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "當沒有合適的類別時，Pulse 會透過 Apple Intelligence 建議一個。只保留你勾選的。",
   "Partager tes lieux": "分享你的地點",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "只會傳送名稱、地址和地圖，絕不會傳送你的日期或行程。",
-  "Voir les 213 fonctions": "查看全部 213 項功能"
+  "Voir les 212 fonctions": "查看全部 212 項功能"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -28943,8 +28883,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Una llista de llocs per visitar amb algú. Tots dos afegiu i poseu cors, el Pulse troba quan esteu lliures.",
   "Mon globe": "El meu globus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Els països de les teves cites s'acoloreixen i els teus vols es dibuixen amb línia de punts.",
-  "Mon année en film": "El meu any en pel·lícula",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Els teus llocs de l'any en un vídeo curt, per guardar o compartir. Els llocs de salut no hi surten mai.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Les teves estades s'agrupen per destinació i el recorregut dels vols surt al mapa. Tria un any per veure només aquell.",
   "Ma carte": "El meu mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Els llocs on vas, en un mapa de debò. Tu tries el període i la categoria.",
@@ -28964,7 +28902,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Quan cap de les teves categories no encaixa, Pulse te'n proposa una amb Apple Intelligence. Només et quedes les que marques.",
   "Partager tes lieux": "Compartir els teus llocs",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Només s’envien noms, adreces i un mapa. Mai les teves dates ni les teves cites.",
-  "Voir les 213 fonctions": "Veure les 213 funcions"
+  "Voir les 212 fonctions": "Veure les 212 funcions"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -29879,8 +29817,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Popis mjesta koja želite vidjeti zajedno. Oboje dodajete i dajete srca, a Pulse pronalazi kad ste slobodni.",
   "Mon globe": "Moj globus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Zemlje tvojih termina dobivaju boju, a letovi se crtaju točkastom linijom.",
-  "Mon année en film": "Moja godina na filmu",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tvoja mjesta ove godine u kratkom videu, za čuvanje ili dijeljenje. Zdravstvena mjesta nikad nisu u njemu.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Boravci se grupiraju po odredištu, a rute letova vide se na karti. Odaberi godinu da vidiš samo nju.",
   "Ma carte": "Moja karta",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Mjesta na koja ideš, na pravoj karti. Ti biraš razdoblje i kategoriju.",
@@ -29900,7 +29836,7 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Kad nijedna tvoja kategorija ne odgovara, Pulse predloži novu uz Apple Intelligence. Ostaju samo one koje označiš.",
   "Partager tes lieux": "Dijeljenje tvojih mjesta",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Šalju se samo nazivi, adrese i karta. Nikad tvoji datumi ni termini.",
-  "Voir les 213 fonctions": "Pogledaj sve 213 funkcije"
+  "Voir les 212 fonctions": "Pogledaj sve 212 funkcije"
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -30815,8 +30751,6 @@ window.PC_I18N = {
   "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres.": "Seznam míst, která chcete vidět spolu. Oba přidáváte a dáváte srdíčka, Pulse najde, kdy máte volno.",
   "Mon globe": "Můj glóbus",
   "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé.": "Země tvých schůzek se vybarví a tvé lety se kreslí tečkovanou čarou.",
-  "Mon année en film": "Můj rok ve filmu",
-  "Tes lieux de l'année dans une courte vidéo, à garder ou à partager. Les lieux de santé n'y sont jamais.": "Tvá místa za celý rok v krátkém videu, na památku nebo ke sdílení. Zdravotnická místa v něm nikdy nejsou.",
   "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle.": "Pobyty se seskupí podle cíle a trasy letů uvidíš na mapě. Vyber rok a uvidíš jen ten.",
   "Ma carte": "Moje mapa",
   "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie.": "Místa, kam chodíš, na skutečné mapě. Období a kategorii si vybíráš ty.",
@@ -30836,6 +30770,6 @@ window.PC_I18N = {
   "Quand aucune de tes catégories ne convient, Pulse t'en propose une avec Apple Intelligence. Tu gardes seulement celles que tu coches.": "Když se žádná z tvých kategorií nehodí, Pulse navrhne novou pomocí Apple Intelligence. Zůstanou ti jen ty, které zaškrtneš.",
   "Partager tes lieux": "Sdílení tvých míst",
   "Seuls les noms, les adresses et une carte partent. Jamais tes dates ni tes rendez-vous.": "Odesílají se jen názvy, adresy a mapa. Nikdy tvá data ani schůzky.",
-  "Voir les 213 fonctions": "Zobrazit všech 213 funkcí"
+  "Voir les 212 fonctions": "Zobrazit všech 212 funkcí"
  }
 };
