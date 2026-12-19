@@ -7,6 +7,7 @@ Les noms viennent de l'app, déjà traduits ; les phrases sont dans prochaine_ph
 import json, re, html, subprocess, pathlib, sys, zipfile
 VER, ISO = sys.argv[1], sys.argv[2]
 R = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(R/"tools"))
+from prochaine_ia import IA
 import prochaine_phrases_1 as A1, prochaine_phrases_2 as A2, prochaine_phrases_3 as A3
 FR, T = A1.FR, {**A1.T, **A2.T, **A3.T}
 ROOT = pathlib.Path.home()/"Developer/PulseCalendar"; APP = ROOT/"PulseCalendar"
@@ -60,7 +61,7 @@ def jour(l):
     return re.sub(r"\s[гр]\.$", "", subprocess.check_output(["node","-e",js], text=True).strip()).replace("ค.ศ. ", "")
 QUAND = jour("fr"); new = 0
 for l in LANGS:
-    P = {FR[0]: T[l][0], FR[4]: T[l][4], QUAND: jour(l)}
+    P = {FR[0]: T[l][0], FR[4]: T[l][4], IA['fr']: IA[l], QUAND: jour(l)}
     for n, k, *_ in I: P[val(n,"fr")] = val(n,l); P[val(k,"fr")] = val(k,l)
     for k, v in P.items():
         if k in D[l]:
@@ -107,6 +108,7 @@ s = s.replace(w, f'''<!-- ===== ASSISTANT ===== -->
     <span class="section-eyebrow">Ask Pulse</span>
     <h2 class="section-title">{E(FR[0], quote=False)}</h2>
     <p class="section-sub">{E(FR[4], quote=False)}</p>
+    <p class="section-sub home-ia">{E(IA['fr'], quote=False)}</p>
   </div>
   <div class="home-assistant reveal" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/assistant.jpg?v=16" alt="" loading="lazy" decoding="async"/></div></div></div>
 </section>
@@ -118,16 +120,17 @@ if ".home-assistant" not in s:
 
 /* Assistant (accueil) : le téléphone seul, centré sous le texte */
 .home-assistant { width: 241px; height: 515px; margin: 36px auto 0; direction: ltr; }
+.section-sub.home-ia { font-size: 15px; margin-top: 10px; }
 .home-assistant > .iphone { transform: scale(.7); transform-origin: top left; }
 """)
     s = rd("index.html"); s, n = re.subn(r"(shared/home\.css\?v=apple)(\d+)", lambda m: m[1]+str(int(m[2])+1), s); assert n; wr("index.html", s)
 
 # ---- Presse, en anglais et en français
 PE = ["brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute.",
- "Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, a globe with your countries and flights, and a short film of your year. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.",
+ "Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, and a globe with your countries and flights. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.",
  "It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map."]
 PF = ["apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute.",
- "Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, un globe avec tes pays et tes vols, et un petit film de ton année. Deux nouveaux widgets montrent tes lieux et ton prochain voyage. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.",
+ "Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, et un globe avec tes pays et tes vols. Deux nouveaux widgets montrent tes lieux et ton prochain voyage. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.",
  "Elle s'ajoute à la 2.4.0, qui a apporté Lieux, les adresses de tes rendez-vous passés sur une carte."]
 MOIS = {"01":("January","janvier"),"02":("February","février"),"03":("March","mars"),"04":("April","avril"),"12":("December","décembre")}
 me, mf = (f"{m} {ISO[:4]}" for m in MOIS[ISO[5:7]]); P = R/"press/assets"
