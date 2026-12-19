@@ -69,6 +69,13 @@ p = R/"compare/fantastical.html"; s = p.read_text(encoding="utf-8")
 s, n = re.subn(r'(<td>Vacances scolaires et ponts</td>\s*<td[^>]*>[^<]*</td>\s*)<td[^>]*>[^<]*</td>', r'\1<td>En partie : calendriers à ajouter depuis son catalogue (Premium)</td>', s, flags=re.S); assert n == 1, n
 p.write_text(s, encoding="utf-8")
 
+# ---- première colonne un peu plus large sur ordinateur : « rendez-vous » ne se coupe plus
+p = R/"shared/home.css"; s = p.read_text(encoding="utf-8"); w = ".cmpt thead th:first-child { width: %dpx; }"
+if w % 264 not in s: assert s.count(w % 220) == 1; p.write_text(s.replace(w % 220, w % 264), encoding="utf-8")
+
+V = r"shared/home\.css\?v=apple(\d+)"; v = int(re.search(V, (R/"index.html").read_text(encoding="utf-8"))[1]) + 1   # prochaine.py monte l'accueil d'un cran
+p = R/"compare/index.html"; s, n = re.subn(V, f"shared/home.css?v=apple{v}", p.read_text(encoding="utf-8")); assert n == 1; p.write_text(s, encoding="utf-8")
+
 # ---- dictionnaire
 p = R/"shared/i18n-data.js"; src = p.read_text(encoding="utf-8"); a = src.index("{", src.index("window.PC_I18N")); D, n = json.JSONDecoder().raw_decode(src[a:])
 assert set(T) | {"en-US"} == set(D), set(T) ^ set(D)
