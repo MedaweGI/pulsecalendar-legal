@@ -190,7 +190,7 @@ for p in ("shared/i18n.js", "shared/i18n-boot.js"):
     s = rd(p); s, n = re.subn(r'(DICT_V = ")(\d+)', lambda m: m[1]+str(int(m[2])+1), s); assert n == 1; wr(p, s)
 for f in R.rglob("*.html"):
     if ".git" in f.parts: continue
-    s = f.read_text(encoding="utf-8"); t = re.sub(r'(i18n(?:-boot)?\.js\?v=)(\d+)', lambda m: m[1]+str(int(m[2])+1), s)
+    s = f.read_text(encoding="utf-8"); t = re.sub(r'(i18n(?:-boot)?\.js\?v=(?:apple)?)(\d+)', lambda m: m[1]+str(int(m[2])+1), s)
     if t != s: f.write_text(t, encoding="utf-8")
 subprocess.run([sys.executable, str(R/"tools/split_i18n.py")], check=True, stdout=subprocess.DEVNULL)
 subprocess.run([sys.executable, str(R/"tools/build_changelog.py")], check=True)
