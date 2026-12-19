@@ -28,7 +28,8 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 - **Ce qui revient :** Pulse repère les rendez-vous qui reviennent et te prévient quand il est temps de reprendre rendez-vous.
 - **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, prévisions sur 10 jours, et un rappel pour décaler les sorties les jours de pluie.
 - **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels à côté de tes rendez-vous et dans tes widgets.
-- **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
+- **Ask Pulse, un assistant qui connaît ton agenda :** demande-lui d'organiser ou de décaler, il te montre son plan et rien ne change avant ton accord. Un seul conseil par jour. Uniquement les modèles d'Apple ; il faut un appareil et une langue pris en charge par Apple Intelligence.
+- **Lieux (Pulse Pro) :** les adresses de tes rendez-vous sur une carte, les endroits où tu veux aller, une journée organisée par quartier, et un globe avec tes pays et tes vols.
 - **21 modules complémentaires :** sport, notes de frais, horaires décalés, voyages, rendez-vous santé, classe et d'autres.
 - **Bloquer mes créneaux :** tes rendez-vous pro apparaissent en « Occupé » dans un calendrier partagé avec tes proches, sans titre ni lieu, sur les 30 prochains jours.
 - **Un vrai bureau sur iPad et Mac :** un écran Aujourd'hui qui résume ta journée, Organiser en colonnes, des panneaux qui se referment.
