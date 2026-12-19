@@ -126,10 +126,10 @@ if ".home-assistant" not in s:
     s = rd("index.html"); s, n = re.subn(r"(shared/home\.css\?v=apple)(\d+)", lambda m: m[1]+str(int(m[2])+1), s); assert n; wr("index.html", s)
 
 # ---- Presse, en anglais et en français
-PE = ["brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute.",
+PE = ["brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute, and needs a device and a language that support Apple Intelligence.",
  "Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, and a globe with your countries and flights. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.",
  "It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map."]
-PF = ["apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute.",
+PF = ["apporte un assistant qui connaît ton agenda. Une fois par jour au plus, Pulse te signale un trajet qui ne tient pas entre deux rendez-vous, ou deux rendez-vous en même temps, et propose une solution. Demande-lui d'organiser ou de décaler : il regarde aussi tes rappels, tes notes et tes contacts, te montre son plan, et rien ne change avant ton accord. Tu peux lire et effacer ce que Pulse sait de toi. Il n'utilise que les modèles d'Apple, sur ton appareil ou sur Private Cloud Compute, et demande un appareil et une langue pris en charge par Apple Intelligence.",
  "Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, et un globe avec tes pays et tes vols. Deux nouveaux widgets montrent tes lieux et ton prochain voyage. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.",
  "Elle s'ajoute à la 2.4.0, qui a apporté Lieux, les adresses de tes rendez-vous passés sur une carte."]
 MOIS = {"01":("January","janvier"),"02":("February","février"),"03":("March","mars"),"04":("April","avril"),"12":("December","décembre")}
@@ -140,17 +140,31 @@ def md(f, X, lead, stop, avant, apres):
     p.write_text(t + lead.rsplit("2.4.0", 1)[0] + VER + " " + "\n\n".join(X) + "\n\n" + s[j:], encoding="utf-8")
 md("press-release-en.md", PE, "Version 2.4.0 brings", "### What Pulse does", "", "")
 md("press-release-fr.md", PF, "La version 2.4.0 apporte", "### Ce que fait Pulse", "", "")
+FICHE = {"en": [("- **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.",
+  "- **Ask Pulse, an assistant that knows your calendar:** ask it to organize or move something, it shows you its plan, and nothing changes until you agree. At most one tip a day. Apple's models only; needs a device and a language that support Apple Intelligence.\n- **Places (Pulse Pro):** the addresses of your appointments on a map, the places you want to visit, a day planned by neighborhood, and a globe with your countries and flights.")],
+ "fr": [("- **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.",
+  "- **Ask Pulse, un assistant qui connaît ton agenda :** demande-lui d'organiser ou de décaler, il te montre son plan et rien ne change avant ton accord. Un seul conseil par jour. Uniquement les modèles d'Apple ; il faut un appareil et une langue pris en charge par Apple Intelligence.\n- **Lieux (Pulse Pro) :** les adresses de tes rendez-vous sur une carte, les endroits où tu veux aller, une journée organisée par quartier, et un globe avec tes pays et tes vols.")]}
+CARTES = [("Talk to your calendar in plain words. It runs on Apple's AI, on your iPhone or on Private Cloud Compute for longer requests, and nothing is kept.",
+  "Ask it to organize or move something: it shows you its plan, and nothing changes until you agree. It runs on Apple's AI, on your device or on Private Cloud Compute, and nothing is kept. Needs a device and a language that support Apple Intelligence."),
+ ("Parle à ton agenda en langage naturel. Tout passe par l'IA d'Apple, sur ton iPhone ou sur Private Cloud Compute pour les demandes longues, sans rien conserver.",
+  "Demande-lui d'organiser ou de décaler : il te montre son plan, et rien ne change avant ton accord. Tout passe par l'IA d'Apple, sur ton appareil ou sur Private Cloud Compute, sans rien conserver. Il faut un appareil et une langue pris en charge par Apple Intelligence.")]
 for f in ("fact-sheet-en.md","fact-sheet-fr.md"):
     p = P/f; s = p.read_text(encoding="utf-8"); assert s.count("2.4.0") == 1
-    p.write_text(s.replace("2.4.0, December 2026", f"{VER}, {me}").replace("2.4.0, décembre 2026", f"{VER}, {mf}"), encoding="utf-8")
+    s = s.replace("2.4.0, December 2026", f"{VER}, {me}").replace("2.4.0, décembre 2026", f"{VER}, {mf}")
+    for a, b in FICHE[f[-5:-3]]: assert s.count(a) == 1, a; s = s.replace(a, b)
+    p.write_text(s, encoding="utf-8")
 s = rd("press/index.html")
 for X, av, when in ((PE,"December 2026.",me), (PF,"Décembre 2026.",mf[0].upper()+mf[1:])):
     s, n = re.subn(r'<p class="lead"><strong>Pulse Calendar 2\.4\.0</strong>.*?<em>'+re.escape(av)+'</em></p>', lambda m: f'<p class="lead"><strong>Pulse Calendar {VER}</strong> '+E(" ".join(X), quote=False)+f' <em>{when}.</em></p>', s, flags=re.S); assert n == 1
 s = s.replace("<td>2.4.0, December 2026", f"<td>{VER}, {me}").replace("<td>2.4.0, décembre 2026", f"<td>{VER}, {mf}").replace("version &middot; 2.4.0", f"version &middot; {VER}")
+for a, b in CARTES: assert s.count(a) == 1, a; s = s.replace(a, b)
+s = re.sub(r"(08-ask-pulse\.jpg\?v=)(\d+)", lambda m: m[1]+str(int(m[2])+1), s)
 s = re.sub(r"((?:press-release|fact-sheet)-(?:en|fr)\.md\?v=|press-kit\.zip\?v=)(\d+)", lambda m: m[1]+str(int(m[2])+1), s); wr("press/index.html", s)
+for x in (R/"tools/presse").glob("*.jpg"): (P/"screenshots"/x.name).write_bytes(x.read_bytes())   # l'assistant, en anglais et en français
 z = R/"press/pulsecalendar-press-kit.zip"; nz = z.with_suffix(".new")
 with zipfile.ZipFile(z) as x, zipfile.ZipFile(nz, "w", zipfile.ZIP_DEFLATED) as y:
-    for i in x.infolist(): y.writestr(i.filename, (P/i.filename).read_bytes() if i.filename.endswith(".md") else x.read(i))
+    for i in x.infolist(): y.writestr(i.filename, (P/i.filename).read_bytes() if i.filename.endswith(".md") or "08-ask-pulse" in i.filename else x.read(i))
+    if "screenshots/08-ask-pulse-fr.jpg" not in x.namelist(): y.write(P/"screenshots/08-ask-pulse-fr.jpg", "screenshots/08-ask-pulse-fr.jpg")
 nz.replace(z)
 
 # ---- llms.txt
