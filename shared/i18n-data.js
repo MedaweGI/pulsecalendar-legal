@@ -213,9 +213,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "and the focus planner iOS — all in one.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar merges your calendars, optimizes your time with on-device intelligence (Pulse Brain), handles school holidays + long weekends, and refocuses you when you drift off. The best Apple Calendar alternative for students, ADHD brains and pros.",
   "Et aussi": "And also",
-  "Cinq autres fonctions": "Five more features",
   "qui te font gagner du temps.": "that save you time.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Commute, restaurants, polls, priorities, analytics — everything you need, without juggling 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 themes · 7 app icons",
   "Choisis l'ambiance qui te": "Pick the vibe that's",
   "ressemble.": "you.",
@@ -874,7 +872,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Turn on this filter to see the races and games you watch on the map.",
   "Crée des sous-dossiers dans tes dossiers.": "Create subfolders inside your folders.",
   "Nouveau sous-dossier": "New subfolder",
-  "17 décembre 2026": "December 17, 2026"
+  "17 décembre 2026": "December 17, 2026",
+  "D'autres fonctions": "More features",
+  "Tout est dans la même app.": "It's all in one app."
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1090,9 +1090,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "und der focus planner iOS — vereint.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar führt deine Kalender zusammen, optimiert deine Zeit mit On-Device-Intelligenz (Pulse Brain), verwaltet Schulferien + Brückentage und bringt dich wieder auf Kurs, wenn du abschweifst. Die beste Apple-Calendar-Alternative für Studierende, ADHS-Köpfe und Profis.",
   "Et aussi": "Und außerdem",
-  "Cinq autres fonctions": "Fünf weitere Funktionen,",
   "qui te font gagner du temps.": "die dir Zeit sparen.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Anfahrt, Restaurant, Umfragen, Prioritäten, Analysen — alles, was du brauchst, ohne zwischen 5 Apps zu jonglieren.",
   "28 thèmes · 7 icônes d'app": "28 Themes · 7 App-Icons",
   "Choisis l'ambiance qui te": "Wähle die Stimmung, die zu dir",
   "ressemble.": "passt.",
@@ -1750,7 +1748,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Schalte diesen Filter ein, um die Rennen und Spiele, die du schaust, auf der Karte zu sehen.",
   "Crée des sous-dossiers dans tes dossiers.": "Lege Unterordner in deinen Ordnern an.",
   "Nouveau sous-dossier": "Neuer Unterordner",
-  "17 décembre 2026": "17. Dezember 2026"
+  "17 décembre 2026": "17. Dezember 2026",
+  "D'autres fonctions": "Weitere Funktionen,",
+  "Tout est dans la même app.": "Alles in einer App."
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -1964,9 +1964,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "y el focus planner iOS, todo en uno.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar fusiona tus calendarios, optimiza tu tiempo con inteligencia on-device (Pulse Brain), gestiona las vacaciones escolares + puentes y te vuelve a centrar cuando te despistas. La mejor alternativa a Apple Calendar para estudiantes, mentes TDAH y profesionales.",
   "Et aussi": "Y además",
-  "Cinq autres fonctions": "Otras cinco funciones",
   "qui te font gagner du temps.": "que te hacen ganar tiempo.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Trayecto, restaurante, encuestas, prioridades, análisis: todo lo que necesitas, sin malabares entre 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 temas · 7 iconos de app",
   "Choisis l'ambiance qui te": "Elige el ambiente que va",
   "ressemble.": "contigo.",
@@ -2625,7 +2623,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activa este filtro para ver en el mapa las carreras y los partidos que ves.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea subcarpetas dentro de tus carpetas.",
   "Nouveau sous-dossier": "Nueva subcarpeta",
-  "17 décembre 2026": "17 de diciembre de 2026"
+  "17 décembre 2026": "17 de diciembre de 2026",
+  "D'autres fonctions": "Más funciones",
+  "Tout est dans la même app.": "Todo en la misma app."
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -2844,9 +2844,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "そしてfocus planner iOS — すべてが一つに。",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendarは複数のカレンダーを統合し、オンデバイスのインテリジェンス（Pulse Brain）で時間を最適化。学校の休暇や連休も管理し、集中が切れたときには再び集中させてくれます。学生、ADHDの脳、プロにとって最高のApple Calendarの代替アプリ。",
   "Et aussi": "さらに",
-  "Cinq autres fonctions": "あなたの時間を生み出す、",
-  "qui te font gagner du temps.": "5つの追加機能。",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "移動、レストラン、日程調整、優先順位、分析 — 必要なものすべてを、5つのアプリを行き来せずに。",
+  "qui te font gagner du temps.": "そのほかの機能。",
   "28 thèmes · 7 icônes d'app": "28テーマ · 7種のアプリアイコン",
   "Choisis l'ambiance qui te": "あなたらしい雰囲気を、",
   "ressemble.": "選ぼう。",
@@ -3509,7 +3507,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "このフィルタをオンにすると、観戦するレースや試合が地図に表示されます。",
   "Crée des sous-dossiers dans tes dossiers.": "フォルダの中にサブフォルダを作れます。",
   "Nouveau sous-dossier": "新規サブフォルダ",
-  "17 décembre 2026": "2026年12月17日"
+  "17 décembre 2026": "2026年12月17日",
+  "D'autres fonctions": "あなたの時間を生み出す、",
+  "Tout est dans la même app.": "すべてひとつのアプリに。"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -3727,9 +3727,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "그리고 iOS 집중 플래너 — 하나로.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar는 여러 캘린더를 통합하고, 온디바이스 인텔리전스(Pulse Brain)로 시간을 최적화하며, 방학과 연휴를 관리하고, 집중력이 흐트러질 때 다시 집중하도록 도와줍니다. 학생, ADHD의 뇌, 프로를 위한 최고의 Apple Calendar 대안.",
   "Et aussi": "그리고 더",
-  "Cinq autres fonctions": "시간을 벌어주는",
-  "qui te font gagner du temps.": "다섯 가지 기능이 더 있어요.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "이동, 맛집, 투표, 우선순위, 분석 — 필요한 모든 것이, 앱 5개를 오가지 않아도 한곳에.",
+  "qui te font gagner du temps.": "기능이 더 있어요.",
   "28 thèmes · 7 icônes d'app": "28가지 테마 · 7가지 앱 아이콘",
   "Choisis l'ambiance qui te": "너를 닮은 분위기를",
   "ressemble.": "골라봐요.",
@@ -4400,7 +4398,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "이 필터를 켜면 시청하는 레이스와 경기를 지도에서 볼 수 있어요.",
   "Crée des sous-dossiers dans tes dossiers.": "폴더 안에 하위 폴더를 만드세요.",
   "Nouveau sous-dossier": "새 하위 폴더",
-  "17 décembre 2026": "2026년 12월 17일"
+  "17 décembre 2026": "2026년 12월 17일",
+  "D'autres fonctions": "시간을 벌어주는",
+  "Tout est dans la même app.": "모두 앱 하나에 있어요."
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -4619,9 +4619,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "ومخطّط التركيز على iOS — في مكان واحد.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "يدمج Pulse Calendar تقاويمك، ويحسّن وقتك بذكاء على الجهاز (Pulse Brain)، ويدير العطلات المدرسية والإجازات الطويلة، ويعيد تركيزك عندما يشرد ذهنك. أفضل بديل لتطبيق Apple Calendar للطلاب وأصحاب فرط الحركة وتشتت الانتباه والمحترفين.",
   "Et aussi": "وأيضًا",
-  "Cinq autres fonctions": "خمس ميزات أخرى",
   "qui te font gagner du temps.": "توفّر لك الوقت.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "التنقّل، المطاعم، الاستطلاعات، الأولويات، التحليلات — كل ما تحتاجه، دون التنقّل بين 5 تطبيقات.",
   "28 thèmes · 7 icônes d'app": "28 سمة · 7 أيقونات للتطبيق",
   "Choisis l'ambiance qui te": "اختر الأجواء التي",
   "ressemble.": "تشبهك.",
@@ -5286,7 +5284,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "فعّل هذا الفلتر لترى على الخريطة السباقات والمباريات التي تشاهدها.",
   "Crée des sous-dossiers dans tes dossiers.": "أنشئ مجلدات فرعية داخل مجلداتك.",
   "Nouveau sous-dossier": "مجلد فرعي جديد",
-  "17 décembre 2026": "17 ديسمبر 2026"
+  "17 décembre 2026": "17 ديسمبر 2026",
+  "D'autres fonctions": "ميزات أخرى",
+  "Tout est dans la même app.": "كل شيء في تطبيق واحد."
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -5503,9 +5503,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "и focus planner для iOS — в одном приложении.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar объединяет твои календари, оптимизирует время с помощью интеллекта на устройстве (Pulse Brain), управляет школьными каникулами и длинными выходными и возвращает тебя к делу, когда ты отвлекаешься. Лучшая альтернатива Apple Calendar для студентов, людей с СДВГ и профессионалов.",
   "Et aussi": "А ещё",
-  "Cinq autres fonctions": "Пять других функций,",
   "qui te font gagner du temps.": "которые экономят тебе время.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Дорога, рестораны, опросы, приоритеты, аналитика — всё, что тебе нужно, без жонглирования пятью приложениями.",
   "28 thèmes · 7 icônes d'app": "28 тем · 7 иконок приложения",
   "Choisis l'ambiance qui te": "Выбери настроение, которое тебе",
   "ressemble.": "по душе.",
@@ -6169,7 +6167,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Включи этот фильтр, чтобы видеть на карте гонки и матчи, которые смотришь.",
   "Crée des sous-dossiers dans tes dossiers.": "Создавай подпапки в своих папках.",
   "Nouveau sous-dossier": "Новая вложенная папка",
-  "17 décembre 2026": "17 декабря 2026"
+  "17 décembre 2026": "17 декабря 2026",
+  "D'autres fonctions": "Другие функции,",
+  "Tout est dans la même app.": "Всё в одном приложении."
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -6389,9 +6389,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "加上 iOS 专注规划器 —— 三合一。",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar 合并你的多个日历，借助设备端智能（Pulse Brain）优化你的时间，管理学校假期和小长假，并在你分心时帮你重新专注。面向学生、多动症人群和专业人士的最佳 Apple Calendar 替代品。",
   "Et aussi": "还有更多",
-  "Cinq autres fonctions": "另外五项功能，",
   "qui te font gagner du temps.": "帮你省下大把时间。",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "通勤、餐厅、投票、优先级、分析 —— 你需要的一切，再也不用在 5 个 app 间来回切换。",
   "28 thèmes · 7 icônes d'app": "28 款主题 · 7 款 app 图标",
   "Choisis l'ambiance qui te": "挑一个最像你的",
   "ressemble.": "氛围。",
@@ -7060,7 +7058,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "打开这个筛选，就能在地图上看到你观看的赛事。",
   "Crée des sous-dossiers dans tes dossiers.": "在文件夹里创建子文件夹。",
   "Nouveau sous-dossier": "新建子文件夹",
-  "17 décembre 2026": "2026年12月17日"
+  "17 décembre 2026": "2026年12月17日",
+  "D'autres fonctions": "更多功能，",
+  "Tout est dans la même app.": "全都在同一个 App 里。"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -7313,9 +7313,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "e il planner per il focus su iOS, tutto in uno.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar unisce i tuoi calendari, ottimizza il tuo tempo con un'intelligenza sul dispositivo (Pulse Brain), gestisce le vacanze scolastiche e i ponti, e ti rimette in carreggiata quando ti distrai. La migliore alternativa ad Apple Calendar per studenti, cervelli ADHD e professionisti.",
   "Et aussi": "E inoltre",
-  "Cinq autres fonctions": "Altre cinque funzioni",
   "qui te font gagner du temps.": "che ti fanno risparmiare tempo.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Tragitto, ristorante, sondaggi, priorità, analisi: tutto ciò che ti serve, senza destreggiarti fra 5 app.",
   "28 thèmes · 7 icônes d'app": "28 temi · 7 icone dell'app",
   "Choisis l'ambiance qui te": "Scegli l'atmosfera che",
   "ressemble.": "ti somiglia.",
@@ -7994,7 +7992,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Attiva questo filtro per vedere sulla mappa le gare e le partite che guardi.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea sottocartelle nelle tue cartelle.",
   "Nouveau sous-dossier": "Nuova sottocartella",
-  "17 décembre 2026": "17 dicembre 2026"
+  "17 décembre 2026": "17 dicembre 2026",
+  "D'autres fonctions": "Altre funzioni",
+  "Tout est dans la même app.": "Tutto nella stessa app."
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -8207,9 +8207,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "e o planejador de foco para iOS, tudo em um.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "O Pulse Calendar junta seus calendários, otimiza seu tempo com uma inteligência no aparelho (Pulse Brain), cuida das férias escolares e dos feriadões, e te traz de volta ao foco quando você se distrai. A melhor alternativa ao Apple Calendar para estudantes, mentes com TDAH e profissionais.",
   "Et aussi": "E ainda",
-  "Cinq autres fonctions": "Mais cinco recursos",
   "qui te font gagner du temps.": "que fazem você ganhar tempo.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Trajeto, restaurante, enquetes, prioridades, análises: tudo o que você precisa, sem ficar alternando entre 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 temas · 7 ícones do app",
   "Choisis l'ambiance qui te": "Escolha o clima que",
   "ressemble.": "combina com você.",
@@ -8888,7 +8886,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ative este filtro para ver no mapa as corridas e os jogos que você assiste.",
   "Crée des sous-dossiers dans tes dossiers.": "Crie subpastas dentro das suas pastas.",
   "Nouveau sous-dossier": "Nova subpasta",
-  "17 décembre 2026": "17 de dezembro de 2026"
+  "17 décembre 2026": "17 de dezembro de 2026",
+  "D'autres fonctions": "Mais recursos",
+  "Tout est dans la même app.": "Tudo no mesmo app."
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -9101,9 +9101,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "e o planeador de foco para iOS, tudo num só.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "O Pulse Calendar junta os teus calendários, otimiza o teu tempo com uma inteligência no dispositivo (Pulse Brain), trata das férias escolares e das pontes, e volta a pôr-te no caminho quando te distrais. A melhor alternativa ao Apple Calendar para estudantes, cabeças com PHDA e profissionais.",
   "Et aussi": "E ainda",
-  "Cinq autres fonctions": "Mais cinco funcionalidades",
   "qui te font gagner du temps.": "que te fazem ganhar tempo.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Trajeto, restaurante, sondagens, prioridades, análises: tudo o que precisas, sem andares a saltar entre 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 temas · 7 ícones da app",
   "Choisis l'ambiance qui te": "Escolhe o ambiente que",
   "ressemble.": "tem a tua cara.",
@@ -9782,7 +9780,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ativa este filtro para veres no mapa as corridas e os jogos a que assistes.",
   "Crée des sous-dossiers dans tes dossiers.": "Cria subpastas dentro das tuas pastas.",
   "Nouveau sous-dossier": "Nova subpasta",
-  "17 décembre 2026": "17 de dezembro de 2026"
+  "17 décembre 2026": "17 de dezembro de 2026",
+  "D'autres fonctions": "Mais funcionalidades",
+  "Tout est dans la même app.": "Tudo na mesma app."
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -9995,9 +9995,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "ve iOS odak planlayıcısı, hepsi bir arada.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar takvimlerini birleştirir, cihaz üzerinde çalışan bir zekâyla (Pulse Brain) zamanını optimize eder, okul tatillerini ve köprü günlerini yönetir, dağıldığında seni yeniden odaklar. Öğrenciler, DEHB'li beyinler ve profesyoneller için Apple Calendar'a en iyi alternatif.",
   "Et aussi": "Ve ayrıca",
-  "Cinq autres fonctions": "Beş özellik daha",
   "qui te font gagner du temps.": "zaman kazandıran.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Yol, restoran, anketler, öncelikler, analizler: ihtiyacın olan her şey, 5 uygulama arasında gidip gelmeden.",
   "28 thèmes · 7 icônes d'app": "28 tema · 7 uygulama simgesi",
   "Choisis l'ambiance qui te": "Sana yakışan havayı",
   "ressemble.": "seç.",
@@ -10676,7 +10674,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "İzlediğin yarışları ve maçları haritada görmek için bu filtreyi aç.",
   "Crée des sous-dossiers dans tes dossiers.": "Klasörlerinin içinde alt klasörler oluştur.",
   "Nouveau sous-dossier": "Yeni alt klasör",
-  "17 décembre 2026": "17 Aralık 2026"
+  "17 décembre 2026": "17 Aralık 2026",
+  "D'autres fonctions": "Daha fazla özellik,",
+  "Tout est dans la même app.": "Hepsi tek bir uygulamada."
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -10889,9 +10889,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "και ο οργανωτής συγκέντρωσης για iOS, όλα μαζί.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Το Pulse Calendar συγχωνεύει τα ημερολόγιά σου, βελτιστοποιεί τον χρόνο σου με νοημοσύνη που τρέχει στη συσκευή (Pulse Brain), διαχειρίζεται τις σχολικές διακοπές και τα μακρά Σαββατοκύριακα και σε επαναφέρει όταν αποσπάσαι. Η καλύτερη εναλλακτική του Apple Calendar για φοιτητές, εγκεφάλους με ΔΕΠΥ και επαγγελματίες.",
   "Et aussi": "Και επίσης",
-  "Cinq autres fonctions": "Πέντε ακόμη λειτουργίες",
   "qui te font gagner du temps.": "που σου γλιτώνουν χρόνο.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Διαδρομή, εστιατόριο, δημοσκοπήσεις, προτεραιότητες, αναλύσεις: όλα όσα χρειάζεσαι, χωρίς να μεταπηδάς ανάμεσα σε 5 εφαρμογές.",
   "28 thèmes · 7 icônes d'app": "28 θέματα · 7 εικονίδια εφαρμογής",
   "Choisis l'ambiance qui te": "Διάλεξε την ατμόσφαιρα που",
   "ressemble.": "σου ταιριάζει.",
@@ -11570,7 +11568,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Άναψε αυτό το φίλτρο για να δεις στον χάρτη τους αγώνες που παρακολουθείς.",
   "Crée des sous-dossiers dans tes dossiers.": "Φτιάξε υποφακέλους μέσα στους φακέλους σου.",
   "Nouveau sous-dossier": "Νέος υποφάκελος",
-  "17 décembre 2026": "17 Δεκεμβρίου 2026"
+  "17 décembre 2026": "17 Δεκεμβρίου 2026",
+  "D'autres fonctions": "Κι άλλες λειτουργίες",
+  "Tout est dans la même app.": "Όλα στην ίδια εφαρμογή."
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -11783,9 +11783,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "và công cụ lập kế hoạch tập trung cho iOS, tất cả trong một.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar gộp các lịch của bạn, tối ưu thời gian bằng trí thông minh chạy ngay trên thiết bị (Pulse Brain), quản lý kỳ nghỉ học và các kỳ nghỉ dài, và đưa bạn trở lại tập trung khi bạn xao nhãng. Lựa chọn thay thế Apple Calendar tốt nhất cho sinh viên, người mắc ADHD và dân công sở.",
   "Et aussi": "Và còn nữa",
-  "Cinq autres fonctions": "Năm tính năng khác",
   "qui te font gagner du temps.": "giúp bạn tiết kiệm thời gian.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Lộ trình, nhà hàng, khảo sát, ưu tiên, phân tích: mọi thứ bạn cần, không phải loay hoay giữa 5 ứng dụng.",
   "28 thèmes · 7 icônes d'app": "28 chủ đề · 7 biểu tượng ứng dụng",
   "Choisis l'ambiance qui te": "Chọn không khí hợp với",
   "ressemble.": "chính bạn.",
@@ -12464,7 +12462,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Bật bộ lọc này để xem trên bản đồ các cuộc đua và trận đấu bạn theo dõi.",
   "Crée des sous-dossiers dans tes dossiers.": "Tạo thư mục con trong các thư mục của bạn.",
   "Nouveau sous-dossier": "Thư mục con mới",
-  "17 décembre 2026": "17 tháng 12, 2026"
+  "17 décembre 2026": "17 tháng 12, 2026",
+  "D'autres fonctions": "Nhiều tính năng khác",
+  "Tout est dans la même app.": "Tất cả trong một ứng dụng."
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -12677,9 +12677,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "og fokusplanlæggeren til iOS, samlet ét sted.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar samler dine kalendere, optimerer din tid med intelligens på enheden (Pulse Brain), håndterer skoleferier og brodage og får dig tilbage på sporet, når du taber tråden. Det bedste alternativ til Apple Kalender for studerende, ADHD-hjerner og professionelle.",
   "Et aussi": "Og desuden",
-  "Cinq autres fonctions": "Fem funktioner mere",
   "qui te font gagner du temps.": "der sparer dig tid.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Rejsetid, restaurant, afstemninger, prioriteter, analyser: alt, hvad du har brug for, uden at jonglere mellem 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 temaer · 7 appikoner",
   "Choisis l'ambiance qui te": "Vælg den stemning, der",
   "ressemble.": "passer til dig.",
@@ -13358,7 +13356,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå dette filter til for at se de løb og kampe, du følger, på kortet.",
   "Crée des sous-dossiers dans tes dossiers.": "Opret undermapper i dine mapper.",
   "Nouveau sous-dossier": "Ny undermappe",
-  "17 décembre 2026": "17. december 2026"
+  "17 décembre 2026": "17. december 2026",
+  "D'autres fonctions": "Flere funktioner,",
+  "Tout est dans la même app.": "Det hele i én app."
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -13571,9 +13571,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "en de focusplanner voor iOS, in één.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar voegt je agenda's samen, optimaliseert je tijd met intelligentie op het apparaat (Pulse Brain), regelt schoolvakanties en brugdagen en helpt je terug op koers als je afdwaalt. Het beste alternatief voor Apple Agenda voor studenten, ADHD-breinen en professionals.",
   "Et aussi": "En ook",
-  "Cinq autres fonctions": "Vijf andere functies",
   "qui te font gagner du temps.": "die je tijd besparen.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Reistijd, restaurant, peilingen, prioriteiten, analyses: alles wat je nodig hebt, zonder te schakelen tussen 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 thema's · 7 app-iconen",
   "Choisis l'ambiance qui te": "Kies de sfeer die",
   "ressemble.": "bij je past.",
@@ -14252,7 +14250,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zet dit filter aan om de races en wedstrijden die je kijkt op de kaart te zien.",
   "Crée des sous-dossiers dans tes dossiers.": "Maak submappen in je mappen.",
   "Nouveau sous-dossier": "Nieuwe submap",
-  "17 décembre 2026": "17 december 2026"
+  "17 décembre 2026": "17 december 2026",
+  "D'autres fonctions": "Meer functies",
+  "Tout est dans la même app.": "Alles in één app."
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -14465,9 +14465,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "ja iOS:n keskittymissuunnittelija, yhdessä.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar yhdistää kalenterisi, optimoi aikasi laitteella toimivalla älyllä (Pulse Brain), hoitaa koululomat ja siltapäivät ja auttaa pääsemään takaisin raiteille, kun ajatus harhailee. Paras vaihtoehto Applen Kalenterille opiskelijoille, ADHD-aivoille ja ammattilaisille.",
   "Et aussi": "Ja lisäksi",
-  "Cinq autres fonctions": "Viisi muuta ominaisuutta",
   "qui te font gagner du temps.": "jotka säästävät aikaasi.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Matka-aika, ravintola, kyselyt, prioriteetit, analyysit: kaikki, mitä tarvitset, ilman viiden sovelluksen välillä pomppimista.",
   "28 thèmes · 7 icônes d'app": "28 teemaa · 7 sovelluskuvaketta",
   "Choisis l'ambiance qui te": "Valitse tunnelma, joka",
   "ressemble.": "sopii sinulle.",
@@ -15146,7 +15144,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Ota tämä suodatin käyttöön, niin näet katsomasi kisat ja ottelut kartalla.",
   "Crée des sous-dossiers dans tes dossiers.": "Luo alikansioita kansioihisi.",
   "Nouveau sous-dossier": "Uusi alikansio",
-  "17 décembre 2026": "17. joulukuuta 2026"
+  "17 décembre 2026": "17. joulukuuta 2026",
+  "D'autres fonctions": "Lisää ominaisuuksia,",
+  "Tout est dans la même app.": "Kaikki samassa sovelluksessa."
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -15359,9 +15359,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "ומתכנן הריכוז ל-iOS, הכול ביחד.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar מאחד את כל לוחות השנה שלך, מייעל את הזמן שלך בעזרת בינה שרצה על המכשיר (Pulse Brain), מטפל בחופשות בית הספר ובסופי שבוע ארוכים, ומחזיר אותך למסלול כשאתה מתפזר. החלופה הכי טובה ל-Apple Calendar לסטודנטים, למוחות עם ADHD ולאנשי מקצוע.",
   "Et aussi": "ועוד",
-  "Cinq autres fonctions": "חמישה פיצ'רים נוספים",
   "qui te font gagner du temps.": "שחוסכים לך זמן.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "דרך, מסעדות, סקרים, סדרי עדיפויות, ניתוחים: כל מה שצריך, בלי לקפוץ בין 5 אפליקציות.",
   "28 thèmes · 7 icônes d'app": "28 ערכות נושא · 7 אייקונים לאפליקציה",
   "Choisis l'ambiance qui te": "בחרו את האווירה",
   "ressemble.": "שמתאימה לכם.",
@@ -16040,7 +16038,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "הפעלת המסנן הזה מציגה על המפה את המרוצים והמשחקים שבצפייה שלך.",
   "Crée des sous-dossiers dans tes dossiers.": "יצירת תיקיות משנה בתוך התיקיות שלך.",
   "Nouveau sous-dossier": "תיקיית משנה חדשה",
-  "17 décembre 2026": "17 בדצמבר 2026"
+  "17 décembre 2026": "17 בדצמבר 2026",
+  "D'autres fonctions": "עוד פיצ'רים",
+  "Tout est dans la même app.": "הכול באפליקציה אחת."
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -16253,9 +16253,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "और iOS का फ़ोकस प्लानर, सब एक में।",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar तुम्हारे सारे कैलेंडर एक जगह लाता है, डिवाइस पर चलने वाली समझ (Pulse Brain) से तुम्हारा समय सँवारता है, स्कूल की छुट्टियाँ और लंबे वीकेंड सँभालता है, और भटकने पर तुम्हें वापस ट्रैक पर लाता है। विद्यार्थियों, ADHD वाले दिमागों और प्रोफ़ेशनल्स के लिए Apple Calendar का सबसे अच्छा विकल्प।",
   "Et aussi": "और भी",
-  "Cinq autres fonctions": "पाँच और फ़ीचर",
   "qui te font gagner du temps.": "जो तुम्हारा समय बचाते हैं।",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "सफ़र, रेस्तरां, सर्वे, प्राथमिकताएँ, विश्लेषण: जो कुछ चाहिए, 5 ऐप के बीच भागे बिना।",
   "28 thèmes · 7 icônes d'app": "28 थीम · 7 ऐप आइकन",
   "Choisis l'ambiance qui te": "वह माहौल चुनो जो",
   "ressemble.": "तुम जैसा हो।",
@@ -16934,7 +16932,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "आप जो रेस और मैच देखते हैं, उन्हें मैप पर देखने के लिए यह फ़िल्टर चालू करें।",
   "Crée des sous-dossiers dans tes dossiers.": "अपने फ़ोल्डर के अंदर सबफ़ोल्डर बनाएँ।",
   "Nouveau sous-dossier": "नया सबफ़ोल्डर",
-  "17 décembre 2026": "17 दिसंबर 2026"
+  "17 décembre 2026": "17 दिसंबर 2026",
+  "D'autres fonctions": "और भी फ़ीचर",
+  "Tout est dans la même app.": "सब कुछ एक ही ऐप में।"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -17147,9 +17147,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "és az iOS fókusztervező, egyben.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "A Pulse Calendar összefésüli a naptáraidat, eszközön futó intelligenciával (Pulse Brain) optimalizálja az idődet, kezeli az iskolai szüneteket és a hosszú hétvégéket, és visszaterel, ha elkalandozol. A legjobb Apple Calendar alternatíva diákoknak, ADHD-s agyaknak és profiknak.",
   "Et aussi": "És még",
-  "Cinq autres fonctions": "Még öt funkció,",
-  "qui te font gagner du temps.": "amivel időt nyersz.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Útvonal, étterem, szavazások, prioritások, elemzések: minden, amire szükséged van, anélkül hogy 5 app között ugrálnál.",
+  "qui te font gagner du temps.": "amikkel időt nyersz.",
   "28 thèmes · 7 icônes d'app": "28 téma · 7 appikon",
   "Choisis l'ambiance qui te": "Válaszd azt a hangulatot, ami",
   "ressemble.": "rád hasonlít.",
@@ -17828,7 +17826,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Kapcsold be ezt a szűrőt, és a térképen látod a versenyeket és meccseket, amelyeket nézel.",
   "Crée des sous-dossiers dans tes dossiers.": "Hozz létre almappákat a mappáidban.",
   "Nouveau sous-dossier": "Új almappa",
-  "17 décembre 2026": "2026. december 17."
+  "17 décembre 2026": "2026. december 17.",
+  "D'autres fonctions": "További funkciók,",
+  "Tout est dans la même app.": "Minden egy appban."
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -18041,9 +18041,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "dan perencana fokus iOS, semuanya jadi satu.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar menggabungkan kalendermu, mengoptimalkan waktumu dengan kecerdasan di perangkat (Pulse Brain), mengatur libur sekolah + hari libur jembatan, dan menarikmu kembali fokus saat kamu mulai lepas. Alternatif Apple Calendar terbaik untuk pelajar, otak ADHD, dan profesional.",
   "Et aussi": "Dan juga",
-  "Cinq autres fonctions": "Lima fitur lainnya",
   "qui te font gagner du temps.": "yang menghemat waktumu.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Perjalanan, restoran, polling, prioritas, analisis: semua yang kamu butuhkan, tanpa gonta-ganti 5 app.",
   "28 thèmes · 7 icônes d'app": "28 tema · 7 ikon app",
   "Choisis l'ambiance qui te": "Pilih suasana yang",
   "ressemble.": "cocok denganmu.",
@@ -18722,7 +18720,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Aktifkan filter ini untuk melihat balapan dan pertandingan yang kamu tonton di peta.",
   "Crée des sous-dossiers dans tes dossiers.": "Buat subfolder di dalam foldermu.",
   "Nouveau sous-dossier": "Subfolder baru",
-  "17 décembre 2026": "17 Desember 2026"
+  "17 décembre 2026": "17 Desember 2026",
+  "D'autres fonctions": "Fitur lainnya",
+  "Tout est dans la même app.": "Semuanya dalam satu aplikasi."
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -18935,9 +18935,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "dan perancang fokus iOS, bersatu dalam satu.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar menggabungkan kalendar kamu, mengoptimumkan masa kamu dengan kecerdasan pada peranti (Pulse Brain), mengurus cuti sekolah + cuti sambung, dan membantu kamu kembali fokus bila kamu mula hilang tumpuan. Alternatif Apple Calendar terbaik untuk pelajar, otak ADHD dan profesional.",
   "Et aussi": "Dan juga",
-  "Cinq autres fonctions": "Lima ciri lain",
   "qui te font gagner du temps.": "yang menjimatkan masa kamu.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Perjalanan, restoran, tinjauan, keutamaan, analisis: semua yang kamu perlukan, tanpa bertukar antara 5 app.",
   "28 thèmes · 7 icônes d'app": "28 tema · 7 ikon app",
   "Choisis l'ambiance qui te": "Pilih suasana yang",
   "ressemble.": "sesuai dengan kamu.",
@@ -19616,7 +19614,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Hidupkan penapis ini untuk melihat perlumbaan dan perlawanan yang anda tonton pada peta.",
   "Crée des sous-dossiers dans tes dossiers.": "Cipta subfolder di dalam folder anda.",
   "Nouveau sous-dossier": "Subfolder baharu",
-  "17 décembre 2026": "17 Disember 2026"
+  "17 décembre 2026": "17 Disember 2026",
+  "D'autres fonctions": "Ciri lain",
+  "Tout est dans la même app.": "Semuanya dalam satu app."
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -19829,9 +19829,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "og fokusplanleggeren for iOS, samlet på ett sted.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar slår sammen kalenderne dine, optimaliserer tiden din med intelligens på enheten (Pulse Brain), håndterer skoleferier + klemdager, og henter deg tilbake i fokus når du mister tråden. Det beste alternativet til Apple Calendar for studenter, ADHD-hjerner og proffer.",
   "Et aussi": "Og dessuten",
-  "Cinq autres fonctions": "Fem funksjoner til",
   "qui te font gagner du temps.": "som sparer deg tid.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Reise, restauranter, avstemninger, prioriteringer, analyser: alt du trenger, uten å sjonglere 5 apper.",
   "28 thèmes · 7 icônes d'app": "28 temaer · 7 appikoner",
   "Choisis l'ambiance qui te": "Velg stemningen som",
   "ressemble.": "passer deg.",
@@ -20510,7 +20508,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå på dette filteret for å se løpene og kampene du følger, på kartet.",
   "Crée des sous-dossiers dans tes dossiers.": "Lag undermapper i mappene dine.",
   "Nouveau sous-dossier": "Ny undermappe",
-  "17 décembre 2026": "17. desember 2026"
+  "17 décembre 2026": "17. desember 2026",
+  "D'autres fonctions": "Flere funksjoner",
+  "Tout est dans la même app.": "Alt i én app."
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -20723,9 +20723,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "i planer skupienia na iOS, w jednym.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar łączy Twoje kalendarze, optymalizuje Twój czas dzięki inteligencji działającej na urządzeniu (Pulse Brain), obsługuje ferie szkolne i długie weekendy oraz pomaga Ci wrócić do skupienia, gdy odpływasz. Najlepsza alternatywa dla Apple Calendar dla studentów, osób z ADHD i profesjonalistów.",
   "Et aussi": "A także",
-  "Cinq autres fonctions": "Pięć innych funkcji",
   "qui te font gagner du temps.": "które oszczędzają Twój czas.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Dojazd, restauracje, ankiety, priorytety, analizy: wszystko, czego potrzebujesz, bez żonglowania 5 aplikacjami.",
   "28 thèmes · 7 icônes d'app": "28 motywów · 7 ikon aplikacji",
   "Choisis l'ambiance qui te": "Wybierz klimat, który",
   "ressemble.": "do Ciebie pasuje.",
@@ -21404,7 +21402,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Włącz ten filtr, aby zobaczyć na mapie wyścigi i mecze, które oglądasz.",
   "Crée des sous-dossiers dans tes dossiers.": "Twórz podfoldery w swoich folderach.",
   "Nouveau sous-dossier": "Nowy podfolder",
-  "17 décembre 2026": "17 grudnia 2026"
+  "17 décembre 2026": "17 grudnia 2026",
+  "D'autres fonctions": "Więcej funkcji,",
+  "Tout est dans la même app.": "Wszystko w jednej aplikacji."
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -21617,9 +21617,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "și plannerul de concentrare pentru iOS, toate într-una.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar îți unește calendarele, îți optimizează timpul cu o inteligență care rulează pe dispozitiv (Pulse Brain), gestionează vacanțele școlare și minivacanțele și te readuce la concentrare când te pierzi. Cea mai bună alternativă la Apple Calendar pentru studenți, persoane cu ADHD și profesioniști.",
   "Et aussi": "Și încă",
-  "Cinq autres fonctions": "Alte cinci funcții",
   "qui te font gagner du temps.": "care îți fac timp.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Traseu, restaurante, sondaje, priorități, analize: tot ce ai nevoie, fără să jonglezi între 5 aplicații.",
   "28 thèmes · 7 icônes d'app": "28 de teme · 7 pictograme de aplicație",
   "Choisis l'ambiance qui te": "Alege atmosfera care",
   "ressemble.": "ți se potrivește.",
@@ -22298,7 +22296,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activează acest filtru ca să vezi pe hartă cursele și meciurile la care te uiți.",
   "Crée des sous-dossiers dans tes dossiers.": "Creează subdosare în dosarele tale.",
   "Nouveau sous-dossier": "Subfolder nou",
-  "17 décembre 2026": "17 decembrie 2026"
+  "17 décembre 2026": "17 decembrie 2026",
+  "D'autres fonctions": "Alte funcții",
+  "Tout est dans la même app.": "Totul în aceeași aplicație."
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -22511,9 +22511,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "a plánovač sústredenia pre iOS, všetko v jednom.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar spája tvoje kalendáre, optimalizuje tvoj čas pomocou inteligencie priamo v zariadení (Pulse Brain), zvláda školské prázdniny a predĺžené víkendy a vráti ťa k sústredeniu, keď odbočíš. Najlepšia alternatíva k Apple Calendar pre študentov, ľudí s ADHD a profesionálov.",
   "Et aussi": "A tiež",
-  "Cinq autres fonctions": "Päť ďalších funkcií",
   "qui te font gagner du temps.": "ktoré ti šetria čas.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Cesta, reštaurácie, ankety, priority, analýzy: všetko, čo potrebuješ, bez žonglovania s 5 appkami.",
   "28 thèmes · 7 icônes d'app": "28 tém · 7 ikon appky",
   "Choisis l'ambiance qui te": "Vyber si atmosféru, ktorá",
   "ressemble.": "sa k tebe hodí.",
@@ -23192,7 +23190,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zapni tento filter a na mape uvidíš preteky a zápasy, ktoré sleduješ.",
   "Crée des sous-dossiers dans tes dossiers.": "Vytváraj podpriečinky vo svojich priečinkoch.",
   "Nouveau sous-dossier": "Nový podpriečinok",
-  "17 décembre 2026": "17. decembra 2026"
+  "17 décembre 2026": "17. decembra 2026",
+  "D'autres fonctions": "Ďalšie funkcie,",
+  "Tout est dans la même app.": "Všetko v jednej appke."
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -23405,9 +23405,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "och fokusplaneraren för iOS, allt i ett.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar slår ihop dina kalendrar, optimerar din tid med intelligens på enheten (Pulse Brain), hanterar skollov och klämdagar och får dig tillbaka i fokus när du tappar tråden. Det bästa alternativet till Apple Calendar för studenter, ADHD-hjärnor och proffs.",
   "Et aussi": "Och dessutom",
-  "Cinq autres fonctions": "Fem funktioner till",
   "qui te font gagner du temps.": "som sparar tid åt dig.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Restid, restauranger, omröstningar, prioriteringar, analyser: allt du behöver, utan att jonglera mellan 5 appar.",
   "28 thèmes · 7 icônes d'app": "28 teman · 7 appikoner",
   "Choisis l'ambiance qui te": "Välj stämningen som",
   "ressemble.": "passar dig.",
@@ -24086,7 +24084,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Slå på filtret för att se loppen och matcherna du tittar på på kartan.",
   "Crée des sous-dossiers dans tes dossiers.": "Skapa undermappar i dina mappar.",
   "Nouveau sous-dossier": "Ny undermapp",
-  "17 décembre 2026": "17 december 2026"
+  "17 décembre 2026": "17 december 2026",
+  "D'autres fonctions": "Fler funktioner",
+  "Tout est dans la même app.": "Allt i samma app."
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -24299,9 +24299,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "และตัววางแผนโฟกัสบน iOS รวมอยู่ในที่เดียว",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar รวมปฏิทินของคุณ จัดสรรเวลาด้วยความฉลาดบนอุปกรณ์ (Pulse Brain) จัดการวันหยุดโรงเรียนและวันหยุดต่อเนื่อง และดึงคุณกลับมาโฟกัสเมื่อเริ่มหลุด เป็นทางเลือกแทน Apple Calendar ที่ดีที่สุดสำหรับนักเรียนนักศึกษา คนที่มีสมองแบบ ADHD และมืออาชีพ",
   "Et aussi": "และยังมี",
-  "Cinq autres fonctions": "อีกห้าฟีเจอร์",
   "qui te font gagner du temps.": "ที่ช่วยประหยัดเวลา",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "การเดินทาง ร้านอาหาร โพล ลำดับความสำคัญ การวิเคราะห์ ทุกอย่างที่คุณต้องการ โดยไม่ต้องสลับไปมาระหว่าง 5 แอป",
   "28 thèmes · 7 icônes d'app": "28 ธีม · ไอคอนแอป 7 แบบ",
   "Choisis l'ambiance qui te": "เลือกบรรยากาศที่",
   "ressemble.": "เป็นคุณ",
@@ -24980,7 +24978,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "เปิดตัวกรองนี้เพื่อดูการแข่งขันที่คุณติดตามชมบนแผนที่",
   "Crée des sous-dossiers dans tes dossiers.": "สร้างโฟลเดอร์ย่อยในโฟลเดอร์ของคุณ",
   "Nouveau sous-dossier": "โฟลเดอร์ย่อยใหม่",
-  "17 décembre 2026": "17 ธันวาคม 2026"
+  "17 décembre 2026": "17 ธันวาคม 2026",
+  "D'autres fonctions": "ฟีเจอร์อื่น ๆ",
+  "Tout est dans la même app.": "ทุกอย่างอยู่ในแอปเดียว"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -25193,9 +25193,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "і планувальник фокусу для iOS в одному.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar об'єднує твої календарі, оптимізує твій час за допомогою інтелекту на пристрої (Pulse Brain), враховує шкільні канікули та мости й повертає тебе до фокусу, коли ти відволікаєшся. Найкраща альтернатива Apple Calendar для студентів, людей з СДУГ і професіоналів.",
   "Et aussi": "І ще",
-  "Cinq autres fonctions": "Ще п'ять функцій,",
   "qui te font gagner du temps.": "які заощаджують твій час.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Дорога, ресторани, опитування, пріоритети, аналітика: усе потрібне без жонглювання п'ятьма застосунками.",
   "28 thèmes · 7 icônes d'app": "28 тем · 7 іконок застосунку",
   "Choisis l'ambiance qui te": "Обери настрій, який",
   "ressemble.": "тобі до душі.",
@@ -25874,7 +25872,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Увімкни цей фільтр, щоб бачити на карті перегони й матчі, які дивишся.",
   "Crée des sous-dossiers dans tes dossiers.": "Створюй підпапки у своїх папках.",
   "Nouveau sous-dossier": "Нова вкладена папка",
-  "17 décembre 2026": "17 грудня 2026"
+  "17 décembre 2026": "17 грудня 2026",
+  "D'autres fonctions": "Інші функції,",
+  "Tout est dans la même app.": "Усе в одному застосунку."
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -26087,9 +26087,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "以及 iOS 專注規劃工具，三合一。",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar 整合你的所有行事曆，以裝置端智慧（Pulse Brain）優化你的時間，處理學校假期與連假橋接日，並在你分心時幫你重新專注。對學生、ADHD 族群與上班族來說，是 Apple 行事曆的最佳替代選擇。",
   "Et aussi": "還有",
-  "Cinq autres fonctions": "另外五項功能",
   "qui te font gagner du temps.": "幫你省下更多時間。",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "通勤、餐廳、投票、優先順序、分析，你需要的全都有，不必在 5 個 App 之間來回切換。",
   "28 thèmes · 7 icônes d'app": "28 款主題 · 7 款 App 圖示",
   "Choisis l'ambiance qui te": "選一個",
   "ressemble.": "最像你的風格。",
@@ -26768,7 +26766,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "開啟這個篩選，就能在地圖上看到你觀看的賽事。",
   "Crée des sous-dossiers dans tes dossiers.": "在檔案夾裡建立子檔案夾。",
   "Nouveau sous-dossier": "新增子資料夾",
-  "17 décembre 2026": "2026年12月17日"
+  "17 décembre 2026": "2026年12月17日",
+  "D'autres fonctions": "更多功能",
+  "Tout est dans la même app.": "全都在同一個 App 裡。"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -26981,9 +26981,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "i el planificador de concentració per a iOS, tot en un.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar fusiona els teus calendaris, optimitza el teu temps amb una intel·ligència al dispositiu (Pulse Brain), gestiona les vacances escolars i els ponts, i et recentra quan et despistes. La millor alternativa al Calendari d'Apple per a estudiants, persones amb TDAH i professionals.",
   "Et aussi": "I també",
-  "Cinq autres fonctions": "Cinc funcions més",
   "qui te font gagner du temps.": "que et fan guanyar temps.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Trajecte, restaurant, sondejos, prioritats, anàlisis: tot el que necessites, sense saltar entre 5 apps.",
   "28 thèmes · 7 icônes d'app": "28 temes · 7 icones d'app",
   "Choisis l'ambiance qui te": "Tria l'ambient que et",
   "ressemble.": "representi.",
@@ -27662,7 +27660,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Activa aquest filtre per veure al mapa les curses i els partits que mires.",
   "Crée des sous-dossiers dans tes dossiers.": "Crea subcarpetes dins de les teves carpetes.",
   "Nouveau sous-dossier": "Subcarpeta nova",
-  "17 décembre 2026": "17 de desembre del 2026"
+  "17 décembre 2026": "17 de desembre del 2026",
+  "D'autres fonctions": "Més funcions",
+  "Tout est dans la même app.": "Tot en la mateixa app."
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -27875,9 +27875,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "i planer fokusa za iOS, sve u jednom.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar spaja tvoje kalendare, optimizira tvoje vrijeme pomoću inteligencije na uređaju (Pulse Brain), vodi računa o školskim praznicima i produženim vikendima te te vraća na pravi put kad se izgubiš. Najbolja alternativa Appleovu Kalendaru za studente, osobe s ADHD-om i profesionalce.",
   "Et aussi": "I još",
-  "Cinq autres fonctions": "Pet drugih značajki",
   "qui te font gagner du temps.": "koje ti štede vrijeme.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Put, restoran, ankete, prioriteti, analize: sve što ti treba, bez žongliranja između 5 aplikacija.",
   "28 thèmes · 7 icônes d'app": "28 tema · 7 ikona aplikacije",
   "Choisis l'ambiance qui te": "Odaberi atmosferu koja",
   "ressemble.": "te predstavlja.",
@@ -28556,7 +28554,9 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Uključi ovaj filtar i na karti vidi utrke i utakmice koje gledaš.",
   "Crée des sous-dossiers dans tes dossiers.": "Stvaraj podmape u svojim mapama.",
   "Nouveau sous-dossier": "Nova podmapa",
-  "17 décembre 2026": "17. prosinca 2026."
+  "17 décembre 2026": "17. prosinca 2026.",
+  "D'autres fonctions": "Još značajki",
+  "Tout est dans la même app.": "Sve u jednoj aplikaciji."
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -28769,9 +28769,7 @@ window.PC_I18N = {
   "et le focus planner iOS — réunis.": "a plánovač soustředění pro iOS, to vše v jednom.",
   "Pulse Calendar fusionne tes calendriers, optimise ton temps avec une intelligence on-device (Pulse Brain), gère les vacances scolaires + ponts, et te recentre quand tu décroches. La meilleure alternative à Apple Calendar pour les étudiants, les cerveaux TDAH et les pros.": "Pulse Calendar spojí tvé kalendáře, optimalizuje tvůj čas pomocí inteligence v zařízení (Pulse Brain), pohlídá školní prázdniny i prodloužené víkendy a vrátí tě zpátky na cestu, když se ztratíš. Nejlepší alternativa ke Kalendáři od Applu pro studenty, lidi s ADHD i profíky.",
   "Et aussi": "A také",
-  "Cinq autres fonctions": "Dalších pět funkcí",
   "qui te font gagner du temps.": "které ti ušetří čas.",
-  "Trajet, resto, sondages, priorités, analyses — tout ce dont tu as besoin, sans jongler entre 5 apps.": "Cesta, restaurace, ankety, priority, analýzy: všechno, co potřebuješ, bez přeskakování mezi 5 aplikacemi.",
   "28 thèmes · 7 icônes d'app": "28 motivů · 7 ikon aplikace",
   "Choisis l'ambiance qui te": "Vyber si náladu, která",
   "ressemble.": "ti sedí.",
@@ -29450,6 +29448,8 @@ window.PC_I18N = {
   "Allume ce filtre pour voir sur la carte les courses et les matchs que tu regardes.": "Zapni tento filtr a uvidíš na mapě závody a zápasy, které sleduješ.",
   "Crée des sous-dossiers dans tes dossiers.": "Vytvářej podsložky ve svých složkách.",
   "Nouveau sous-dossier": "Nová podsložka",
-  "17 décembre 2026": "17. prosince 2026"
+  "17 décembre 2026": "17. prosince 2026",
+  "D'autres fonctions": "Další funkce,",
+  "Tout est dans la même app.": "Všechno v jedné aplikaci."
  }
 };
