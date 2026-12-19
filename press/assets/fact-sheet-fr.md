@@ -10,7 +10,7 @@
 - **Technologies Apple :** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Raccourcis, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Prix :** Gratuit · Pulse Pro 4,99 €/mois ou 29,99 €/an, ou 44,99 € une fois pour toutes · essai gratuit de 7 jours · Partage familial inclus · 21 modules complémentaires, tous inclus dans Pulse Pro ; 18 se vendent aussi à l'unité, Papiers et Échéances officielles sont gratuits, et Pulse Pilot est gratuit jusqu'à 3 éléments
 - **Langues :** 34
-- **Nouvelle version :** 2.4.1, décembre 2026
+- **Nouvelle version :** 2.4.0, décembre 2026
 - **App Store :** https://apps.apple.com/app/id6764295184
 - **Site :** https://pulsecalendar.app
 - **Contact presse :** contact@pulsecalendar.app
@@ -28,8 +28,7 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 - **Ce qui revient :** Pulse repère les rendez-vous qui reviennent et te prévient quand il est temps de reprendre rendez-vous.
 - **La météo dans ton agenda (WeatherKit) :** température et conditions de chaque jour, prévisions sur 10 jours, et un rappel pour décaler les sorties les jours de pluie.
 - **Des rappels refaits :** écris une phrase et la date se range toute seule, ta journée en un coup d'œil, tes rappels à côté de tes rendez-vous et dans tes widgets.
-- **Ask Pulse, un assistant qui connaît ton agenda :** demande-lui d'organiser ou de décaler, il te montre son plan et rien ne change avant ton accord. Un seul conseil par jour. Uniquement les modèles d'Apple ; il faut un appareil et une langue pris en charge par Apple Intelligence.
-- **Lieux (Pulse Pro) :** les adresses de tes rendez-vous sur une carte, les endroits où tu veux aller, une journée organisée par quartier, et un globe avec tes pays et tes vols.
+- **Ask Pulse :** parle à ton agenda en langage naturel, avec l'IA d'Apple.
 - **21 modules complémentaires :** sport, notes de frais, horaires décalés, voyages, rendez-vous santé, classe et d'autres.
 - **Bloquer mes créneaux :** tes rendez-vous pro apparaissent en « Occupé » dans un calendrier partagé avec tes proches, sans titre ni lieu, sur les 30 prochains jours.
 - **Un vrai bureau sur iPad et Mac :** un écran Aujourd'hui qui résume ta journée, Organiser en colonnes, des panneaux qui se referment.

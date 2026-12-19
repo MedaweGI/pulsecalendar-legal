@@ -8,26 +8,6 @@ import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 PRO = "pro"
 V = [
- dict(v="2.4.1", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
-  t="Un assistant qui connaît ton agenda.", img="assistant", items=[
-  ("Conseil du jour", "", "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour."),
-  ("Un plan à valider", "", "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord."),
-  ("Ce que Pulse sait de toi", "", "Tes règles, comme « pas de rendez-vous avant 10 h ». Tu choisis ce que Pulse peut lire, et tu peux tout effacer. Santé est désactivé au départ."),
-  ("À côté de ton agenda", "iPad · Mac", "Sur grand écran, l'assistant s'ouvre dans une colonne à droite."),
-  ("Ta semaine qui arrive", PRO, "Ta plus grosse journée à venir, et ce que tu peux déplacer pour l'alléger. Seulement ce qui ne dépend que de toi."),
-  ("Il y a un an, à cette période", "", "Ce que tu fais chaque année et qui n'est pas encore prévu, avec une date où tu es libre."),
-  ("À voir", PRO, "Note les endroits où tu veux aller. Pulse te propose d'y passer quand tu es libre et tout près."),
-  ("Ma journée sur place", PRO, "Pulse répartit tes lieux à voir par jour et par quartier, puis les ajoute à ton agenda."),
-  ("Listes à deux", PRO, "Une liste de lieux à voir avec quelqu’un. Chacun ajoute et met un cœur, Pulse trouve quand vous êtes libres."),
-  ("Mon globe", PRO, "Les pays de tes rendez-vous se colorent, et tes vols se dessinent en pointillé."),
-  ("Voyages", PRO, "Tes séjours se regroupent par destination, et le trajet de tes vols apparaît sur la carte. Choisis une année pour ne voir qu'elle."),
-  ("Ma carte", PRO, "Les lieux où tu vas, sur une vraie carte. Tu choisis la période et la catégorie."),
-  ("Prochain voyage", PRO, "Dans combien de jours tu pars, tes dates et le décalage horaire."),
-  ("Infos du lieu", "", "Le téléphone et le site d'un restaurant ou d'un musée, dans la fiche du rendez-vous. À partir d'iOS 18, la fiche de Plans montre aussi les horaires."),
-  ("Chaîne", "", "Choisis la chaîne d'un match ou d'une course que tu regardes, même dans un autre pays. Son logo s'affiche dans ton agenda."),
-  ("Itinéraire du vol", "", "Choisis tes aéroports, ou prends ton billet en photo : il est lu sur ton appareil et Pulse ne garde que les deux aéroports."),
-  ("Semaine", "Apple Watch", "La semaine en haut, les rendez-vous du jour choisi en dessous."),
- ]),
  dict(v="2.4.0", iso="2026-12-17", date="17 décembre 2026", dev="iPhone · iPad · Mac",
   t="Tes lieux sur une carte.", img="places", items=[
   ("Lieux", PRO, "Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Les catégories s'ouvrent sur le côté : touches-en une ou plusieurs, la carte suit. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus. Le même endroit écrit autrement ne fait plus qu'une ligne. Une course ou un match à la télé ne compte pas comme un lieu visité, sauf si tu dis que tu y vas."),

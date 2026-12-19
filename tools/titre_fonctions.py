@@ -20,8 +20,9 @@ T = {
 }
 HU = {"hu": "amikkel időt nyersz."}   # « amivel » accordait avec « öt funkció », au singulier
 p = R/"shared/i18n-data.js"; src = p.read_text(encoding="utf-8"); a = src.index("{", src.index("window.PC_I18N")); D, n = json.JSONDecoder().raw_decode(src[a:])
-assert set(T) == set(D), set(T) ^ set(D)
+assert set(T) | {"en-US"} == set(D), set(T) ^ set(D)   # en-US ne porte que ses écarts avec l'anglais
 for l, d in D.items():
+    if l == "en-US": continue
     t = T[l]; d.pop(OT, None); d.pop(OS, None); d[NT], d[NS] = t[0], t[1]
     if len(t) > 2 or l in HU: assert SP in d; d[SP] = t[2] if len(t) > 2 else HU[l]
 p.write_text(src[:a] + json.dumps(D, ensure_ascii=False, indent=1) + src[a+n:], encoding="utf-8")
@@ -29,4 +30,4 @@ p = R/"index.html"; s = p.read_text(encoding="utf-8")
 if OT in s:
     assert s.count(OT) == 1 and s.count(OS) == 1
     p.write_text(s.replace(OT, NT).replace(OS, NS), encoding="utf-8")
-print("titre sans nombre", len(D), "langues")
+print("titre sans nombre", len(T), "langues")

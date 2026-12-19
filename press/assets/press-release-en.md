@@ -1,16 +1,16 @@
 # Press release
 
-## Pulse Calendar 2.4.1: your appointments, nothing forgotten
+## Pulse Calendar 2.4.0: your appointments, nothing forgotten
 
-**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.4.1 comes to the App Store in December 2026.
+**Paris, December 2026.** Pulse Calendar, the calendar for iPhone, iPad, Mac and Apple Watch, is now built around your appointments. Share a booking confirmation and it becomes an event, with the date, the place and what to bring. Version 2.4.0 comes to the App Store in December 2026.
 
 The day before, Pulse gets you ready: a checklist of the documents to take and your note from last time, right on the appointment. On the day, it tells you when to leave, by car, on foot or by transit, with a Live Activity on the Lock Screen (Pulse Pro). Afterwards, it notices what comes back, like the dentist or a car service, and reminds you to book the next one.
 
-Version 2.4.1 brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute, and needs a device and a language that support Apple Intelligence.
+Version 2.4.0 brings Places, included in Pulse Pro. The addresses of your past appointments appear on a map, with their names. Pick a category, such as restaurants or health, and the map follows. In Analysis, the bigger the circle, the more often you go: tap one to learn more. The same place written two different ways counts as one, and a race or a match you watch on TV doesn't count as a place you visited unless you say so. The On TV filter shows the circuits and stadiums of what you watch.
 
-Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, and a globe with your countries and flights. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.
+Pulse also tells you who you were with, when and where, from your guests and from titles such as "Lunch with Emma". Two new widgets show your free time: one for this week, the other for the next five. In Year, your time off and public holidays stand out without opening a single month. For an appointment far from home, the flight tab gives an estimated flight time. Search finds an appointment despite capitals, accents and small typos, and you can rename, recategorize or delete several at once. Notes now take subfolders. On iPad and Mac, move the pointer or Apple Pencil over an appointment and its details appear beside it.
 
-It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map.
+It builds on 2.3.18, which brought Workouts, a module with 39 sports and guided workouts, and a Month where the selected day looks like a calendar page. On Mac, 2.4.0 includes everything from 2.3.18.
 
 ### What Pulse does
 - Turns a booking confirmation or a screenshot into an event, with what to bring.

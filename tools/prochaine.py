@@ -100,30 +100,24 @@ for l in D:
     if k0 in D[l]: D[l][f"Voir les {tot} fonctions"] = re.sub(r"\d{3}", str(tot), D[l].pop(k0))   # le japonais disait encore 182
 wr("shared/i18n-data.js", src[:a]+json.dumps(D, ensure_ascii=False, indent=1)+src[b:])
 
-# ---- Accueil : l'assistant, avant les widgets
-s = rd("index.html"); s = s.replace(f"Voir les {old} fonctions", f"Voir les {tot} fonctions"); w = "<!-- ===== WIDGETS ===== -->"; assert s.count(w) == 1
-s = s.replace(w, f'''<!-- ===== ASSISTANT ===== -->
-<section class="block" id="assistant">
-  <div class="reveal">
-    <span class="section-eyebrow">Ask Pulse</span>
-    <h2 class="section-title">{E(FR[0], quote=False)}</h2>
-    <p class="section-sub">{E(FR[4], quote=False)}</p>
-    <p class="section-sub home-ia">{E(IA['fr'], quote=False)}</p>
-  </div>
-  <div class="home-assistant reveal" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div><img class="screen-photo" src="/assets/screens/assistant.jpg?v=16" alt="" loading="lazy" decoding="async"/></div></div></div>
-</section>
-
-{w}'''); wr("index.html", s)
+# ---- Accueil : l'assistant, premier téléphone de « D'autres fonctions » (neuf : la dernière ligne est centrée)
+s = rd("index.html"); s = s.replace(f"Voir les {old} fonctions", f"Voir les {tot} fonctions")
+s, n = re.subn(r"(shared/home\.css\?v=apple|src/PhoneFrame\.js\?v=apple)(\d+)", lambda m: m[1]+str(int(m[2])+1), s); assert n == 2, n; wr("index.html", s)
+for f, src_ in (("src/PhoneFrame.jsx", "'/assets/screens/assistant.jpg?v=15'"), ("src/PhoneFrame.js", 'PCSrc("assistant")')):
+    s = rd(f); a = "const GALLERY_FEATURES = [\n"; assert s.count(a) == 1
+    s = s.replace(a, a + f"  {{\n    eyebrow: \"Ask Pulse\",\n    title: {json.dumps(FR[0], ensure_ascii=False)},\n    desc: {json.dumps(FR[4], ensure_ascii=False)},\n    note: {json.dumps(IA['fr'], ensure_ascii=False)},\n    img: {src_}\n  }},\n")
+    if f.endswith("x"): a = "              <p>{feat.desc}</p>\n"; b = a + "              {feat.note && <p className=\"gallery-note\">{feat.note}</p>}\n"
+    else: a = 'React.createElement("p", null, feat.desc)'; b = a + ', feat.note && /* @__PURE__ */ React.createElement("p", { className: "gallery-note" }, feat.note)'
+    assert s.count(a) == 1, (f, s.count(a)); wr(f, s.replace(a, b))
 s = rd("shared/home.css")
-if ".home-assistant" not in s:
-    wr("shared/home.css", s.rstrip()+"""
-
-/* Assistant (accueil) : le téléphone seul, centré sous le texte */
-.home-assistant { width: 241px; height: 515px; margin: 36px auto 0; direction: ltr; }
-.section-sub.home-ia { font-size: 15px; margin-top: 10px; }
-.home-assistant > .iphone { transform: scale(.7); transform-origin: top left; }
-""")
-    s = rd("index.html"); s, n = re.subn(r"(shared/home\.css\?v=apple)(\d+)", lambda m: m[1]+str(int(m[2])+1), s); assert n; wr("index.html", s)
+for a, b in ((".gallery-track { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; align-items: start; }",
+              ".gallery-track { --n: 5; --g: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--g); align-items: flex-start; }"),
+             (".gallery-card { display: flex;", ".gallery-card { flex: 0 0 calc((100% - (var(--n) - 1) * var(--g)) / var(--n) - .1px); min-width: 0; display: flex;"),
+             ("{ .gallery-track { grid-template-columns: repeat(3, 1fr); gap: 40px; } }", "{ .gallery-track { --n: 3; --g: 40px; } }"),
+             (".gallery-track { grid-template-columns: 1fr; gap: 50px; }", ".gallery-track { --n: 1; --g: 50px; }"),
+             (".gallery-meta p { font-size: 13.5px; color: var(--text-2); line-height: 1.5; }", ".gallery-meta p { font-size: 13.5px; color: var(--text-2); line-height: 1.5; }\n  .gallery-meta .gallery-note { font-size: 12px; margin-top: 8px; }")):
+    assert s.count(a) == 1, a; s = s.replace(a, b)
+wr("shared/home.css", s)
 
 # ---- Presse, en anglais et en français
 PE = ["brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute, and needs a device and a language that support Apple Intelligence.",

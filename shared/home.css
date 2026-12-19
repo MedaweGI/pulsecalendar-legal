@@ -1453,8 +1453,3 @@
   .badge-appstore:hover { transform: translateY(-2px); }
   .badge-appstore img { height: 56px; width: auto; display: block; }
   .badge-appstore:focus-visible { outline: 2px solid #2997ff; outline-offset: 4px; border-radius: 10px; }
-
-/* Assistant (accueil) : le téléphone seul, centré sous le texte */
-.home-assistant { width: 241px; height: 515px; margin: 36px auto 0; direction: ltr; }
-.section-sub.home-ia { font-size: 15px; margin-top: 10px; }
-.home-assistant > .iphone { transform: scale(.7); transform-origin: top left; }

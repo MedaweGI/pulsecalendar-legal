@@ -10,7 +10,7 @@
 - **Apple technologies:** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Shortcuts, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 21 add-on modules, all included in Pulse Pro; 18 are also sold one by one, Documents and Official Deadlines are free, and Pulse Pilot is free for up to 3 items
 - **Languages:** 34
-- **New version:** 2.4.1, December 2026
+- **New version:** 2.4.0, December 2026
 - **App Store:** https://apps.apple.com/app/id6764295184
 - **Website:** https://pulsecalendar.app
 - **Press contact:** contact@pulsecalendar.app
@@ -28,8 +28,7 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **What comes back:** Pulse spots recurring appointments and reminds you when it's time to book.
 - **Weather in your calendar (WeatherKit):** each day's temperature and conditions, a 10-day forecast, and a nudge to move outdoor plans away from the rain.
 - **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders next to your appointments and in your widgets.
-- **Ask Pulse, an assistant that knows your calendar:** ask it to organize or move something, it shows you its plan, and nothing changes until you agree. At most one tip a day. Apple's models only; needs a device and a language that support Apple Intelligence.
-- **Places (Pulse Pro):** the addresses of your appointments on a map, the places you want to visit, a day planned by neighborhood, and a globe with your countries and flights.
+- **Ask Pulse:** talk to your calendar in plain words, with Apple's AI.
 - **21 add-on modules:** workouts, expense reports, shift work, trips, health appointments, classroom and more.
 - **Block my time slots:** your work events show up as “Busy” in a calendar shared with your family, with no title or location, for the next 30 days.
 - **A real desk on iPad and Mac:** a Today screen that sums up your day, Organize in columns, panels you can close.
