@@ -8,7 +8,7 @@ The day before, Pulse gets you ready: a checklist of the documents to take and y
 
 Version 2.4.1 brings an assistant that knows your calendar. Once a day at most, Pulse tells you about a trip that won't fit between two appointments, or two events at the same time, and suggests a fix. Ask Pulse to organize or move something: it also checks your reminders, notes and contacts, then shows you its plan, and nothing changes until you agree. You can read and erase what Pulse knows about you. It runs on Apple's models only, on your device or on Private Cloud Compute.
 
-Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, a globe with your countries and flights, and a short film of your year. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.
+Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, and a globe with your countries and flights. Two new widgets show your places and your next trip. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.
 
 It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map.
 
