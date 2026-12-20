@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  IMPORTANT iOS Safari : sans format-detection, iOS interprète automatiquement
+  les dates/heures/emails/téléphones comme des actions et les transforme en
+  liens (tap → "Send via Mail", "Add to Calendar"...). Pour une page de
+  booking où chaque créneau affiche une date/heure, ce comportement casse
+  l'UX : tap sur un slot → ouvre Mail au lieu de selectSlot().
+-->
+<meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F4F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F11" media="(prefers-color-scheme: dark)">
+<title>Book an appointment · Pulse Calendar</title>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Pulse Calendar"/>
+<meta property="og:title" content="Book an appointment · Pulse Calendar"/>
+<meta property="og:description" content="Services, prices and online booking. No account required."/>
+<meta property="og:url" content="https://pulsecalendar.app/pro/"/>
+<meta property="og:image" content="https://pulsecalendar.app/og-cover-5.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Book an appointment · Pulse Calendar"/>
+<meta name="twitter:description" content="Services, prices and online booking. No account required."/>
+<meta name="twitter:image" content="https://pulsecalendar.app/og-cover-5.jpg"/>
+<meta name="description" content="Services, prices and online booking. No account required.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=5">
+
+<!--
+  reCAPTCHA v3 (App Check + createBooking/rescheduleBooking) : le script est
+  injecté par book-app.js, et SEULEMENT hors mode démo (?demo=1 ne doit faire
+  aucun appel réseau). Clé du site : 6LeL4OssAAAAAEPEoBCWvALa0Acy2U4hWE-nzvjv.
+-->
+
+<link rel="stylesheet" href="/book/book.css?v=3">
+</head>
+<body>
+
+<div class="wrap">
+  <a class="brand" href="https://pulsecalendar.app/" target="_blank" rel="noopener"><img src="/assets/pulse-app-icon-v3.png" width="30" height="30" alt=""><span translate="no">Pulse Calendar</span></a>
+  <header id="head" class="card head" hidden></header>
+  <main id="main">
+    <div class="loading" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span></div>
+  </main>
+  <footer id="foot" class="foot"></footer>
+</div>
+
+<noscript>
+  <p style="text-align:center;padding:0 16px">JavaScript is required to book a time slot.</p>
+</noscript>
+
+<!-- Firebase SDK (chargé à la demande) + logique de réservation -->
+<script type="module" src="/book/book-app.js?v=4"></script>
+
+</body>
+</html>
