@@ -20,7 +20,8 @@
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise suit aussi depuis le 17/12/2026).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
   // lieux et widgetsdec 17 (17/12/2026) : sans fond gris.
-  var PV = { brain: 16, lieux: 17, widgetsdec: 17 };
+  var PV = { brain: 16, lieux: 17, widgetsdec: 17,
+             bookingpage: 1, bookingdone: 1, bookingnotif: 1, bookingtrip: 1 };   // Pulse Booking (20/12/2026)
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
   function curLang() {

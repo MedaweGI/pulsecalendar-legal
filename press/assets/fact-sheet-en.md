@@ -28,6 +28,7 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **What comes back:** Pulse spots recurring appointments and reminds you when it's time to book.
 - **Weather in your calendar (WeatherKit):** each day's temperature and conditions, a 10-day forecast, and a nudge to move outdoor plans away from the rain.
 - **Reminders, rebuilt:** type a sentence and the date is set, your day at a glance, reminders next to your appointments and in your widgets.
+- **Pulse Booking:** Clients pick a time on a page with your photo, services and prices, with no account and no app, and a notification tells you who booked and when. Group sessions, a waiting list and up to ten questions are free. Pulse Pro adds automatic confirmation, travel time between clients, days grouped by area, client records and packages.
 - **Ask Pulse, an assistant that knows your calendar:** ask it to organize or move something, it shows you its plan, and nothing changes until you agree. Type or talk: it can answer out loud. At most one tip a day. Apple's models only; needs a device and a language that support Apple Intelligence.
 - **Places (Pulse Pro):** the addresses of your appointments on a map, the places you want to visit, a day planned by neighborhood, and a globe with your countries and flights.
 - **21 add-on modules:** workouts, expense reports, shift work, trips, health appointments, classroom and more.

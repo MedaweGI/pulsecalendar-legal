@@ -10,6 +10,8 @@ Version 2.4.1 brings an assistant that knows your calendar. Once a day at most, 
 
 Places, included in Pulse Pro, now covers where you want to go as well as where you've been: a list of places to visit, a day planned neighborhood by neighborhood, a list shared with someone else, and a globe with your countries and flights. New widgets show your places and your next trip, or let you talk to Pulse in one tap. The Advice tab points out your busiest day ahead and what comes back every year. On Apple Watch, a Week view joins Today and Month.
 
+Pulse Booking grows up for people who take appointments for a living. Clients pick a time on a page with your photo, services and prices, with no account and no app, and a notification tells you who booked and when. Group sessions, a waiting list and up to ten questions are free. Pulse Pro adds automatic confirmation, travel time between clients, days grouped by area, client records and packages.
+
 It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map.
 
 ### What Pulse does

@@ -11,3 +11,6 @@ git checkout origin/main -- changelog features compare index.html llms.txt press
 python3 tools/titre_fonctions.py
 python3 tools/comparatif.py
 python3 tools/prochaine.py "$1" "$2"
+python3 tools/booking_241.py "$1"
+# shared/screens-i18n.js connaît les écrans de Pulse Booking depuis sa version 26
+perl -pi -e 's/screens-i18n\.js\?v=25/screens-i18n.js?v=26/' index.html features/index.html changelog/index.html

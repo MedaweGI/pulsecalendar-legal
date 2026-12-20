@@ -10,6 +10,8 @@ La version 2.4.1 apporte un assistant qui connaît ton agenda. Une fois par jour
 
 Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux aller : une liste de lieux à voir, une journée organisée quartier par quartier, une liste à deux, et un globe avec tes pays et tes vols. De nouveaux widgets montrent tes lieux et ton prochain voyage, ou te laissent parler à Pulse d'un geste. Dans Conseils, Pulse repère ta plus grosse journée à venir et ce qui revient chaque année. Sur Apple Watch, une vue Semaine rejoint l'accueil et le Mois.
 
+Pulse Booking s'ouvre à ceux qui prennent des rendez-vous pour vivre. Le client choisit son heure sur une page avec ta photo, tes prestations et tes prix, sans compte ni application, et une notification te dit qui a réservé et quand. Séances en groupe, liste d'attente et jusqu'à dix questions sont gratuites. Pulse Pro ajoute la confirmation automatique, le temps de trajet entre deux clients, les journées regroupées par secteur, les fiches clients et les forfaits.
+
 Elle s'ajoute à la 2.4.0, qui a apporté Lieux, les adresses de tes rendez-vous passés sur une carte.
 
 ### Ce que fait Pulse
