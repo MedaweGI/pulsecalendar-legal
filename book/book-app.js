@@ -4,12 +4,16 @@
 //   /book/?id=<shortId>[&slot=<slotId>][&lang=<code>]              réserver
 //   /book/?action=cancel&id=<bookingId>&link=<shortId>&token=<t>    annuler
 //   /book/?action=reschedule&id=<bookingId>&link=<shortId>&token=<t> changer de créneau
+//   /book/?id=<shortId>&slot=<slotId>&offer=<entryId>&token=<t>     place proposée (liste d'attente)
+//   /book/?action=leave&link=<shortId>&id=<entryId>&token=<t>       quitter la liste d'attente
+//   /pro/?<adresse>                                                 page pro de l'hôte
 //
 // Mode démo : ?demo=1 (combinable avec lang, autoConfirm, durations, action,
 // accent, slot). Données fictives locales, AUCUN appel réseau (ni Firebase,
 // ni reCAPTCHA, ni Cloud Functions), envoi simulé. Paramètres de test en plus :
 // accent=RRGGBB|none, host=0 (sans nom d'hôte), question=0, phone=1, address=1, video=1, noslots=1,
 // demoLoad=<code> (erreur au chargement), demoError=<code> (erreur à l'envoi),
+// group=1 (séance de 8), waitlist=1, travel=1 (adresse d'abord), questions=1, price=, summary=, offer=1,
 // title=, hostName=, place= (textes), ensure=AAAA-MM-JJTHH:MM (créneau garanti, pour les vidéos).
 //
 // Tout le texte visible vient de ./i18n/<langue>.js (34 langues). Les contenus
@@ -54,6 +58,7 @@ const RECAPTCHA_SITE_KEY = '6LeL4OssAAAAAEPEoBCWvALa0Acy2U4hWE-nzvjv';
 const P = new URL(location.href).searchParams;
 const DEMO = /^(1|true|yes)$/i.test(P.get('demo') || '');
 const ACTION = (P.get('action') || '').toLowerCase();
+const PRO = /^\/pro(\/|$)/.test(location.pathname);
 const GUEST_TZ = (() => {
   try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch { return 'UTC'; }
 })();
@@ -256,6 +261,9 @@ const ICONS = {
   video: '<rect x="3" y="6.5" width="12.5" height="11" rx="2.5"/><path d="M15.5 10.5l5-3v9l-5-3"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/>',
   x: '<path d="M7 7l10 10M17 7L7 17"/>',
+  people: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c0-3.3 2.6-5.5 6-5.5s6 2.2 6 5.5"/><path d="M15.5 5.6a3 3 0 0 1 0 5.8M17.5 14.4c2.1.7 3.5 2.6 3.5 5.1"/>',
+  tag: '<path d="M4 4.5h7.5L20 13l-7 7-8.5-8.5z"/><path d="M8.2 8.2v.1"/>',
+  phone: '<path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4z"/>',
 };
 function icon(name, extra = '') {
   const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -330,16 +338,19 @@ const ERR_KEYS = {
   recaptcha_failed: 'errCaptcha',
   invalid_token: 'errToken', missing: 'errBadLink', not_found: 'errNotFound',
   too_many_reschedules: 'errTooManyMoves', not_reschedulable: 'errNotMovable',
+  missing_answer: 'errRequired', address_not_found: 'errAddressNotFound', address_too_far: 'addrOut',
+  slot_unreachable: 'errUnreachable', offer_expired: 'errOffer', no_waitlist: 'errGeneric',
   network: 'errNetwork', timeout: 'errNetwork',
   internal: 'errGeneric', method: 'errGeneric', unknown: 'errGeneric',
 };
 const FIELD_OF = {
   invalid_name: 'name', invalid_email: 'email', invalid_answer: 'answer',
-  invalid_address: 'address', missing_address: 'address', invalid_phone: 'phone', missing_phone: 'phone',
+  invalid_address: 'address', missing_address: 'address', address_not_found: 'address', address_too_far: 'address',
+  invalid_phone: 'phone', missing_phone: 'phone',
 };
 const SLOT_CODES = new Set(['slot_not_available', 'slot_already_booked', 'slot_not_found', 'slot_taken',
   'slot_overlap', 'overlap', 'conflict', 'time_in_past', 'invalid_time', 'invalid_time_range', 'invalid_slot',
-  'duration_too_long', 'invalid_duration', 'day_full']);
+  'duration_too_long', 'invalid_duration', 'day_full', 'slot_unreachable', 'offer_expired']);
 const errMsg = (code) => t(ERR_KEYS[code] || 'errGeneric');
 
 // ─── Réseau (hors démo uniquement) ───────────────────────────────────────────
@@ -409,7 +420,9 @@ async function postJSON(fn, body) {
   }
   const data = await resp.json().catch(() => ({}));
   if (!resp.ok || data.ok === false) {
-    throw codeErr(typeof data.error === 'string' ? data.error : (resp.status === 429 ? 'rate_limit_ip' : 'unknown'));
+    const e = codeErr(typeof data.error === 'string' ? data.error : (resp.status === 429 ? 'rate_limit_ip' : 'unknown'));
+    e.questionId = data.questionId;
+    throw e;
   }
   return data;
 }
@@ -439,25 +452,47 @@ async function loadLink(shortId, withSlots, { allowInactive = false } = {}) {
 
 async function fetchSlots(link) {
   const { db, fs } = await firebase();
-  const q = fs.query(
+  const list = (bookable) => withTimeout(fs.getDocs(fs.query(
     fs.collection(db, 'publicAvailability', link.hostAnonymousUid, 'slots'),
     fs.where('linkShortId', '==', link.shortId),
-    fs.where('bookable', '==', true),
+    fs.where('bookable', '==', bookable),
     fs.orderBy('start'),
-  );
-  const snap = await withTimeout(fs.getDocs(q), 20000);
+  )), 20000);
+  // Séance en groupe : celles qui sont complètes restent affichées (liste d'attente).
+  const [open, closed] = await Promise.all([list(true), seatsOf(link) > 1 ? list(false).catch(() => null) : null]);
+  const docs = [...open.docs, ...(closed ? closed.docs.filter((d) => d.data().full === true) : [])];
   const minStart = Date.now() + 60 * 1000;
-  const base = posInt(link.durationMinutes) || 30;
   const offered = linkDurations(link);
-  return snap.docs.map((d) => {
-    const x = d.data();
-    const start = x.start && x.start.toDate ? x.start.toDate() : null;
-    const end = x.end && x.end.toDate ? x.end.toDate() : null;
-    if (!start || !end || end <= start) return null;
-    // Docs sans durationMinutes (anciens) = durée du lien.
-    return { id: d.id, start, end, dur: posInt(x.durationMinutes) || base };
-  }).filter((s) => s && s.start.getTime() > minStart && offered.includes(s.dur)).sort((a, b) => a.start - b.start);
+  return docs.map((d) => slotOf(d, link)).filter((s) => s && s.start.getTime() > minStart && offered.includes(s.dur)).sort((a, b) => a.start - b.start);
 }
+
+function slotOf(d, link) {
+  const x = d.data();
+  const start = x.start && x.start.toDate ? x.start.toDate() : null;
+  const end = x.end && x.end.toDate ? x.end.toDate() : null;
+  if (!start || !end || end <= start) return null;
+  // Docs sans durationMinutes (anciens) = durée du lien.
+  const held = Object.values(x.holds || {}).filter((until) => Number(until) > Date.now()).length;
+  const seats = seatsOf(link);
+  return {
+    id: d.id, start, end, dur: posInt(x.durationMinutes) || posInt(link.durationMinutes) || 30,
+    left: seats > 1 ? Math.max(0, seats - (Number(x.taken) || 0) - held) : 1,
+    full: x.full === true,
+  };
+}
+
+/// Place gardée par la liste d'attente : lue directement, elle n'est plus proposée aux autres.
+async function fetchOffered(link, slotId, entryId) {
+  const { db, fs } = await firebase();
+  const d = await withTimeout(fs.getDoc(fs.doc(db, 'publicAvailability', link.hostAnonymousUid, 'slots', slotId)), 20000);
+  const s = d.exists() ? slotOf(d, link) : null;
+  if (!s || s.start.getTime() <= Date.now()) return null;
+  const x = d.data();
+  const mine = x.blockedBy === `hold:${entryId}` || (x.holds && Number(x.holds[entryId]) > Date.now());
+  return mine || x.bookable === true ? Object.assign(s, { full: false, left: Math.max(1, s.left) }) : null;
+}
+const seatsOf = (link) => (Number.isInteger(link.capacity) && link.capacity > 1 ? link.capacity : 1);
+const usesTravel = (link) => link.atGuest === true && link.travel === true;
 
 // ─── Mode démo ───────────────────────────────────────────────────────────────
 function demoDurations() {
@@ -483,7 +518,19 @@ function demoData(withSlots) {
     accentHex: accent === 'none' ? undefined : (hexToRgb(accent) ? '#' + accent.replace('#', '') : '#0F766E'),
     videoURL: P.get('video') === '1' ? 'https://example.invalid/visio' : undefined,
     active: true,
+    capacity: P.get('group') === '1' ? 8 : undefined,
+    waitlist: P.get('waitlist') === '1',
+    atGuest: P.get('travel') === '1',
+    travel: P.get('travel') === '1',
+    price: P.get('price') || undefined,
+    summary: P.get('summary') || undefined,
+    questions: P.get('questions') === '1' ? [
+      { id: 'q1', label: t('demoQuestion'), kind: 'long' },
+      { id: 'q2', label: t('duration'), kind: 'choice', options: ['A', 'B'], required: true },
+      { id: 'q3', label: t('language'), kind: 'yesno' },
+    ] : undefined,
   };
+  if (link.travel) { link.requireAddress = true; link.location = null; }
   if (!withSlots || P.get('noslots') === '1') return { link, slots: [] };
   // Créneaux fictifs sur 3 semaines, en semaine, 9 h-12 h et 14 h-18 h (heure locale de l'invité),
   // avec des trous pseudo-aléatoires mais stables pour avoir l'air réel.
@@ -508,6 +555,8 @@ function demoData(withSlots) {
           slots.push({
             id: dur === durs[0] ? `${DEMO_ID}_${epoch}` : `${DEMO_ID}_${dur}_${epoch}`,
             start, end: new Date(start.getTime() + dur * 60000), dur,
+            left: link.capacity ? rnd(seed + m) % 8 : 1,
+            full: !!link.capacity && rnd(seed + m) % 8 === 0,
           });
         }
       }
@@ -547,6 +596,8 @@ const S = {
   slot: null,
   bookingId: null,
   token: null,
+  offer: null,      // { entryId, token } : place gardée par la liste d'attente
+  trip: null,       // { address, label, ids, near } : adresse donnée, créneaux atteignables
   busy: false,
 };
 const R = {}; // références DOM du sélecteur
@@ -556,9 +607,10 @@ function linkDurations(link) {
   const list = Array.isArray(link.durations) ? [...new Set(link.durations.map(posInt).filter(Boolean))] : [];
   return list.length > 1 ? list : [base];
 }
-const slotsForDur = () => S.slots.filter((s) => s.dur === S.dur);
+const reachable = (s) => !S.trip || !S.trip.ids || S.trip.ids.has(s.id);
+const slotsForDur = () => S.slots.filter((s) => s.dur === S.dur && reachable(s));
 const daySlots = (k) => (k ? slotsForDur().filter((s) => dayKey(s.start) === k) : []);
-function firstAvailDay() { const s = slotsForDur()[0]; return s ? dayKey(s.start) : null; }
+function firstAvailDay() { const l = slotsForDur(); const s = l.find((x) => !x.full) || l[0]; return s ? dayKey(s.start) : null; }
 function hostName() { return (S.link && typeof S.link.hostName === 'string' && S.link.hostName.trim()) || ''; }
 
 function setLink(link) {
@@ -591,7 +643,10 @@ function renderHeader() {
   const meta = [];
   const durs = linkDurations(L);
   if (durs.length === 1) meta.push(metaItem('clock', fmtDuration(durs[0])));
-  if (typeof L.location === 'string' && L.location.trim()) meta.push(metaItem('pin', L.location.trim()));
+  if (seatsOf(L) > 1) meta.push(metaItem('people', t('groupSession')));
+  if (typeof L.price === 'string' && L.price.trim()) meta.push(metaItem('tag', L.price.trim()));
+  if (!usesTravel(L) && typeof L.location === 'string' && L.location.trim()) meta.push(metaItem('pin', L.location.trim()));
+  if (typeof L.summary === 'string' && L.summary.trim()) kids.push(h('p', { class: 'about muted' }, L.summary.trim()));
   if (meta.length) kids.push(h('div', { class: 'meta' }, meta));
   if (S.mode === 'reschedule') kids.push(h('p', { class: 'lead' }, t('rescheduleHint')));
   head.replaceChildren(...kids);
@@ -659,7 +714,7 @@ function noSlotsCard() {
     h('p', null, t('noSlotsBody')));
 }
 function showNoSlots() {
-  setMain(noSlotsCard(), cancelInsteadLink());
+  setMain(noSlotsCard(), waitCard(), cancelInsteadLink());
 }
 function cancelInsteadLink() {
   if (S.mode !== 'reschedule') return null;
@@ -672,7 +727,7 @@ function carry(u) {
   if (FORCED_TAG) u.searchParams.set('lang', FORCED_TAG);
   if (DEMO) {
     u.searchParams.set('demo', '1');
-    for (const k of ['autoConfirm', 'durations', 'accent', 'host', 'video']) if (P.get(k)) u.searchParams.set(k, P.get(k));
+    for (const k of ['autoConfirm', 'durations', 'accent', 'host', 'video', 'group', 'waitlist', 'travel', 'questions', 'price', 'summary']) if (P.get(k)) u.searchParams.set(k, P.get(k));
   }
   return u.pathname + u.search;
 }
@@ -696,11 +751,11 @@ function initPicker(preselectId) {
   let pre = null;
   let notice = null;
   if (preselectId) {
-    pre = S.slots.find((s) => s.id === preselectId) || null;
-    if (!pre) notice = t('slotGone');
+    pre = S.slots.find((s) => s.id === preselectId && !s.full && reachable(s)) || null;
+    if (!pre) notice = t(S.trip ? 'errUnreachable' : 'slotGone');
   }
   if (pre && !S.durs.includes(pre.dur)) S.durs.push(pre.dur);
-  S.dur = pre ? pre.dur : (S.durs.find((d) => S.slots.some((s) => s.dur === d)) ?? S.durs[0]);
+  S.dur = pre ? pre.dur : (S.durs.find((d) => S.slots.some((s) => s.dur === d && reachable(s))) ?? S.durs[0]);
   let day = pre ? dayKey(pre.start) : null;
   if (!pre && preselectId) {
     // Créneau déjà pris : on ouvre quand même le bon jour s'il reste des horaires.
@@ -732,8 +787,11 @@ function buildPicker() {
   R.timesCard = h('section', { class: 'card', 'aria-labelledby': 'timesTitle' },
     R.timesTitle, R.timesSub, R.timesNotice, R.timesList);
   R.details = S.mode === 'reschedule' ? buildRescheduleCard() : buildBookForm();
+  R.wait = waitCard();
   setMain(
+    placeCard(),
     h('div', { class: 'picker' }, R.calCard, R.timesCard, R.details),
+    R.wait,
     cancelInsteadLink(),
   );
   renderDurations();
@@ -754,8 +812,10 @@ function renderDurations() {
 }
 
 function renderCalendar() {
-  const avail = new Set(slotsForDur().map((s) => dayKey(s.start)));
   const list = slotsForDur();
+  const any = new Set(list.map((s) => dayKey(s.start)));
+  const avail = new Set(list.filter((s) => !s.full).map((s) => dayKey(s.start)));
+  const near = new Set(S.trip && S.trip.near ? list.filter((s) => S.trip.near.has(s.id)).map((s) => dayKey(s.start)) : []);
   const nowM = new Date().getFullYear() * 12 + new Date().getMonth();
   const minM = list.length ? Math.min(nowM, monthOfKey(dayKey(list[0].start))) : nowM;
   const maxM = list.length ? monthOfKey(dayKey(list[list.length - 1].start)) : nowM;
@@ -791,9 +851,10 @@ function renderCalendar() {
   for (let d = 1; d <= daysInMonth; d++) {
     const date = new Date(y, m, d, 12);
     const k = dayKey(date);
-    const ok = avail.has(k);
+    const ok = any.has(k);
     const cls = ['day'];
-    if (ok) cls.push('avail');
+    if (ok) cls.push(avail.has(k) ? 'avail' : 'waiting');
+    if (near.has(k)) cls.push('near');
     if (k === todayK) cls.push('today');
     grid.append(h('button', {
       type: 'button',
@@ -801,11 +862,12 @@ function renderCalendar() {
       disabled: !ok,
       'aria-pressed': ok ? String(k === S.day) : null,
       'aria-current': k === todayK ? 'date' : null,
-      'aria-label': cap(F.full.format(date)),
+      'aria-label': cap(F.full.format(date)) + (near.has(k) ? `, ${t('nearDay')}` : ''),
       onclick: ok ? () => selectDay(k) : null,
     }, NUM.format(d)));
   }
-  R.calBody.replaceChildren(h('div', { class: 'cal-head' }, prev, monthLabel, next), grid);
+  R.calBody.replaceChildren(h('div', { class: 'cal-head' }, prev, monthLabel, next), grid,
+    ...(near.size ? [h('p', { class: 'near-key' }, t('nearDay'))] : []));
 }
 
 function renderTimes() {
@@ -818,10 +880,12 @@ function renderTimes() {
     return;
   }
   R.timesSub.textContent = cap(F.dayLong.format(keyDate(S.day)));
-  R.timesList.replaceChildren(h('div', { class: 'times' }, list.map((s) => h('button', {
-    type: 'button', class: 'time', 'aria-pressed': String(!!S.slot && S.slot.id === s.id),
-    onclick: () => selectSlot(s),
-  }, F.time.format(s.start)))));
+  const group = seatsOf(S.link) > 1;
+  R.timesList.replaceChildren(h('div', { class: group ? 'times wide' : 'times' }, list.map((s) => h('button', {
+    type: 'button', class: s.full ? 'time full' : 'time', 'aria-pressed': String(!!S.slot && S.slot.id === s.id),
+    disabled: s.full && !R.wait,
+    onclick: () => (s.full ? waitFor(s) : selectSlot(s)),
+  }, F.time.format(s.start), group ? h('small', null, s.full ? t('full') : t('spotsLeft', { n: NUM.format(s.left) })) : null))));
 }
 
 function showTimesNotice(message, kind) {
@@ -892,6 +956,7 @@ function setBusy(btn, busy, label) {
 // Créneau pris entre-temps : on le retire, on revient aux horaires, on recharge en tâche de fond.
 function handleSlotConflict(code) {
   const slot = S.slot;
+  if (code === 'offer_expired') S.offer = null;
   if (slot) {
     const k = dayKey(slot.start);
     S.slots = code === 'day_full'
@@ -929,7 +994,10 @@ function buildBookForm() {
   R.consent = h('input', { id: 'f-consent', type: 'checkbox', required: true });
   // Honeypot : invisible et hors tabulation ; s'il est rempli, le serveur simule un succès.
   R.honeypot = h('input', { type: 'text', name: 'website', class: 'honeypot', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
-  const question = typeof L.question === 'string' && L.question.trim() ? L.question.trim() : null;
+  // Adresse déjà donnée pour les trajets : elle n'est pas redemandée.
+  if (S.trip) R.address.value = S.trip.address;
+  const oldQuestion = !questionsOf(L).length && typeof L.question === 'string' && L.question.trim() ? L.question.trim() : null;
+  R.questions = questionsOf(L).map(questionField);
   R.detailsTitle = h('h2', { id: 'detailsTitle', tabindex: '-1' }, t('detailsTitle'));
   R.summary = h('div');
   R.error = h('div', { hidden: true });
@@ -937,11 +1005,13 @@ function buildBookForm() {
   const form = h('form', { novalidate: true, 'aria-labelledby': 'detailsTitle' },
     R.detailsTitle,
     R.summary,
+    S.offer ? h('div', { class: 'notice info', role: 'status' }, icon('info'), h('span', null, t('offerNote'))) : null,
     h('div', { class: 'fields' },
       h('div', { class: 'pair' }, field(R.name, t('name')), field(R.email, t('email'))),
       L.requirePhone === true ? field(R.phone, t('phone')) : null,
-      L.requireAddress === true ? field(R.address, t('address')) : null,
-      question ? field(R.answer, question, true) : null),
+      L.requireAddress === true && !S.trip ? field(R.address, t('address')) : null,
+      oldQuestion ? field(R.answer, oldQuestion, true) : null,
+      R.questions.map((q) => field(q.el, q.label, !q.required))),
     R.honeypot,
     h('label', { class: 'consent', for: 'f-consent' }, R.consent,
       h('span', null, tn('consent', { email: CONTACT_EMAIL }), ' ',
@@ -951,10 +1021,35 @@ function buildBookForm() {
     L.autoConfirm === true ? null : h('p', { class: 'hint' }, t('requestHint', { who: hostName() || t('someone') })),
   );
   form.addEventListener('submit', submitBooking);
-  for (const el of [R.name, R.email, R.phone, R.address, R.answer, R.consent]) {
+  for (const el of [R.name, R.email, R.phone, R.address, R.answer, R.consent, ...R.questions.map((q) => q.el)]) {
     el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
   }
   return h('section', { class: 'card full', hidden: true }, form);
+}
+
+function questionsOf(L) {
+  return (Array.isArray(L.questions) ? L.questions : [])
+    .filter((q) => q && typeof q.id === 'string' && typeof q.label === 'string' && q.label.trim()).slice(0, 10);
+}
+function questionField(q, i) {
+  const id = `f-q${i}`;
+  const options = q.kind === 'choice' ? (q.options || []).map((o) => [o, o])
+    : q.kind === 'yesno' ? [['yes', t('yes')], ['no', t('no')]] : null;
+  const required = q.required === true;
+  let el;
+  if (options) {
+    el = h('select', { id, required }, h('option', { value: '' }, t('choose')),
+      options.map(([value, label]) => h('option', { value }, label)));
+  } else if (q.kind === 'long') el = h('textarea', { id, maxlength: '1000', rows: '3', required });
+  else el = h('input', { id, type: 'text', maxlength: '300', required });
+  return { id: q.id, label: q.label.trim(), kind: q.kind, required, el };
+}
+// « Oui / non » arrive chez l'hôte dans SA langue.
+async function hostWords() {
+  const lang = mapLang(S.link.hostLocale) || LANG;
+  if (lang === LANG) return T;
+  if (lang === 'en') return EN;
+  try { return Object.assign({}, EN, (await import(`./i18n/${lang}.js`)).default); } catch { return T; }
 }
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -974,6 +1069,8 @@ async function submitBooking(e) {
   if (!EMAIL_RE.test(email)) return fail(R.email, 'errEmail');
   if (L.requirePhone === true && phone.replace(/\D/g, '').length < 6) return fail(R.phone, 'errPhone');
   if (L.requireAddress === true && address.length < 3) return fail(R.address, 'errAddress');
+  const blank = R.questions.find((q) => q.required && !q.el.value.trim());
+  if (blank) return fail(blank.el, 'errRequired');
   if (!R.consent.checked) return fail(R.consent, 'errConsent');
 
   const slot = S.slot;
@@ -984,8 +1081,16 @@ async function submitBooking(e) {
     if (DEMO) {
       res = await demoSubmit({ ok: true, bookingId: `demo-${Date.now().toString(36)}`, cancelToken: 'demo-token', status: L.autoConfirm === true ? 'confirmed' : 'pending' });
     } else {
+      const words = R.questions.some((q) => q.kind === 'yesno' && q.el.value) ? await hostWords() : T;
+      const answers = {};
+      for (const q of R.questions) {
+        const v = q.el.value.trim();
+        if (v) answers[q.id] = q.kind === 'yesno' ? words[v] : v;
+      }
       const token = await recaptchaToken('create_booking');
       res = await postJSON('createBooking', {
+        ...(R.questions.length ? { answers } : {}),
+        ...(S.offer ? { offer: S.offer } : {}),
         linkShortId: S.shortId,
         guestName: name,
         guestEmail: email,
@@ -1012,7 +1117,10 @@ async function submitBooking(e) {
     console.warn('[Pulse Booking] réservation refusée :', code);
     if (SLOT_CODES.has(code)) return handleSlotConflict(code);
     if (code === 'link_inactive' || code === 'link_not_found' || code === 'invalid_link') return showError(errMsg(code));
-    const field = FIELD_OF[code] && R[FIELD_OF[code]];
+    // Adresse donnée à l'étape d'avant : on y retourne plutôt que de bloquer.
+    if (S.trip && FIELD_OF[code] === 'address') return askAddress(errMsg(code));
+    const asked = err && err.questionId && R.questions.find((q) => q.id === err.questionId);
+    const field = asked ? asked.el : (FIELD_OF[code] && R[FIELD_OF[code]]);
     if (field) field.setAttribute('aria-invalid', 'true');
     showDetailsError(code);
     if (field) field.focus();
@@ -1102,6 +1210,254 @@ function calendarButtons(bookingId, slot) {
       h('a', { class: 'btn', href, download: fileName }, icon('calPlus'), t('ics'))));
 }
 
+// ─── Trajets : l'adresse d'abord, puis les créneaux où l'hôte peut arriver ────
+function askAddress(message) {
+  S.trip = null;
+  S.slot = null;
+  const input = h('input', { id: 'f-place', type: 'text', autocomplete: 'street-address', maxlength: '500', required: true, enterkeyhint: 'go' });
+  const error = h('div', { hidden: !message });
+  const say = (text) => {
+    error.replaceChildren(h('div', { class: 'notice', role: 'alert' }, icon('alert'), h('span', null, text)));
+    error.hidden = false;
+  };
+  if (message) say(message);
+  const go = h('button', { type: 'submit', class: 'btn btn-primary' }, t('addrSubmit'));
+  const form = h('form', { novalidate: true },
+    h('h2', null, t('addrTitle')),
+    h('p', { class: 'sub' }, t('addrHint', { who: hostName() || t('someone') })),
+    h('div', { class: 'fields' }, h('div', { class: 'field' }, h('label', { for: 'f-place' }, t('address')), input)),
+    error, go,
+    h('p', { class: 'hint' }, h('a', { href: '/privacy/', target: '_blank', rel: 'noopener' }, t('privacy'))));
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (S.busy) return;
+    const address = input.value.trim();
+    error.hidden = true;
+    input.removeAttribute('aria-invalid');
+    if (address.length < 4) { input.setAttribute('aria-invalid', 'true'); say(t('errAddress')); return input.focus(); }
+    setBusy(go, true, t('loading'));
+    let r = null;
+    try {
+      r = DEMO ? await demoTrip() : await postJSON('slotsForAddress', {
+        linkShortId: S.shortId, address, guestLocale: LANG, recaptchaToken: await recaptchaToken('slots_address'),
+      });
+    } catch (err) {
+      const code = (err && err.code) || 'unknown';
+      console.warn('[Pulse Booking] trajets :', code);
+      if (['address_not_found', 'invalid_address', 'rate_limit_ip', 'recaptcha_failed', 'network'].includes(code)) {
+        setBusy(go, false, t('addrSubmit'));
+        say(errMsg(code));
+        return input.focus();
+      }
+      // Calcul indisponible : tous les créneaux, l'hôte validera.
+    }
+    S.busy = false;
+    if (r && r.enabled && r.out) { setBusy(go, false, t('addrSubmit')); return say(t('addrOut')); }
+    S.trip = r && r.enabled
+      ? { address, label: r.label || address, ids: new Set(r.ids), near: new Set(r.near || []) }
+      : { address, label: address, ids: null, near: null };
+    if (!S.slots.some(reachable)) {
+      setMain(placeCard(), h('section', { class: 'card done' }, h('div', { class: 'badge' }, icon('cal')),
+        h('h2', null, t('noSlotsTitle')), h('p', null, t('addrNone'))), waitCard());
+      return;
+    }
+    initPicker(P.get('slot'));
+  });
+  setMain(h('section', { class: 'card narrow' }, form));
+}
+/// « 12 rue des Lilas, Lyon · Changer d'adresse », au-dessus du calendrier.
+function placeCard() {
+  if (!S.trip) return null;
+  return h('section', { class: 'card place' }, icon('pin'), h('span', null, S.trip.label),
+    h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => { if (!S.busy) askAddress(); } }, t('addrChange')));
+}
+async function demoTrip() {
+  await sleep(300);
+  const ids = S.slots.filter((s) => s.start.getHours() !== 9).map((s) => s.id);
+  return { enabled: true, ids, near: S.slots.filter((s) => s.start.getDay() === 2 && ids.includes(s.id)).map((s) => s.id), label: t('demoPlace') };
+}
+
+// ─── Liste d'attente ─────────────────────────────────────────────────────────
+function waitCard() {
+  if (S.mode !== 'book' || !S.link || S.link.waitlist !== true || S.offer) return null;
+  const title = h('h2', { tabindex: '-1' }, t('waitTitle'));
+  const when = h('div');
+  const name = h('input', { id: 'w-name', type: 'text', autocomplete: 'name', maxlength: '100', required: true });
+  const email = h('input', { id: 'w-email', type: 'email', autocomplete: 'email', inputmode: 'email', maxlength: '200', required: true, autocapitalize: 'off', spellcheck: 'false', dir: 'auto' });
+  const consent = h('input', { id: 'w-consent', type: 'checkbox', required: true });
+  const trap = h('input', { type: 'text', name: 'website', class: 'honeypot', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
+  const error = h('div', { hidden: true });
+  const join = h('button', { type: 'submit', class: 'btn btn-primary' }, t('waitJoin'));
+  const form = h('form', { novalidate: true, hidden: true },
+    h('div', { class: 'fields' }, h('div', { class: 'pair' },
+      h('div', { class: 'field' }, h('label', { for: 'w-name' }, t('name')), name),
+      h('div', { class: 'field' }, h('label', { for: 'w-email' }, t('email')), email))),
+    trap,
+    h('label', { class: 'consent', for: 'w-consent' }, consent,
+      h('span', null, tn('consent', { email: CONTACT_EMAIL }), ' ',
+        h('a', { href: '/privacy/', target: '_blank', rel: 'noopener' }, t('privacy')))),
+    error, join);
+  const open = h('div', { class: 'stack' }, h('button', { type: 'button', class: 'btn', onclick: () => show() }, t('waitJoin')));
+  const card = h('section', { class: 'card' }, title, when, h('p', { class: 'sub' }, t('waitBody')), open, form);
+  let slot = null;
+  const show = () => { open.hidden = true; form.hidden = false; name.focus(); };
+  const fail = (el, key) => {
+    el.setAttribute('aria-invalid', 'true');
+    error.replaceChildren(h('div', { class: 'notice', role: 'alert' }, icon('alert'), h('span', null, t(key))));
+    error.hidden = false;
+    el.focus();
+  };
+  for (const el of [name, email, consent]) el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (S.busy) return;
+    error.hidden = true;
+    if (!name.value.trim()) return fail(name, 'errName');
+    const mail = email.value.trim();
+    if (!EMAIL_RE.test(mail)) return fail(email, 'errEmail');
+    if (!consent.checked) return fail(consent, 'errConsent');
+    setBusy(join, true, t('sending'));
+    try {
+      if (DEMO) await demoSubmit({ ok: true });
+      else {
+        await postJSON('joinWaitlist', {
+          linkShortId: S.shortId, slotId: slot ? slot.id : null, guestName: name.value.trim(), guestEmail: mail,
+          guestTimezone: GUEST_TZ, guestLocale: LANG, recaptchaToken: await recaptchaToken('join_waitlist'), honeypot: trap.value,
+        });
+      }
+      S.busy = false;
+      renderDone({
+        ic: 'check', title: t('waitDone'),
+        body: [slot ? whenBlock(slot) : null, h('p', null, tn('waitDoneBody', { email: h('bdi', { class: 'em' }, mail) }))],
+      });
+    } catch (err) {
+      setBusy(join, false, t('waitJoin'));
+      error.replaceChildren(h('div', { class: 'notice', role: 'alert' }, icon('alert'), h('span', null, errMsg(err && err.code))));
+      error.hidden = false;
+    }
+  });
+  // Séance complète touchée : la carte parle de CETTE séance.
+  card.setSlot = (s) => {
+    slot = s;
+    title.textContent = t(s ? 'waitSlot' : 'waitTitle');
+    when.replaceChildren(...(s ? [whenBlock(s)] : []));
+    if (s) { open.hidden = true; form.hidden = false; scrollToEl(card); title.focus({ preventScroll: true }); }
+  };
+  return card;
+}
+function waitFor(s) {
+  if (S.busy || !R.wait) return;
+  S.slot = null;
+  hideDetails();
+  renderTimes();
+  R.wait.setSlot(s);
+}
+
+function startLeave() {
+  const { bookingId: entryId, token, linkId } = readActionParams();
+  if (!entryId || !token) return showError(t('errBadLink'));
+  S.shortId = linkId;
+  const heading = h('h2', { tabindex: '-1' }, t('leaveTitle'));
+  const error = h('div', { hidden: true });
+  const yes = h('button', { type: 'button', class: 'btn btn-danger' }, t('leaveYes'));
+  yes.addEventListener('click', async () => {
+    if (S.busy) return;
+    error.hidden = true;
+    setBusy(yes, true, t('sending'));
+    try {
+      if (DEMO) await demoSubmit({ ok: true });
+      else await postJSON('leaveWaitlist', { entryId, token });
+      S.busy = false;
+      renderDone({
+        ic: 'check', title: t('leftTitle'),
+        extra: linkId ? [h('div', { class: 'stack' }, h('a', { class: 'btn', href: bookUrl(linkId) }, t('bookAgain')))] : [],
+      });
+    } catch (err) {
+      setBusy(yes, false, t('leaveYes'));
+      error.replaceChildren(h('div', { class: 'notice', role: 'alert' }, icon('alert'), h('span', null, errMsg(err && err.code))));
+      error.hidden = false;
+    }
+  });
+  setMain(h('section', { class: 'card done' }, h('div', { class: 'badge bad' }, icon('x')), heading,
+    h('p', null, t('leaveBody')), error, h('div', { class: 'stack' }, yes)));
+}
+
+// ─── Page pro ────────────────────────────────────────────────────────────────
+const cleanText = (v) => (typeof v === 'string' && v.trim() ? v.trim() : null);
+
+async function loadPro(slug) {
+  if (DEMO) {
+    await sleep(200);
+    const { link } = await demoData(false);
+    return {
+      page: { name: link.hostName, tagline: P.get('tagline') || null, bio: P.get('bio') || null, city: P.get('city') || 'Lyon', phone: '+33 4 00 00 00 00', website: 'https://example.com', accent: link.accentHex },
+      links: [link, Object.assign({}, link, { durationMinutes: 60, durations: undefined, capacity: 8, price: '15 €' })],
+    };
+  }
+  const { db, fs } = await firebase();
+  const snap = await withTimeout(fs.getDoc(fs.doc(db, 'hostPages', slug)), 20000);
+  if (!snap.exists()) throw codeErr('not_found');
+  let page;
+  try { page = JSON.parse(snap.data().json); } catch { throw codeErr('not_found'); }
+  const owner = snap.data().hostAnonymousUid;
+  const ids = (Array.isArray(page.links) ? page.links : []).filter((id) => /^[A-Za-z0-9_-]{6,32}$/.test(id)).slice(0, 30);
+  const links = await Promise.all(ids.map((id) => loadLink(id, false).then((r) => r.link, () => null)));
+  return { page, links: links.filter((l) => l && l.hostAnonymousUid === owner) };
+}
+
+async function startPro() {
+  const slug = DEMO ? 'demo' : ([...P.keys()][0] || '').toLowerCase();
+  if (!DEMO && !/^[a-z0-9](-?[a-z0-9]){2,39}$/.test(slug)) return showError(t('proNotFound'));
+  let data;
+  try { data = await loadPro(slug); } catch (err) {
+    console.error('[Pulse Booking] page pro :', err);
+    return err && err.code === 'not_found' ? showError(t('proNotFound')) : showError(t('errLoad'), startPro);
+  }
+  const { page, links } = data;
+  applyAccent(page.accent);
+  const name = cleanText(page.name) || 'Pulse Calendar';
+  document.title = [name, cleanText(page.tagline)].filter(Boolean).join(' · ');
+  const photo = typeof page.photo === 'string' && /^[A-Za-z0-9+/=\s]+$/.test(page.photo) ? `data:image/jpeg;base64,${page.photo}` : null;
+  const phone = cleanText(page.phone);
+  let site = null;
+  try { const u = new URL(/^https?:\/\//i.test(page.website || '') ? page.website : `https://${page.website || ''}`); if (cleanText(page.website) && /^https?:$/.test(u.protocol)) site = u.href; } catch { /* adresse illisible */ }
+  const bio = cleanText(page.bio);
+  const meta = [
+    cleanText(page.city) ? metaItem('pin', cleanText(page.city)) : null,
+    phone ? h('a', { class: 'meta-item', href: `tel:${phone.replace(/[^\d+]/g, '')}` }, icon('phone'), h('span', null, h('span', { class: 'sr' }, t('proCall'), ' '), h('bdi', null, phone))) : null,
+    site ? h('a', { class: 'meta-item', href: site, target: '_blank', rel: 'noopener nofollow ugc' }, icon('globe'), h('span', null, t('proWebsite'))) : null,
+  ].filter(Boolean);
+  const head = $('head');
+  head.classList.add('pro');
+  head.replaceChildren(...[
+    h('div', { class: 'host' },
+      photo ? h('img', { class: 'avatar photo', src: photo, alt: '', width: '76', height: '76' }) : h('span', { class: 'avatar big', 'aria-hidden': 'true' }, initials(name)),
+      h('div', null, h('h1', { class: 'title' }, name), cleanText(page.tagline) ? h('p', { class: 'sub' }, cleanText(page.tagline)) : null)),
+    bio ? h('p', { class: 'about' }, bio) : null,
+    meta.length ? h('div', { class: 'meta' }, meta) : null,
+  ].filter(Boolean));
+  head.hidden = false;
+  const services = links.map((l) => h('div', { class: 'service' },
+    h('div', null, h('h3', null, l.title || t('docTitle')),
+      cleanText(l.summary) ? h('p', null, cleanText(l.summary)) : null,
+      h('div', { class: 'meta' }, [
+        metaItem('clock', linkDurations(l).map(fmtDuration).join(' · ')),
+        cleanText(l.price) ? metaItem('tag', cleanText(l.price)) : null,
+        seatsOf(l) > 1 ? metaItem('people', t('groupSession')) : null,
+      ])),
+    h('a', { class: 'btn btn-primary', href: proBookUrl(l.shortId), 'aria-label': `${t('proBook')} : ${l.title || ''}` }, t('proBook'))));
+  const report = new URL(`mailto:${CONTACT_EMAIL}`);
+  report.search = `?subject=${encodeURIComponent(`${t('proReport')} : /pro/?${slug}`)}`;
+  setMain(
+    h('section', { class: 'card' }, h('h2', null, t('proServices')), services.length ? services : h('p', { class: 'empty' }, t('proEmpty'))),
+    h('p', { class: 'center small' }, h('a', { class: 'btn btn-quiet', href: report.href }, t('proReport'))));
+}
+function proBookUrl(shortId) {
+  const u = new URL('/book/', location.origin);
+  u.searchParams.set('id', shortId);
+  return carry(u);
+}
+
 async function startBooking() {
   S.mode = 'book';
   S.shortId = DEMO ? DEMO_ID : (P.get('id') || location.pathname.split('/').filter(Boolean).pop());
@@ -1114,8 +1470,24 @@ async function startBooking() {
   S.slots = data.slots;
   renderHeader();
   countView(S.shortId);
+  // Place gardée par la liste d'attente : proposée directement.
+  const wanted = P.get('slot');
+  const { offerId, offerToken } = readOffer();
+  if (offerId && offerToken && wanted) {
+    const held = DEMO ? S.slots.find((x) => !x.full)
+      : await fetchOffered(S.link, wanted, offerId).catch(() => null);
+    if (held) {
+      S.offer = { entryId: offerId, token: offerToken };
+      S.slots = [...S.slots.filter((x) => x.id !== held.id), held].sort((a, b) => a.start - b.start);
+      return initPicker(held.id);
+    }
+    if (!S.slots.length) return showError(t('errOffer'));
+    if (!usesTravel(S.link)) { initPicker(null); return showTimesNotice(t('errOffer'), 'info'); }
+    return askAddress(t('errOffer'));
+  }
   if (!S.slots.length) return showNoSlots();
-  initPicker(P.get('slot'));
+  if (usesTravel(S.link)) return askAddress();
+  initPicker(wanted);
 }
 
 // Compteur « Vues » de l'hôte : une vue par visiteur et par jour, compté côté
@@ -1143,6 +1515,12 @@ function readActionParams() {
     token: ok(P.get('token') || (DEMO ? 'demo-token' : null), /^[A-Za-z0-9_.~=+/-]{6,512}$/),
     linkId: ok(DEMO ? DEMO_ID : P.get('link'), /^[A-Za-z0-9_-]{6,32}$/),
   };
+}
+
+function readOffer() {
+  const id = P.get('offer') || ''; const tk = P.get('token') || '';
+  if (DEMO) return P.get('offer') ? { offerId: 'demo-entry', offerToken: 'demo-token' } : {};
+  return /^[A-Za-z0-9_-]{6,64}$/.test(id) && /^[A-Za-z0-9_.~=+/-]{6,512}$/.test(tk) ? { offerId: id, offerToken: tk } : {};
 }
 
 async function startCancel() {
@@ -1278,6 +1656,8 @@ if (DEMO) {
   // Comme l'ancien <script> statique : reCAPTCHA chargé tôt pour App Check et l'envoi.
   loadRecaptcha().catch(() => { /* réessayé à l'envoi */ });
 }
-if (ACTION === 'cancel') startCancel();
+if (PRO) startPro();
+else if (ACTION === 'leave') startLeave();
+else if (ACTION === 'cancel') startCancel();
 else if (ACTION === 'reschedule') startReschedule();
 else startBooking();
