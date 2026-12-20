@@ -30,7 +30,6 @@ const RTL_LANGS = new Set(['ar', 'he']);
 const FUNCTIONS_BASE = 'https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net';
 const FIREBASE_SDK = 'https://www.gstatic.com/firebasejs/10.7.0/';
 const APP_STORE_URL = 'https://apps.apple.com/app/id6764295184';
-const SITE_URL = 'https://pulsecalendar.app/';
 const CONTACT_EMAIL = 'Contact@PulseCalendar.app';
 const DEMO_ID = 'demo1234';
 
@@ -622,7 +621,7 @@ function setLink(link) {
 
 // ─── Mise en page générale ───────────────────────────────────────────────────
 function initials(name) {
-  return name.trim().split(/\s+/).filter(Boolean).slice(0, 2).map((p) => Array.from(p)[0]).join('').toLocaleUpperCase(LOC);
+  return name.trim().split(/\s+/).filter((p) => /^[\p{L}\p{N}]/u.test(p)).slice(0, 2).map((p) => Array.from(p)[0]).join('').toLocaleUpperCase(LOC);
 }
 function metaItem(ic, text) {
   return h('span', { class: 'meta-item' }, icon(ic), h('span', null, text));
@@ -661,7 +660,6 @@ function endonym(code) {
   return code;
 }
 function renderFooter() {
-  const appLink = h('a', { class: 'app', href: SITE_URL, target: '_blank', rel: 'noopener' }, 'Pulse Calendar');
   const sel = h('select', { id: 'langSelect', 'aria-label': t('language') },
     LANGS.map((c) => h('option', { value: c, selected: c === LANG, lang: c }, endonym(c))));
   sel.addEventListener('change', () => {
@@ -670,7 +668,6 @@ function renderFooter() {
     location.assign(u.toString());
   });
   $('foot').replaceChildren(
-    h('p', null, tn('madeWith', { app: appLink })),
     h('p', null, h('a', { href: APP_STORE_URL, target: '_blank', rel: 'noopener' }, t('createOwn'))),
     h('label', { class: 'lang' }, icon('globe'), h('span', { class: 'sr' }, t('language')), sel),
   );
