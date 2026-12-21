@@ -12,6 +12,8 @@ Lieux, compris dans Pulse Pro, parle maintenant aussi des endroits où tu veux a
 
 Pulse Booking s'ouvre à ceux qui prennent des rendez-vous pour vivre. Le client choisit son heure sur une page avec ta photo, tes prestations et tes prix, sans compte ni application, et une notification te dit qui a réservé et quand. Séances en groupe, liste d'attente et jusqu'à dix questions sont gratuites. Pulse Pro ajoute la confirmation automatique, le temps de trajet entre deux clients, les journées regroupées par secteur, les fiches clients et les forfaits.
 
+Horaires décalés, compris dans Pulse Pro, part maintenant de ton métier : hôpital, pompiers, usine ou restaurant. Pulse prépare tes rythmes, ou tu colories tes jours toi-même, et ton équipe voit qui travaille et échange un jour en deux touches. Un événement supprimé par erreur peut revenir, sauf s'il a des invités.
+
 Elle s'ajoute à la 2.4.0, qui a apporté Lieux, les adresses de tes rendez-vous passés sur une carte.
 
 ### Ce que fait Pulse

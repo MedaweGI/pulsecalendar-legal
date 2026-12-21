@@ -951,7 +951,14 @@ window.PC_I18N = {
   "Places par créneau": "Places per time slot",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Create a public link to share. Your guests pick a slot that works for them from your availability, without seeing your full agenda.",
   "Liste d'attente": "Waiting list",
-  "Voir les 224 fonctions": "See all 224 features"
+  "Annuler": "Undo",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "An event deleted by mistake comes back in one tap, unless it has guests. You set the delay, from 5 seconds to 1 minute.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Drag the bar to shrink the month week by week and leave more room for your list.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Your categories now count all your years, with a filter by period.",
+  "Vue de la rue": "Street view",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Look at the street before you go, right in the event, wherever Apple Maps offers it.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, fire service, factory, restaurant... Pulse sets up your rotations, or you paint your days yourself. See who's working and who's off, and swap a day in two taps. Free for the people you invite.",
+  "Voir les 228 fonctions": "See all 228 features"
  },
  "de": {
   "Organisateur de ponts": "Brückentag-Planer",
@@ -1904,7 +1911,14 @@ window.PC_I18N = {
   "Places par créneau": "Plätze pro Slot",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Erstelle einen öffentlichen Link zum Teilen. Deine Gäste wählen einen passenden Slot aus deiner Verfügbarkeit, ohne deinen kompletten Kalender zu sehen.",
   "Liste d'attente": "Warteliste",
-  "Voir les 224 fonctions": "Alle 224 Funktionen ansehen"
+  "Annuler": "Rückgängig",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Ein versehentlich gelöschter Termin kommt mit einem Tippen zurück, außer er hat Gäste. Du wählst die Zeit, von 5 Sekunden bis 1 Minute.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Zieh den Balken, um den Monat Woche für Woche zu verkleinern und mehr Platz für deine Liste zu haben.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Deine Kategorien zählen alle Jahre, mit einem Filter nach Zeitraum.",
+  "Vue de la rue": "Straßenansicht",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Sieh dir die Straße an, bevor du losgehst, direkt im Termin, wo Apple Karten sie anbietet.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Krankenhaus, Feuerwehr, Fabrik, Restaurant ... Pulse bereitet deine Schichtpläne vor, oder du malst deine Tage selbst aus. Sieh, wer arbeitet und wer frei hat, und tausche einen Tag mit zweimal Tippen. Für Eingeladene kostenlos.",
+  "Voir les 228 fonctions": "Alle 228 Funktionen ansehen"
  },
  "es": {
   "Organisateur de ponts": "Organizador de puentes",
@@ -2856,7 +2870,14 @@ window.PC_I18N = {
   "Places par créneau": "Plazas por horario",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Crea un enlace público para compartir. Tus invitados eligen un horario que les convenga entre tus disponibilidades, sin ver tu agenda completa.",
   "Liste d'attente": "Lista de espera",
-  "Voir les 224 fonctions": "Ver las 224 funciones"
+  "Annuler": "Deshacer",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Un evento borrado por error vuelve con un toque, salvo si tiene invitados. Tú eliges el plazo, de 5 segundos a 1 minuto.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Arrastra la barra para reducir el mes semana a semana y dejar más sitio a tu lista.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Tus categorías cuentan todos tus años, con un filtro por periodo.",
+  "Vue de la rue": "Vista de la calle",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Mira la calle de un lugar antes de ir, en la ficha de la cita, donde Mapas la ofrece.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, bomberos, fábrica, restaurante... Pulse prepara tus turnos, o coloreas tus días tú mismo. Mira quién trabaja y quién libra, y cambia un día en dos toques. Gratis para tus invitados.",
+  "Voir les 228 fonctions": "Ver las 228 funciones"
  },
  "ja": {
   "Organisateur de ponts": "ブリッジプランナー",
@@ -3817,7 +3838,14 @@ window.PC_I18N = {
   "Places par créneau": "1枠あたりの定員",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "公開リンクを作成して共有。ゲストはあなたの空き時間から都合の良い枠を選べます。カレンダー全体を見せることなく。",
   "Liste d'attente": "キャンセル待ち",
-  "Voir les 224 fonctions": "224の機能をすべて見る"
+  "Annuler": "取り消す",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "間違えて削除した予定は、ゲストがいなければ1回のタップで戻ります。時間は5秒から1分まで選べます。",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "バーを動かすと、月が1週間ずつ小さくなり、リストが広くなります。",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "カテゴリはすべての年を数え、期間で絞り込めます。",
+  "Vue de la rue": "通りの眺め",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "出かける前に、予定の画面で通りの様子を見られます（マップが対応している場所）。",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "病院、消防、工場、レストランなど。Pulseがシフトを用意します。自分で日を塗ることもできます。誰が勤務で誰が休みかを見て、2回のタップで日を交換。招待された人は無料です。",
+  "Voir les 228 fonctions": "228の機能をすべて見る"
  },
  "ko": {
   "Organisateur de ponts": "연휴 플래너",
@@ -4785,7 +4813,14 @@ window.PC_I18N = {
   "Places par créneau": "시간대별 정원",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "공유할 공개 링크를 만드세요. 게스트가 전체 일정을 보지 않고 가능한 시간에서 시간대를 선택합니다.",
   "Liste d'attente": "대기자 명단",
-  "Voir les 224 fonctions": "224가지 기능 모두 보기"
+  "Annuler": "실행 취소",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "실수로 삭제한 일정은 초대한 사람이 없으면 한 번의 탭으로 돌아옵니다. 시간은 5초에서 1분까지 고를 수 있습니다.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "막대를 끌면 달이 한 주씩 줄어들고 목록 자리가 넓어집니다.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "카테고리가 모든 해를 집계하고, 기간별로 걸러 볼 수 있습니다.",
+  "Vue de la rue": "거리 보기",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "출발하기 전에 일정 화면에서 거리를 확인하세요. 지도 앱이 지원하는 곳에서 볼 수 있습니다.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "병원, 소방, 공장, 식당... Pulse가 근무표를 준비해 주고, 직접 날짜를 색칠할 수도 있습니다. 누가 일하고 누가 쉬는지 보고, 두 번 탭해 근무일을 바꿔요. 초대받은 사람은 무료입니다.",
+  "Voir les 228 fonctions": "228가지 기능 모두 보기"
  },
  "ar": {
   "Organisateur de ponts": "مخطط الجسور",
@@ -5748,7 +5783,14 @@ window.PC_I18N = {
   "Places par créneau": "الأماكن في كل فترة",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "أنشئ رابطًا عامًا للمشاركة. يختار ضيوفك فترة تناسبهم من إتاحتك، دون رؤية أجندتك الكاملة.",
   "Liste d'attente": "قائمة الانتظار",
-  "Voir les 224 fonctions": "عرض الميزات الـ 224"
+  "Annuler": "تراجع",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "الحدث المحذوف بالخطأ يعود بلمسة واحدة، إلا إذا كان فيه مدعوون. أنت تختار المهلة، من 5 ثوانٍ إلى دقيقة واحدة.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "اسحب الشريط لتصغير الشهر أسبوعًا بعد أسبوع وترك مساحة أكبر لقائمتك.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "فئاتك تحسب كل سنواتك، مع تصفية حسب الفترة.",
+  "Vue de la rue": "عرض الشارع",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "شاهد الشارع قبل أن تذهب، داخل الموعد نفسه، حيث توفّره الخرائط.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "مستشفى، إطفاء، مصنع، مطعم... يجهّز Pulse مناوباتك، أو تلوّن أيامك بنفسك. اعرف من يعمل ومن يرتاح، وبدّل يومًا بلمستين. مجاني لمن تدعوهم.",
+  "Voir les 228 fonctions": "عرض الميزات الـ 228"
  },
  "ru": {
   "Organisateur de ponts": "Планировщик длинных выходных",
@@ -6708,7 +6750,14 @@ window.PC_I18N = {
   "Places par créneau": "Мест на одно время",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Создайте публичную ссылку для шеринга. Ваши гости выбирают подходящий слот из Вашей доступности, не видя полного расписания.",
   "Liste d'attente": "Лист ожидания",
-  "Voir les 224 fonctions": "Смотреть все 224 функции"
+  "Annuler": "Отменить",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Событие, удалённое по ошибке, возвращается одним касанием, если в нём нет гостей. Время выбираешь ты: от 5 секунд до 1 минуты.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Тяни полоску, чтобы уменьшать месяц неделя за неделей и оставить больше места списку.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Категории считают все твои годы, с фильтром по периоду.",
+  "Vue de la rue": "Вид улицы",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Посмотри на улицу перед выходом, прямо в карточке встречи, где её показывают Карты.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Больница, пожарная служба, завод, ресторан... Pulse подготовит график, или ты раскрасишь дни по-своему. Смотри, кто работает, а кто отдыхает, и меняйся днями в два касания. Бесплатно для приглашённых.",
+  "Voir les 228 fonctions": "Смотреть все 228 функции"
  },
  "zh-Hans": {
   "Organisateur de ponts": "拼假规划",
@@ -7676,7 +7725,14 @@ window.PC_I18N = {
   "Places par créneau": "每个时段的名额",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "创建可分享的公开链接。访客从您的空闲中选适合的时段，无需查看您的完整日程。",
   "Liste d'attente": "候补名单",
-  "Voir les 224 fonctions": "查看全部 224 项功能"
+  "Annuler": "撤销",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "误删的日程点一下就能恢复，有受邀者的除外。时间由你定，从 5 秒到 1 分钟。",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "拖动横条，让月份一周一周地缩小，给列表留出更多空间。",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "你的类别会统计所有年份，并可按时间段筛选。",
+  "Vue de la rue": "街景",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "出发前先看看街道，就在日程里，“地图”支持的地方都能看。",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "医院、消防、工厂、餐厅……Pulse 为你准备轮班，你也可以自己给日子上色。 看看谁在上班、谁在休息，点两下就能换一天班。受邀的人免费。",
+  "Voir les 228 fonctions": "查看全部 228 项功能"
  },
  "en-US": {
   "Organisateur de ponts": "Bridge Planner",
@@ -8687,7 +8743,14 @@ window.PC_I18N = {
   "Places par créneau": "Posti per slot",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Crea un link pubblico da condividere. I tuoi ospiti scelgono uno slot adatto a loro dalla tua disponibilità, senza vedere l'intera agenda.",
   "Liste d'attente": "Lista d'attesa",
-  "Voir les 224 fonctions": "Vedi tutte le 224 funzioni"
+  "Annuler": "Annulla",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Un evento eliminato per errore torna con un tocco, tranne se ha invitati. Scegli tu il tempo, da 5 secondi a 1 minuto.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Trascina la barra per ridurre il mese settimana per settimana e lasciare più spazio al tuo elenco.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Le tue categorie contano tutti gli anni, con un filtro per periodo.",
+  "Vue de la rue": "Vista della strada",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Guarda la strada di un luogo prima di andarci, nella scheda dell'appuntamento, dove Mappe la offre.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Ospedale, vigili del fuoco, fabbrica, ristorante... Pulse prepara i tuoi turni, oppure colori tu i tuoi giorni. Vedi chi lavora e chi riposa, e scambia un giorno in due tocchi. Gratis per chi inviti.",
+  "Voir les 228 fonctions": "Vedi tutte le 228 funzioni"
  },
  "pt-BR": {
   "Organisateur de ponts": "Planejador de pontes",
@@ -9658,7 +9721,14 @@ window.PC_I18N = {
   "Places par créneau": "Vagas por horário",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Crie um link público para compartilhar. Seus convidados escolhem um horário disponível, sem ver sua agenda completa.",
   "Liste d'attente": "Lista de espera",
-  "Voir les 224 fonctions": "Ver os 224 recursos"
+  "Annuler": "Desfazer",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Um evento apagado por engano volta com um toque, exceto se tiver convidados. Você escolhe o tempo, de 5 segundos a 1 minuto.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Arraste a barra para reduzir o mês semana a semana e deixar mais espaço para a sua lista.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Suas categorias contam todos os seus anos, com um filtro por período.",
+  "Vue de la rue": "Vista da rua",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Veja a rua de um lugar antes de ir, na ficha do compromisso, onde o Mapas oferece.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, bombeiros, fábrica, restaurante... O Pulse prepara suas escalas, ou você pinta seus dias. Veja quem trabalha e quem está de folga, e troque um dia em dois toques. Grátis para seus convidados.",
+  "Voir les 228 fonctions": "Ver os 228 recursos"
  },
  "pt-PT": {
   "Organisateur de ponts": "Planeador de pontes",
@@ -10629,7 +10699,14 @@ window.PC_I18N = {
   "Places par créneau": "Lugares por horário",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Cria um link público para partilhar. Os teus convidados escolhem um slot disponível, sem ver a tua agenda completa.",
   "Liste d'attente": "Lista de espera",
-  "Voir les 224 fonctions": "Ver as 224 funcionalidades"
+  "Annuler": "Anular",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Um evento apagado por engano volta com um toque, exceto se tiver convidados. Tu escolhes o tempo, de 5 segundos a 1 minuto.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Arrasta a barra para reduzir o mês semana a semana e deixar mais espaço para a tua lista.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "As tuas categorias contam todos os teus anos, com um filtro por período.",
+  "Vue de la rue": "Vista da rua",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Vê a rua de um local antes de ires, na ficha do compromisso, onde o Mapas a oferece.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, bombeiros, fábrica, restaurante... O Pulse prepara os teus turnos, ou pintas tu os teus dias. Vê quem trabalha e quem está de folga, e troca um dia em dois toques. Grátis para os teus convidados.",
+  "Voir les 228 fonctions": "Ver as 228 funcionalidades"
  },
  "tr": {
   "Organisateur de ponts": "Köprü planlayıcı",
@@ -11600,7 +11677,14 @@ window.PC_I18N = {
   "Places par créneau": "Saat başına kontenjan",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Paylaşmak için herkese açık bir bağlantı oluştur. Misafirlerin, tam gündemini görmeden uygunluğundan kendilerine uygun bir slot seçer.",
   "Liste d'attente": "Bekleme listesi",
-  "Voir les 224 fonctions": "224 özelliğin tümünü gör"
+  "Annuler": "Geri al",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Yanlışlıkla silinen bir etkinlik, davetlisi yoksa tek dokunuşla geri gelir. Süreyi sen seçersin: 5 saniyeden 1 dakikaya kadar.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Ayı hafta hafta küçültmek ve listene daha çok yer açmak için çubuğu sürükle.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Kategorilerin tüm yıllarını sayar, döneme göre filtre ile.",
+  "Vue de la rue": "Sokak görünümü",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Gitmeden önce sokağı gör; Haritalar'ın sunduğu yerlerde doğrudan randevunun içinde.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hastane, itfaiye, fabrika, restoran... Pulse vardiyalarını hazırlar ya da günlerini kendin boyarsın. Kimin çalıştığını, kimin izinli olduğunu gör ve iki dokunuşla gün değiştir. Davet ettiklerin için ücretsiz.",
+  "Voir les 228 fonctions": "228 özelliğin tümünü gör"
  },
  "el": {
   "Organisateur de ponts": "Σχεδιαστής γεφυρών",
@@ -12571,7 +12655,14 @@ window.PC_I18N = {
   "Places par créneau": "Θέσεις ανά ώρα",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Δημιουργήστε δημόσιο σύνδεσμο για κοινοποίηση. Οι επισκέπτες σας επιλέγουν θυρίδα που τους ταιριάζει από τη διαθεσιμότητά σας, χωρίς να βλέπουν ολόκληρο το ημερολόγιό σας.",
   "Liste d'attente": "Λίστα αναμονής",
-  "Voir les 224 fonctions": "Δες και τις 224 λειτουργίες"
+  "Annuler": "Αναίρεση",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Ένα συμβάν που διαγράφηκε κατά λάθος επιστρέφει με ένα άγγιγμα, εκτός αν έχει καλεσμένους. Εσύ ορίζεις τον χρόνο, από 5 δευτερόλεπτα έως 1 λεπτό.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Σύρε τη μπάρα για να μικρύνεις τον μήνα εβδομάδα με εβδομάδα και να μείνει χώρος για τη λίστα σου.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Οι κατηγορίες σου μετρούν όλα τα χρόνια, με φίλτρο ανά περίοδο.",
+  "Vue de la rue": "Προβολή δρόμου",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Δες τον δρόμο πριν πας, μέσα στο ραντεβού, όπου το προσφέρουν οι Χάρτες.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Νοσοκομείο, πυροσβεστική, εργοστάσιο, εστιατόριο... Το Pulse ετοιμάζει τις βάρδιες σου ή χρωματίζεις εσύ τις μέρες σου. Δες ποιος δουλεύει και ποιος έχει ρεπό, και άλλαξε μια μέρα με δύο αγγίγματα. Δωρεάν για όσους προσκαλείς.",
+  "Voir les 228 fonctions": "Δες και τις 228 λειτουργίες"
  },
  "vi": {
   "Organisateur de ponts": "Kế hoạch cầu nối",
@@ -13542,7 +13633,14 @@ window.PC_I18N = {
   "Places par créneau": "Số chỗ mỗi khung giờ",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Tạo liên kết công khai để chia sẻ. Khách của bạn chọn khung giờ phù hợp từ lịch rảnh, mà không thấy toàn bộ lịch trình của bạn.",
   "Liste d'attente": "Danh sách chờ",
-  "Voir les 224 fonctions": "Xem tất cả 224 tính năng"
+  "Annuler": "Hoàn tác",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Sự kiện bị xóa nhầm trở lại chỉ với một lần chạm, trừ khi có khách mời. Bạn chọn thời gian, từ 5 giây đến 1 phút.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Kéo thanh để thu gọn tháng từng tuần một và dành thêm chỗ cho danh sách.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Danh mục của bạn tính tất cả các năm, có bộ lọc theo khoảng thời gian.",
+  "Vue de la rue": "Xem đường phố",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Xem con đường trước khi đi, ngay trong lịch hẹn, ở những nơi Apple Maps hỗ trợ.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Bệnh viện, cứu hỏa, nhà máy, nhà hàng... Pulse chuẩn bị lịch ca cho bạn, hoặc bạn tự tô màu các ngày. Xem ai đang làm, ai đang nghỉ và đổi ngày chỉ với hai lần chạm. Miễn phí cho người bạn mời.",
+  "Voir les 228 fonctions": "Xem tất cả 228 tính năng"
  },
  "da": {
   "Organisateur de ponts": "Brodage-planlægger",
@@ -14513,7 +14611,14 @@ window.PC_I18N = {
   "Places par créneau": "Pladser pr. tid",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Opret et offentligt link, du kan dele. Dine gæster vælger et tidspunkt, der passer dem, ud fra din tilgængelighed, uden at se hele din kalender.",
   "Liste d'attente": "Venteliste",
-  "Voir les 224 fonctions": "Se alle 224 funktioner"
+  "Annuler": "Fortryd",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "En begivenhed, der er slettet ved en fejl, kommer tilbage med ét tryk, medmindre den har gæster. Du vælger tiden, fra 5 sekunder til 1 minut.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Træk i bjælken for at gøre måneden mindre uge for uge og give mere plads til din liste.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Dine kategorier tæller alle dine år med et filter efter periode.",
+  "Vue de la rue": "Gadevisning",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Se gaden, før du tager af sted, direkte i aftalen, hvor Apple Kort tilbyder det.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, brandvæsen, fabrik, restaurant... Pulse gør dine vagtplaner klar, eller du farver selv dine dage. Se, hvem der arbejder, og hvem der har fri, og byt en dag med to tryk. Gratis for dem, du inviterer.",
+  "Voir les 228 fonctions": "Se alle 228 funktioner"
  },
  "nl": {
   "Organisateur de ponts": "Bruggetjesplanner",
@@ -15484,7 +15589,14 @@ window.PC_I18N = {
   "Places par créneau": "Plaatsen per tijdstip",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Maak een openbare link om te delen. Je gasten kiezen uit je beschikbaarheid een moment dat hen past, zonder je volledige agenda te zien.",
   "Liste d'attente": "Wachtlijst",
-  "Voir les 224 fonctions": "Bekijk alle 224 functies"
+  "Annuler": "Ongedaan maken",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Een per ongeluk verwijderde afspraak komt met één tik terug, behalve als er gasten zijn. Jij kiest de tijd, van 5 seconden tot 1 minuut.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Sleep de balk om de maand week voor week te verkleinen en meer ruimte te laten voor je lijst.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Je categorieën tellen al je jaren mee, met een filter per periode.",
+  "Vue de la rue": "Straatbeeld",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Bekijk de straat voor je vertrekt, in de afspraak zelf, waar Apple Kaarten dat biedt.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Ziekenhuis, brandweer, fabriek, restaurant... Pulse zet je roosters klaar, of je kleurt je dagen zelf in. Zie wie werkt en wie vrij is, en ruil een dag met twee tikken. Gratis voor wie je uitnodigt.",
+  "Voir les 228 fonctions": "Bekijk alle 228 functies"
  },
  "fi": {
   "Organisateur de ponts": "Pitkien viikonloppujen suunnittelija",
@@ -16455,7 +16567,14 @@ window.PC_I18N = {
   "Places par créneau": "Paikkoja aikaa kohden",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Luo jaettava julkinen linkki. Vieraasi valitsevat sopivan ajan vapaistasi näkemättä koko kalenteriasi.",
   "Liste d'attente": "Jonotuslista",
-  "Voir les 224 fonctions": "Katso kaikki 224 toimintoa"
+  "Annuler": "Kumoa",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Vahingossa poistettu tapahtuma palaa yhdellä napautuksella, paitsi jos siinä on vieraita. Valitset ajan itse, 5 sekunnista 1 minuuttiin.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Vedä palkkia, niin kuukausi pienenee viikko kerrallaan ja luettelolle jää enemmän tilaa.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Luokkasi laskevat kaikki vuotesi, ja voit suodattaa ajanjakson mukaan.",
+  "Vue de la rue": "Katunäkymä",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Katso katua ennen lähtöä suoraan tapaamisesta, jos Apple Kartat tarjoaa sen.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Sairaala, pelastuslaitos, tehdas, ravintola... Pulse valmistelee vuorokiertosi, tai väritä päiväsi itse. Näe, kuka on töissä ja kuka vapaalla, ja vaihda päivä kahdella napautuksella. Ilmainen kutsutuille.",
+  "Voir les 228 fonctions": "Katso kaikki 228 toimintoa"
  },
  "he": {
   "Organisateur de ponts": "תכנון גשרים",
@@ -17426,7 +17545,14 @@ window.PC_I18N = {
   "Places par créneau": "מקומות בכל חלון זמן",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "צרו קישור ציבורי לשיתוף. האורחים בוחרים חלון שמתאים להם מתוך הזמינות שלכם, בלי לראות את כל היומן.",
   "Liste d'attente": "רשימת המתנה",
-  "Voir les 224 fonctions": "לכל 224 התכונות"
+  "Annuler": "ביטול",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "אירוע שנמחק בטעות חוזר בנגיעה אחת, אלא אם יש בו מוזמנים. אפשר לקבוע את הזמן, מ-5 שניות עד דקה.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "גוררים את הפס כדי לכווץ את החודש שבוע אחר שבוע ולהשאיר יותר מקום לרשימה.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "הקטגוריות סופרות את כל השנים שלך, עם סינון לפי תקופה.",
+  "Vue de la rue": "תצוגת רחוב",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "אפשר לראות את הרחוב לפני שיוצאים, ישר בפגישה, במקומות שבהם ״מפות״ מציעה זאת.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "בית חולים, כיבוי אש, מפעל, מסעדה... Pulse מכין את המשמרות, או שצובעים את הימים לבד. רואים מי עובד ומי במנוחה, ומחליפים יום בשתי נגיעות. בחינם למוזמנים.",
+  "Voir les 228 fonctions": "לכל 228 התכונות"
  },
  "hi": {
   "Organisateur de ponts": "पुल छुट्टी प्लानर",
@@ -18397,7 +18523,14 @@ window.PC_I18N = {
   "Places par créneau": "हर स्लॉट में जगहें",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "शेयर करने के लिए सार्वजनिक लिंक बनाएँ। आपके मेहमान आपकी पूरी एजेंडा देखे बिना, आपकी उपलब्धता में से अपने लिए सही स्लॉट चुनते हैं।",
   "Liste d'attente": "प्रतीक्षा सूची",
-  "Voir les 224 fonctions": "सभी 224 फ़ीचर देखें"
+  "Annuler": "वापस लें",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "गलती से हटाया गया इवेंट एक टैप में वापस आता है, बशर्ते उसमें मेहमान न हों। समय आप चुनें, 5 सेकंड से 1 मिनट तक।",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "महीने को हफ़्ते दर हफ़्ते छोटा करने और सूची को ज़्यादा जगह देने के लिए पट्टी खींचें।",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "आपकी श्रेणियाँ सभी साल गिनती हैं, अवधि के फ़िल्टर के साथ।",
+  "Vue de la rue": "सड़क का दृश्य",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "जाने से पहले सड़क देखें, सीधे अपॉइंटमेंट में, जहाँ Apple Maps इसे दिखाता है।",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "अस्पताल, दमकल, फ़ैक्टरी, रेस्टोरेंट... Pulse आपकी शिफ़्ट तैयार करता है, या आप अपने दिन खुद रंगें। देखें कौन काम पर है और कौन छुट्टी पर, और दो टैप में दिन बदलें। बुलाए गए लोगों के लिए मुफ़्त।",
+  "Voir les 228 fonctions": "सभी 228 फ़ीचर देखें"
  },
  "hu": {
   "Organisateur de ponts": "Áthidaló napok tervezője",
@@ -19368,7 +19501,14 @@ window.PC_I18N = {
   "Places par créneau": "Helyek időpontonként",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Hozz létre egy megosztható nyilvános linket. A vendégeid a szabad időpontjaid közül választanak, anélkül, hogy a teljes naptáradat látnák.",
   "Liste d'attente": "Várólista",
-  "Voir les 224 fonctions": "Mind a 224 funkció megtekintése"
+  "Annuler": "Visszavonás",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "A véletlenül törölt esemény egy koppintással visszajön, kivéve, ha vannak vendégei. Te állítod be az időt, 5 másodperctől 1 percig.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Húzd a sávot, hogy a hónap hétről hétre kisebb legyen, és több hely maradjon a listádnak.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "A kategóriáid minden évedet számolják, időszak szerinti szűrővel.",
+  "Vue de la rue": "Utcakép",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Nézd meg az utcát indulás előtt, közvetlenül a találkozóban, ahol a Térképek kínálja.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Kórház, tűzoltóság, gyár, étterem... A Pulse előkészíti a beosztásodat, vagy te színezed ki a napjaidat. Lásd, ki dolgozik és ki szabad, és cserélj napot két koppintással. A meghívottaknak ingyenes.",
+  "Voir les 228 fonctions": "Mind a 228 funkció megtekintése"
  },
  "id": {
   "Organisateur de ponts": "Perencana libur panjang",
@@ -20339,7 +20479,14 @@ window.PC_I18N = {
   "Places par créneau": "Tempat per slot",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Buat tautan publik untuk dibagikan. Tamumu memilih slot yang cocok dari ketersediaanmu, tanpa melihat seluruh agendamu.",
   "Liste d'attente": "Daftar tunggu",
-  "Voir les 224 fonctions": "Lihat semua 224 fitur"
+  "Annuler": "Urungkan",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Acara yang terhapus tidak sengaja kembali dengan satu ketukan, kecuali ada tamunya. Kamu yang atur waktunya, dari 5 detik sampai 1 menit.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Tarik bilahnya untuk mengecilkan bulan minggu demi minggu dan memberi lebih banyak ruang untuk daftarmu.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Kategorimu menghitung semua tahunmu, dengan filter per periode.",
+  "Vue de la rue": "Tampilan jalan",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Lihat jalannya sebelum berangkat, langsung di janji temu, di tempat yang didukung Apple Maps.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Rumah sakit, pemadam kebakaran, pabrik, restoran... Pulse menyiapkan jadwal shift-mu, atau kamu warnai sendiri harimu. Lihat siapa yang kerja dan siapa yang libur, lalu tukar hari dengan dua ketukan. Gratis untuk yang kamu undang.",
+  "Voir les 228 fonctions": "Lihat semua 228 fitur"
  },
  "ms": {
   "Organisateur de ponts": "Perancang hari sambung cuti",
@@ -21310,7 +21457,14 @@ window.PC_I18N = {
   "Places par créneau": "Tempat setiap slot",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Cipta pautan awam untuk dikongsi. Tetamu anda memilih slot yang sesuai daripada ketersediaan anda, tanpa melihat agenda penuh anda.",
   "Liste d'attente": "Senarai menunggu",
-  "Voir les 224 fonctions": "Lihat kesemua 224 fungsi"
+  "Annuler": "Buat asal",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Acara yang terpadam kembali dengan satu ketikan, kecuali jika ada tetamu. Anda pilih tempohnya, dari 5 saat hingga 1 minit.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Seret bar untuk mengecilkan bulan minggu demi minggu dan memberi lebih ruang kepada senarai anda.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Kategori anda mengira semua tahun anda, dengan penapis mengikut tempoh.",
+  "Vue de la rue": "Paparan jalan",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Lihat jalan sebelum pergi, terus dalam janji temu, di tempat yang disediakan oleh Apple Maps.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, bomba, kilang, restoran... Pulse menyediakan syif anda, atau anda warnakan sendiri hari anda. Lihat siapa bekerja dan siapa cuti, dan tukar hari dengan dua ketikan. Percuma untuk orang yang anda jemput.",
+  "Voir les 228 fonctions": "Lihat kesemua 228 fungsi"
  },
  "nb": {
   "Organisateur de ponts": "Brodager-planlegger",
@@ -22281,7 +22435,14 @@ window.PC_I18N = {
   "Places par créneau": "Plasser per tidspunkt",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Lag en offentlig lenke du kan dele. Gjestene velger et tidspunkt som passer dem blant det du har ledig, uten å se hele agendaen din.",
   "Liste d'attente": "Venteliste",
-  "Voir les 224 fonctions": "Se alle 224 funksjoner"
+  "Annuler": "Angre",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "En hendelse du slettet ved en feil, kommer tilbake med ett trykk, med mindre den har gjester. Du velger tiden, fra 5 sekunder til 1 minutt.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Dra i linjen for å gjøre måneden mindre uke for uke og gi mer plass til listen din.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Kategoriene dine teller alle årene dine, med et filter etter periode.",
+  "Vue de la rue": "Gatevisning",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Se gaten før du drar, rett i avtalen, der Apple Kart tilbyr det.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Sykehus, brannvesen, fabrikk, restaurant ... Pulse setter opp turnusen din, eller du fargelegger dagene selv. Se hvem som jobber og hvem som har fri, og bytt en dag med to trykk. Gratis for dem du inviterer.",
+  "Voir les 228 fonctions": "Se alle 228 funksjoner"
  },
  "pl": {
   "Organisateur de ponts": "Planer długich weekendów",
@@ -23252,7 +23413,14 @@ window.PC_I18N = {
   "Places par créneau": "Miejsca na termin",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Utwórz publiczny link do udostępniania. Goście wybiorą dogodny termin spośród Twojej dostępności, nie widząc całego kalendarza.",
   "Liste d'attente": "Lista oczekujących",
-  "Voir les 224 fonctions": "Zobacz wszystkie 224 funkcje"
+  "Annuler": "Cofnij",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Wydarzenie usunięte przez pomyłkę wraca jednym stuknięciem, chyba że ma gości. Ty wybierasz czas, od 5 sekund do 1 minuty.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Przeciągnij pasek, aby zmniejszać miesiąc tydzień po tygodniu i zostawić więcej miejsca na listę.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Twoje kategorie liczą wszystkie lata, z filtrem według okresu.",
+  "Vue de la rue": "Widok ulicy",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Zobacz ulicę, zanim tam pójdziesz, prosto w spotkaniu, tam gdzie Mapy ją oferują.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Szpital, straż pożarna, fabryka, restauracja... Pulse przygotuje twój grafik albo sam pokolorujesz swoje dni. Zobacz, kto pracuje, a kto ma wolne, i zamień dzień dwoma stuknięciami. Za darmo dla zaproszonych.",
+  "Voir les 228 fonctions": "Zobacz wszystkie 228 funkcje"
  },
  "ro": {
   "Organisateur de ponts": "Planificator de punți",
@@ -24223,7 +24391,14 @@ window.PC_I18N = {
   "Places par créneau": "Locuri pe interval",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Creează un link public de distribuit. Invitații tăi aleg un interval potrivit din disponibilitatea ta, fără să-ți vadă agenda completă.",
   "Liste d'attente": "Listă de așteptare",
-  "Voir les 224 fonctions": "Vezi toate cele 224 de funcții"
+  "Annuler": "Anulează",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Un eveniment șters din greșeală revine dintr-o atingere, dacă nu are invitați. Tu alegi timpul, de la 5 secunde la 1 minut.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Trage de bară ca să micșorezi luna săptămână cu săptămână și să lași mai mult loc listei.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Categoriile tale numără toți anii, cu un filtru pe perioadă.",
+  "Vue de la rue": "Imagine din stradă",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Vezi strada înainte să mergi, chiar în programare, acolo unde Hărți o oferă.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Spital, pompieri, fabrică, restaurant... Pulse îți pregătește turele, sau îți colorezi singur zilele. Vezi cine lucrează și cine e liber și schimbă o zi din două atingeri. Gratuit pentru cei invitați.",
+  "Voir les 228 fonctions": "Vezi toate cele 228 de funcții"
  },
  "sk": {
   "Organisateur de ponts": "Plánovač mostov",
@@ -25194,7 +25369,14 @@ window.PC_I18N = {
   "Places par créneau": "Miesta na termín",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Vytvor verejný odkaz na zdieľanie. Tvoji hostia si z tvojej dostupnosti vyberú vyhovujúci termín bez toho, aby videli celú tvoju agendu.",
   "Liste d'attente": "Čakacia listina",
-  "Voir les 224 fonctions": "Pozrieť všetkých 224 funkcií"
+  "Annuler": "Späť",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Udalosť vymazaná omylom sa vráti jedným ťuknutím, ak nemá hostí. Čas si nastavíš, od 5 sekúnd do 1 minúty.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Ťahaj za lištu a zmenšuj mesiac týždeň po týždni, aby zostalo viac miesta na zoznam.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Tvoje kategórie počítajú všetky roky, s filtrom podľa obdobia.",
+  "Vue de la rue": "Pohľad na ulicu",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Pozri si ulicu, skôr než tam pôjdeš, priamo v stretnutí, tam kde ju Mapy ponúkajú.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Nemocnica, hasiči, továreň, reštaurácia... Pulse pripraví tvoje zmeny, alebo si dni vyfarbíš podľa seba. Pozri sa, kto pracuje a kto má voľno, a vymeň deň dvoma ťuknutiami. Pre pozvaných zadarmo.",
+  "Voir les 228 fonctions": "Pozrieť všetkých 228 funkcií"
  },
  "sv": {
   "Organisateur de ponts": "Brygdagsplanerare",
@@ -26165,7 +26347,14 @@ window.PC_I18N = {
   "Places par créneau": "Platser per tid",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Skapa en publik länk att dela. Dina gäster väljer en tid som passar dem bland dina lediga tider, utan att se hela din agenda.",
   "Liste d'attente": "Väntelista",
-  "Voir les 224 fonctions": "Se alla 224 funktioner"
+  "Annuler": "Ångra",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "En händelse som raderats av misstag kommer tillbaka med ett tryck, om den inte har gäster. Du väljer tiden, från 5 sekunder till 1 minut.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Dra i fältet för att krympa månaden vecka för vecka och ge mer plats åt din lista.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Dina kategorier räknar alla dina år, med ett filter per period.",
+  "Vue de la rue": "Gatuvy",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Titta på gatan innan du går, direkt i bokningen, där Apple Kartor erbjuder det.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Sjukhus, räddningstjänst, fabrik, restaurang ... Pulse förbereder dina scheman, eller så färglägger du dagarna själv. Se vem som jobbar och vem som är ledig, och byt en dag med två tryck. Gratis för dem du bjuder in.",
+  "Voir les 228 fonctions": "Se alla 228 funktioner"
  },
  "th": {
   "Organisateur de ponts": "ตัววางแผนวันหยุดคาบเกี่ยว",
@@ -27136,7 +27325,14 @@ window.PC_I18N = {
   "Places par créneau": "จำนวนที่ต่อช่วงเวลา",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "สร้างลิงก์สาธารณะเพื่อแชร์ แขกของคุณเลือกช่วงเวลาที่สะดวกจากเวลาว่างของคุณ โดยไม่เห็นตารางทั้งหมด",
   "Liste d'attente": "รายชื่อรอ",
-  "Voir les 224 fonctions": "ดูฟังก์ชันทั้ง 224 รายการ"
+  "Annuler": "เลิกทำ",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "กิจกรรมที่ลบผิดกลับมาได้ในแตะเดียว ยกเว้นเมื่อมีแขก คุณเลือกเวลาได้ ตั้งแต่ 5 วินาทีถึง 1 นาที",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "ลากแถบเพื่อย่อเดือนทีละสัปดาห์ และเหลือที่ให้รายการของคุณมากขึ้น",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "หมวดหมู่ของคุณนับทุกปี พร้อมตัวกรองตามช่วงเวลา",
+  "Vue de la rue": "มุมมองถนน",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "ดูถนนก่อนออกเดินทางได้ในหน้านัดหมาย ในที่ที่ Apple Maps รองรับ",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "โรงพยาบาล ดับเพลิง โรงงาน ร้านอาหาร... Pulse จัดกะให้คุณ หรือคุณจะระบายสีวันเองก็ได้ ดูว่าใครทำงาน ใครหยุด และสลับวันได้ในสองแตะ ฟรีสำหรับคนที่คุณเชิญ",
+  "Voir les 228 fonctions": "ดูฟังก์ชันทั้ง 228 รายการ"
  },
  "uk": {
   "Organisateur de ponts": "Планувальник мостів",
@@ -28107,7 +28303,14 @@ window.PC_I18N = {
   "Places par créneau": "Місць на один час",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Створи публічне посилання, яким можна поділитися. Гості обирають зручний для себе проміжок із твоєї доступності, не бачачи всього твого розкладу.",
   "Liste d'attente": "Список очікування",
-  "Voir les 224 fonctions": "Переглянути всі 224 функції"
+  "Annuler": "Скасувати",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Подія, видалена помилково, повертається одним дотиком, якщо в ній немає гостей. Час обираєш ти: від 5 секунд до 1 хвилини.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Тягни смужку, щоб зменшувати місяць тиждень за тижнем і лишити більше місця списку.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Категорії рахують усі твої роки, з фільтром за періодом.",
+  "Vue de la rue": "Вигляд вулиці",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Подивись на вулицю перед виходом, просто в картці зустрічі, де її показують Карти.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Лікарня, пожежна служба, завод, ресторан... Pulse підготує твій графік, або ти розфарбуєш дні по-своєму. Дивись, хто працює, а хто відпочиває, і міняйся днями у два дотики. Безкоштовно для запрошених.",
+  "Voir les 228 fonctions": "Переглянути всі 228 функції"
  },
  "zh-Hant": {
   "Organisateur de ponts": "連假規劃",
@@ -29078,7 +29281,14 @@ window.PC_I18N = {
   "Places par créneau": "每個時段的名額",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "建立一個可分享的公開連結。賓客會從你的空檔中選擇合適的時段，看不到你完整的行程。",
   "Liste d'attente": "候補名單",
-  "Voir les 224 fonctions": "查看全部 224 項功能"
+  "Annuler": "復原",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "誤刪的行程點一下就能復原，有受邀者的除外。時間由你決定，從 5 秒到 1 分鐘。",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "拖動橫條，讓月份一週一週縮小，為列表留出更多空間。",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "你的類別會統計所有年份，並可依期間篩選。",
+  "Vue de la rue": "街景",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "出發前先看看街道，就在行程裡，「地圖」支援的地方都能看。",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "醫院、消防、工廠、餐廳……Pulse 為你準備輪班，你也可以自己為日子上色。 看看誰在上班、誰在休息，點兩下就能換一天班。受邀的人免費。",
+  "Voir les 228 fonctions": "查看全部 228 項功能"
  },
  "ca": {
   "Organisateur de ponts": "Planificador de ponts",
@@ -30049,7 +30259,14 @@ window.PC_I18N = {
   "Places par créneau": "Places per franja",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Crea un enllaç públic per compartir. Els teus convidats trien la franja que els va bé dins la teva disponibilitat, sense veure tota l'agenda.",
   "Liste d'attente": "Llista d'espera",
-  "Voir les 224 fonctions": "Veure les 224 funcions"
+  "Annuler": "Desfés",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Un esdeveniment esborrat per error torna amb un toc, tret que tingui convidats. Tu tries el temps, de 5 segons a 1 minut.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Arrossega la barra per reduir el mes setmana a setmana i deixar més espai a la teva llista.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Les teves categories compten tots els teus anys, amb un filtre per període.",
+  "Vue de la rue": "Vista del carrer",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Mira el carrer d'un lloc abans d'anar-hi, a la fitxa de la cita, on Mapes l'ofereix.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Hospital, bombers, fàbrica, restaurant... Pulse prepara els teus torns, o acoloreixes tu els teus dies. Mira qui treballa i qui descansa, i canvia un dia amb dos tocs. Gratis per als teus convidats.",
+  "Voir les 228 fonctions": "Veure les 228 funcions"
  },
  "hr": {
   "Organisateur de ponts": "Planer produljenih vikenda",
@@ -31020,7 +31237,14 @@ window.PC_I18N = {
   "Places par créneau": "Mjesta po terminu",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Stvori javnu poveznicu za dijeljenje. Tvoji gosti biraju termin koji im odgovara iz tvoje dostupnosti, a ne vide cijelu tvoju agendu.",
   "Liste d'attente": "Lista čekanja",
-  "Voir les 224 fonctions": "Pogledaj sve 224 funkcije"
+  "Annuler": "Poništi",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Događaj izbrisan greškom vraća se jednim dodirom, osim ako ima goste. Vrijeme biraš ti, od 5 sekundi do 1 minute.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Povuci traku da smanjiš mjesec tjedan po tjedan i ostaviš više mjesta popisu.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Tvoje kategorije broje sve godine, uz filtar po razdoblju.",
+  "Vue de la rue": "Pogled na ulicu",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Pogledaj ulicu prije polaska, izravno u terminu, tamo gdje je Karte nude.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Bolnica, vatrogasci, tvornica, restoran... Pulse priprema tvoje smjene ili dane bojiš po svom. Vidi tko radi, a tko je slobodan, i zamijeni dan u dva dodira. Besplatno za pozvane.",
+  "Voir les 228 fonctions": "Pogledaj sve 228 funkcije"
  },
  "cs": {
   "Organisateur de ponts": "Plánovač mostů",
@@ -31991,6 +32215,13 @@ window.PC_I18N = {
   "Places par créneau": "Místa na termín",
   "Crée un lien public à partager. Tes invités choisissent un créneau qui leur convient parmi tes disponibilités, sans voir ton agenda complet.": "Vytvoř veřejný odkaz ke sdílení. Hosté si z tvé dostupnosti vyberou vhodný termín, aniž by viděli celou tvou agendu.",
   "Liste d'attente": "Čekací listina",
-  "Voir les 224 fonctions": "Zobrazit všech 224 funkcí"
+  "Annuler": "Zpět",
+  "Un événement supprimé par erreur revient d'une touche, sauf s'il a des invités. Tu règles le délai, de 5 secondes à 1 minute.": "Událost smazaná omylem se vrátí jedním klepnutím, pokud nemá hosty. Čas si nastavíš, od 5 sekund do 1 minuty.",
+  "Tire la barre pour réduire le mois semaine par semaine et laisser plus de place à ta liste.": "Táhni za lištu a zmenšuj měsíc týden po týdnu, ať zbude víc místa na seznam.",
+  "Tes catégories comptent toutes tes années, avec un filtre par période.": "Tvoje kategorie počítají všechny roky, s filtrem podle období.",
+  "Vue de la rue": "Pohled na ulici",
+  "Regarde la rue d'un lieu avant d'y aller, dans la fiche du rendez-vous, là où Plans la propose.": "Podívej se na ulici, než tam vyrazíš, přímo ve schůzce, tam kde ji Mapy nabízejí.",
+  "Hôpital, pompiers, usine, restaurant... Pulse prépare tes rythmes, ou tu colories tes jours toi-même. Vois qui travaille et qui est en repos, et échange un jour en deux touches. Gratuit pour tes invités.": "Nemocnice, hasiči, továrna, restaurace... Pulse připraví tvoje směny, nebo si dny vybarvíš podle sebe. Podívej se, kdo pracuje a kdo má volno, a vyměň den dvěma klepnutími. Pro pozvané zdarma.",
+  "Voir les 228 fonctions": "Zobrazit všech 228 funkcí"
  }
 };

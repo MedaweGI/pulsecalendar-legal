@@ -12,6 +12,8 @@ Places, included in Pulse Pro, now covers where you want to go as well as where 
 
 Pulse Booking grows up for people who take appointments for a living. Clients pick a time on a page with your photo, services and prices, with no account and no app, and a notification tells you who booked and when. Group sessions, a waiting list and up to ten questions are free. Pulse Pro adds automatic confirmation, travel time between clients, days grouped by area, client records and packages.
 
+Shift Work, included in Pulse Pro, starts from your job: hospital, fire service, factory or restaurant. Pulse sets up your rotations, or you paint your days yourself, and your team sees who's working and swaps a day in two taps. An event deleted by mistake can be undone, unless it has guests.
+
 It builds on 2.4.0, which brought Places, the addresses of your past appointments on a map.
 
 ### What Pulse does
