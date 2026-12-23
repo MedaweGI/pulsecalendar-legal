@@ -1,7 +1,7 @@
 {
-  "version": 10,
-  "updated": "2026-12-14",
-  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives.",
+  "version": 11,
+  "updated": "2026-12-23",
+  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives. v11 (2026-12-23) : Pays-Bas, Belgique (deux communautés), Pologne, Tchéquie et Slovaquie, sur les calendriers officiels, recoupés avec openholidaysapi.org (ODbL).",
   "countries": {
     "FR": {
       "label": "France",
@@ -11573,6 +11573,3956 @@
               "name": "Nghỉ hè 2027",
               "start": "2027-06-01",
               "end": "2027-09-04"
+            }
+          ]
+        }
+      }
+    },
+    "NL": {
+      "label": "Nederland",
+      "regions": {
+        "midden": {
+          "label": "Regio Midden",
+          "periods": [
+            {
+              "name": "Herfstvakantie 2026",
+              "start": "2026-10-17",
+              "end": "2026-10-25"
+            },
+            {
+              "name": "Kerstvakantie 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Voorjaarsvakantie 2027",
+              "start": "2027-02-20",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Meivakantie 2027",
+              "start": "2027-04-24",
+              "end": "2027-05-02"
+            },
+            {
+              "name": "Zomervakantie 2027",
+              "start": "2027-07-17",
+              "end": "2027-08-29"
+            },
+            {
+              "name": "Herfstvakantie 2027",
+              "start": "2027-10-16",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Kerstvakantie 2027",
+              "start": "2027-12-25",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Voorjaarsvakantie 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Meivakantie 2028",
+              "start": "2028-04-29",
+              "end": "2028-05-07"
+            },
+            {
+              "name": "Zomervakantie 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-20"
+            }
+          ]
+        },
+        "noord": {
+          "label": "Regio Noord",
+          "periods": [
+            {
+              "name": "Herfstvakantie 2026",
+              "start": "2026-10-10",
+              "end": "2026-10-18"
+            },
+            {
+              "name": "Kerstvakantie 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Voorjaarsvakantie 2027",
+              "start": "2027-02-20",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Meivakantie 2027",
+              "start": "2027-04-24",
+              "end": "2027-05-02"
+            },
+            {
+              "name": "Zomervakantie 2027",
+              "start": "2027-07-10",
+              "end": "2027-08-22"
+            },
+            {
+              "name": "Herfstvakantie 2027",
+              "start": "2027-10-16",
+              "end": "2027-10-24"
+            },
+            {
+              "name": "Kerstvakantie 2027",
+              "start": "2027-12-25",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Voorjaarsvakantie 2028",
+              "start": "2028-02-19",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Meivakantie 2028",
+              "start": "2028-04-29",
+              "end": "2028-05-07"
+            },
+            {
+              "name": "Zomervakantie 2028",
+              "start": "2028-07-15",
+              "end": "2028-08-27"
+            }
+          ]
+        },
+        "zuid": {
+          "label": "Regio Zuid",
+          "periods": [
+            {
+              "name": "Herfstvakantie 2026",
+              "start": "2026-10-17",
+              "end": "2026-10-25"
+            },
+            {
+              "name": "Kerstvakantie 2026",
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Voorjaarsvakantie 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Meivakantie 2027",
+              "start": "2027-04-24",
+              "end": "2027-05-02"
+            },
+            {
+              "name": "Zomervakantie 2027",
+              "start": "2027-07-24",
+              "end": "2027-09-05"
+            },
+            {
+              "name": "Herfstvakantie 2027",
+              "start": "2027-10-23",
+              "end": "2027-10-31"
+            },
+            {
+              "name": "Kerstvakantie 2027",
+              "start": "2027-12-25",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Voorjaarsvakantie 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Meivakantie 2028",
+              "start": "2028-04-29",
+              "end": "2028-05-07"
+            },
+            {
+              "name": "Zomervakantie 2028",
+              "start": "2028-07-22",
+              "end": "2028-09-03"
+            }
+          ]
+        }
+      }
+    },
+    "BE": {
+      "label": "België / Belgique",
+      "regions": {
+        "VL": {
+          "label": "Vlaamse Gemeenschap",
+          "periods": [
+            {
+              "name": "Herfstvakantie 2026",
+              "start": "2026-11-02",
+              "end": "2026-11-08"
+            },
+            {
+              "name": "Kerstvakantie 2026",
+              "start": "2026-12-21",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Krokusvakantie 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Paasvakantie 2027",
+              "start": "2027-03-29",
+              "end": "2027-04-11"
+            },
+            {
+              "name": "Zomervakantie 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Herfstvakantie 2027",
+              "start": "2027-11-01",
+              "end": "2027-11-07"
+            },
+            {
+              "name": "Kerstvakantie 2027",
+              "start": "2027-12-27",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Krokusvakantie 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Paasvakantie 2028",
+              "start": "2028-04-03",
+              "end": "2028-04-17"
+            },
+            {
+              "name": "Zomervakantie 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-31"
+            }
+          ]
+        },
+        "WB": {
+          "label": "Fédération Wallonie-Bruxelles",
+          "periods": [
+            {
+              "name": "Vacances d'automne 2026",
+              "start": "2026-10-19",
+              "end": "2026-11-01"
+            },
+            {
+              "name": "Vacances d'hiver 2026",
+              "start": "2026-12-21",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Congé de détente 2027",
+              "start": "2027-02-22",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Vacances de printemps 2027",
+              "start": "2027-04-26",
+              "end": "2027-05-09"
+            },
+            {
+              "name": "Vacances d'été 2027",
+              "start": "2027-07-03",
+              "end": "2027-08-29"
+            },
+            {
+              "name": "Vacances d'automne 2027",
+              "start": "2027-10-25",
+              "end": "2027-11-07"
+            },
+            {
+              "name": "Vacances d'hiver 2027",
+              "start": "2027-12-27",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Congé de détente 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Vacances de printemps 2028",
+              "start": "2028-05-01",
+              "end": "2028-05-14"
+            },
+            {
+              "name": "Vacances d'été 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-27"
+            }
+          ]
+        }
+      }
+    },
+    "PL": {
+      "label": "Polska",
+      "regions": {
+        "DS": {
+          "label": "Dolnośląskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KP": {
+          "label": "Kujawsko-pomorskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LB": {
+          "label": "Lubelskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LD": {
+          "label": "Łódzkie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LU": {
+          "label": "Lubuskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MA": {
+          "label": "Małopolskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MZ": {
+          "label": "Mazowieckie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OP": {
+          "label": "Opolskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PD": {
+          "label": "Podkarpackie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PK": {
+          "label": "Podlaskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PM": {
+          "label": "Pomorskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "SK": {
+          "label": "Śląskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-01-18",
+              "end": "2027-01-31"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "SL": {
+          "label": "Świętokrzyskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "WN": {
+          "label": "Warmińsko-mazurskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "WP": {
+          "label": "Wielkopolskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ZP": {
+          "label": "Zachodniopomorskie",
+          "periods": [
+            {
+              "name": "Zimowa przerwa świąteczna 2026",
+              "start": "2026-12-23",
+              "end": "2026-12-31"
+            },
+            {
+              "name": "Ferie zimowe 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Wiosenna przerwa świąteczna 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Ferie letnie 2027",
+              "start": "2027-06-26",
+              "end": "2027-08-31"
+            }
+          ]
+        }
+      }
+    },
+    "CZ": {
+      "label": "Česko",
+      "regions": {
+        "JC-CB": {
+          "label": "České Budějovice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-CK": {
+          "label": "Český Krumlov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-JH": {
+          "label": "Jindřichův Hradec",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-PI": {
+          "label": "Písek",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-PT": {
+          "label": "Prachatice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-ST": {
+          "label": "Strakonice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JC-TA": {
+          "label": "Tábor",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-BK": {
+          "label": "Blansko",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-BM": {
+          "label": "Brno-město",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-BO": {
+          "label": "Brno-venkov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-BV": {
+          "label": "Břeclav",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-HO": {
+          "label": "Hodonín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-VY": {
+          "label": "Vyškov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "JM-ZN": {
+          "label": "Znojmo",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KA-CH": {
+          "label": "Cheb",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KA-KV": {
+          "label": "Karlovy Vary",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KA-SO": {
+          "label": "Sokolov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KR-HK": {
+          "label": "Hradec Králové",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KR-JC": {
+          "label": "Jičín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KR-NA": {
+          "label": "Náchod",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KR-RK": {
+          "label": "Rychnov nad Kněžnou",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "KR-TU": {
+          "label": "Trutnov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LI-CL": {
+          "label": "Česká Lípa",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LI-JN": {
+          "label": "Jablonec nad Nisou",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LI-LB": {
+          "label": "Liberec",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "LI-SM": {
+          "label": "Semily",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-BR": {
+          "label": "Bruntál",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-FM": {
+          "label": "Frýdek-Místek",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-KI": {
+          "label": "Karviná",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-NJ": {
+          "label": "Nový Jičín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-OP": {
+          "label": "Opava",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "MO-OV": {
+          "label": "Ostrava-město",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OL-JE": {
+          "label": "Jeseník",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OL-OC": {
+          "label": "Olomouc",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OL-PR": {
+          "label": "Přerov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OL-PV": {
+          "label": "Prostějov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "OL-SU": {
+          "label": "Šumperk",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PA-CR": {
+          "label": "Chrudim",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PA-PU": {
+          "label": "Pardubice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PA-SY": {
+          "label": "Svitavy",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PA-UO": {
+          "label": "Ústí nad Orlicí",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-DO": {
+          "label": "Domažlice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-KT": {
+          "label": "Klatovy",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-PJ": {
+          "label": "Plzeň-jih",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-PM": {
+          "label": "Plzeň-město",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-PS": {
+          "label": "Plzeň-sever",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-RO": {
+          "label": "Rokycany",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PL-TC": {
+          "label": "Tachov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PR-1": {
+          "label": "Praha 1 až 5",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "PR-2": {
+          "label": "Praha 6 až 10",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-BE": {
+          "label": "Beroun",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-BN": {
+          "label": "Benešov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-KH": {
+          "label": "Kutná Hora",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-KL": {
+          "label": "Kladno",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-KO": {
+          "label": "Kolín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-MB": {
+          "label": "Mladá Boleslav",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-ME": {
+          "label": "Mělník",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-NB": {
+          "label": "Nymburk",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-PB": {
+          "label": "Příbram",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-PH": {
+          "label": "Praha-východ",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-PZ": {
+          "label": "Praha-západ",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ST-RA": {
+          "label": "Rakovník",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-CV": {
+          "label": "Chomutov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-DC": {
+          "label": "Děčín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-LN": {
+          "label": "Louny",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-LT": {
+          "label": "Litoměřice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-MO": {
+          "label": "Most",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-TP": {
+          "label": "Teplice",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "US-UL": {
+          "label": "Ústí nad Labem",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "VY-HB": {
+          "label": "Havlíčkův Brod",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "VY-JI": {
+          "label": "Jihlava",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "VY-PE": {
+          "label": "Pelhřimov",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "VY-TR": {
+          "label": "Třebíč",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "VY-ZR": {
+          "label": "Žďár nad Sázavou",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-07"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ZL-KM": {
+          "label": "Kroměříž",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ZL-UH": {
+          "label": "Uherské Hradiště",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ZL-VS": {
+          "label": "Vsetín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        },
+        "ZL-ZL": {
+          "label": "Zlín",
+          "periods": [
+            {
+              "name": "Podzimní prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vánoční prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Pololetní prázdniny 2027",
+              "start": "2027-01-29",
+              "end": "2027-01-29"
+            },
+            {
+              "name": "Jarní prázdniny 2027",
+              "start": "2027-03-08",
+              "end": "2027-03-14"
+            },
+            {
+              "name": "Velikonoční prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Hlavní prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            }
+          ]
+        }
+      }
+    },
+    "SK": {
+      "label": "Slovensko",
+      "regions": {
+        "BC": {
+          "label": "Banskobystrický kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-10"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "BL": {
+          "label": "Bratislavský kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-05"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-03"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "KI": {
+          "label": "Košický kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-26"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-25"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "NI": {
+          "label": "Nitriansky kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-05"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-03"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "PV": {
+          "label": "Prešovský kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-02-22",
+              "end": "2027-02-26"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-25"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "TA": {
+          "label": "Trnavský kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-03-01",
+              "end": "2027-03-05"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-03"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "TC": {
+          "label": "Trenčiansky kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-10"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
+            }
+          ]
+        },
+        "ZI": {
+          "label": "Žilinský kraj",
+          "periods": [
+            {
+              "name": "Jesenné prázdniny 2026",
+              "start": "2026-10-29",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Vianočné prázdniny 2026",
+              "start": "2026-12-23",
+              "end": "2027-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2027",
+              "start": "2027-02-01",
+              "end": "2027-02-01"
+            },
+            {
+              "name": "Jarné prázdniny 2027",
+              "start": "2027-02-15",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2027",
+              "start": "2027-03-25",
+              "end": "2027-03-30"
+            },
+            {
+              "name": "Letné prázdniny 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Jesenné prázdniny 2027",
+              "start": "2027-10-28",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vianočné prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-07"
+            },
+            {
+              "name": "Polročné prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarné prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-10"
+            },
+            {
+              "name": "Veľkonočné prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-18"
+            },
+            {
+              "name": "Letné prázdniny 2028",
+              "start": "2028-07-03",
+              "end": "2028-09-01"
             }
           ]
         }
