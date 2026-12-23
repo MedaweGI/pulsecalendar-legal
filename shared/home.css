@@ -1480,3 +1480,9 @@
   .badge-appstore:hover { transform: translateY(-2px); }
   .badge-appstore img { height: 56px; width: auto; display: block; }
   .badge-appstore:focus-visible { outline: 2px solid #2997ff; outline-offset: 4px; border-radius: 10px; }
+
+/* Contact sur petit écran : le bloc respire moins et le bouton e-mail tient dedans. */
+@media (max-width: 600px) {
+  .contact-block { padding: 56px 20px; }
+  .contact-email { font-size: 15px; padding: 14px 16px; gap: 10px; max-width: 100%; }
+}

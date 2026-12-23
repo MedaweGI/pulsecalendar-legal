@@ -13,3 +13,8 @@
 @keyframes mascot-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.014, .986); } }
 @keyframes mascot-hop { 0%, 80%, 100% { transform: translateY(0); } 85% { transform: translateY(-7%); } 90% { transform: translateY(0); } 94% { transform: translateY(-3%); } 97% { transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .pulse-mascot img, .pulse-mascot .mascot-hop { animation: none; } }
+/* Contact : l'équipe des trois mascottes au bureau, au-dessus du titre. Image fixe, déjà détourée. */
+.mascot-team { display: block; width: min(600px, 100%); height: auto; margin: 0 auto 26px; position: relative; z-index: 1;
+  pointer-events: none; user-select: none; }
+.contact-block.has-team { padding-top: 52px; }
+@media (max-width: 900px) { .mascot-team { margin-bottom: 18px; } .contact-block.has-team { padding-top: 32px; } }
