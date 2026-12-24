@@ -10,7 +10,7 @@
 - **Apple technologies:** Foundation Models · WeatherKit · HealthKit · WidgetKit & Live Activities · App Intents (Siri, Shortcuts, Focus) · SwiftUI · Mac Catalyst · StoreKit 2
 - **Price:** Free · Pulse Pro €4.99/month or €29.99/year ($3.99 / $24.99), or €44.99 once for life ($39.99) · 7-day free trial · Family Sharing included · 21 add-on modules, all included in Pulse Pro; 18 are also sold one by one, Documents and Official Deadlines are free, and Pulse Pilot is free for up to 3 items
 - **Languages:** 34
-- **New version:** 2.4.1, December 2026
+- **New version:** 2.5.0, December 2026
 - **App Store:** https://apps.apple.com/app/id6764295184
 - **Website:** https://pulsecalendar.app
 - **Press contact:** contact@pulsecalendar.app

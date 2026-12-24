@@ -8,7 +8,24 @@ import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 PRO = "pro"
 V = [
- dict(v="2.4.1", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
+ dict(v="2.5.0", iso="2026-12", date="Décembre 2026", dev="iPhone · iPad · Mac",
+  t="Ta journée se range devant toi.", img="brain", items=[
+  ("Demande à Pulse", "", "Écris ou parle : tes messages d'un côté, ses réponses de l'autre. La mascotte t'écoute, réfléchit et te répond."),
+  ("Pulse Autopilot", PRO, "Tu choisis jusqu'où il va. Quand une réunion déborde, il te demande si c'est fini et refait la suite de ta journée. Tu écris tes règles avec tes mots."),
+  ("Pulse Brain", "", "Il te montre ce qui coince et une place pour chaque chose. Dis-lui comment tu vas, et il refait ta journée."),
+  ("Trajet", "", "Touche un lieu : la carte, chaque moyen d'y aller, sa durée et l'heure de départ. Choisis « Chez moi » et aucun trajet n'est compté."),
+  ("Icône des calendriers", "", "Pro, perso… Elle s'affiche devant l'heure et le lieu de ses événements."),
+  ("Congés à poser", "", "Un jour à poser avant un pont ? Pulse te le rappelle sous la date et le pose d'une touche."),
+  ("Jours fériés", "", "Les jours fériés de ta région en Allemagne, en Suisse, au Canada, en Australie et au Royaume-Uni. Aux États-Unis, des dates de vacances scolaires pour chaque État."),
+  ("Sports", "", "Le podium d'une course de F1 et le score d'un match terminé s'affichent dans ton agenda."),
+  ("Alerte météo", "", "Une ligne sous la date quand une alerte est en cours, là où Apple la propose."),
+  ("Zoom des heures", "iPhone · iPad", "Écarte deux doigts : l'heure que tu regardes reste sous tes doigts."),
+  ("Modifier en masse", "", "Coche plusieurs événements, puis marque-les comme faits ou change leur icône."),
+  ("Couleur des rappels", "", "Une seule couleur pour tous tes rappels, si tu préfères."),
+  ("Voyages", PRO, "Le jour de ton arrivée dans un pays : l'heure sur place, les urgences et les jours fériés."),
+  ("Blanc et Encre", PRO, "Un nouveau thème clair."),
+ ]),
+ dict(v="2.4.1", iso="2026-12-22", date="22 décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
   t="Un assistant qui connaît ton agenda.", img="assistant", items=[
   ("Conseil du jour", "", "Pas le temps de faire le trajet, deux rendez-vous à la même heure : Pulse te prévient dans ton agenda et propose une solution. Un seul conseil par jour."),
   ("Un plan à valider", "", "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord."),
@@ -92,7 +109,7 @@ V = [
 e = lambda s: html.escape(s, quote=False)
 def phone(n):
     return ('<div class="af-art cl-art"><div class="af-phone" aria-hidden="true"><div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div><div class="iphone-screen"><div class="iphone-notch"></div>'
-            f'<img class="screen-photo" src="/assets/screens/{n}.jpg?v=16" alt="" decoding="async"/></div></div></div></div>')
+            f'<img class="screen-photo" src="/assets/screens/{n}.jpg?v=17" alt="" decoding="async"/></div></div></div></div>')
 def tag(p):
     return "" if not p else '<span class="af-tag af-pro">Pro</span>' if p == PRO else f'<span class="af-dev">{p}</span>'
 def nom(a):

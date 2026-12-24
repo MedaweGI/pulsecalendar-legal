@@ -85,13 +85,19 @@ const GALLERY_FEATURES = [
     title: "Un assistant qui connaît ton agenda.",
     desc: "Demande-lui d'organiser ou de décaler. Il regarde aussi tes rappels, tes notes et tes contacts, puis te montre son plan. Rien ne change avant ton accord.",
     note: "Il faut un appareil compatible avec Apple Intelligence.",
-    img: '/assets/screens/assistant.jpg?v=15'
+    img: '/assets/screens/assistant.jpg?v=17'
   },
   {
     eyebrow: 'Lieux',
     title: 'Tes lieux sur une carte.',
     desc: 'Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.',
     img: '/assets/screens/places.jpg?v=15',
+  },
+  {
+    eyebrow: 'Pulse World Sync',
+    title: 'La bonne heure pour tout le monde.',
+    desc: 'Ajoute les villes des participants. Pulse montre l\'heure de chacun et te propose les créneaux qui tombent dans leur journée de travail.',
+    img: '/assets/screens/worldsync.jpg?v=17'
   },
   {
     eyebrow: 'Organisateur de ponts',
@@ -101,15 +107,15 @@ const GALLERY_FEATURES = [
   },
   {
     eyebrow: 'Pulse Brain · on-device',
-    title: 'Optimise ta journée en 1 tap.',
-    desc: 'Résout les conflits, équilibre focus et récup, détecte les jours surchargés. Briefing matinal personnalisé. 100 % local.',
-    img: '/assets/screens/brain.jpg?v=15',
+    title: 'Ta journée se range devant toi.',
+    desc: "Il te montre ce qui coince et une place pour chaque chose. Dis-lui comment tu vas, et il refait ta journée.",
+    img: '/assets/screens/brain.jpg?v=17',
   },
   {
     eyebrow: 'Trajet auto',
     title: 'Calcule ton trajet.',
     desc: 'Voiture, transports, marche comparés. Notif « Pars maintenant » au bon moment, avec le trafic en temps réel.',
-    img: '/assets/screens/trajet.jpg?v=15',
+    img: '/assets/screens/trajet.jpg?v=17',
   },
   {
     eyebrow: 'Resto intégré',

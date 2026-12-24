@@ -1,7 +1,7 @@
 {
-  "version": 11,
+  "version": 14,
   "updated": "2026-12-23",
-  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives. v11 (2026-12-23) : Pays-Bas, Belgique (deux communautés), Pologne, Tchéquie et Slovaquie, sur les calendriers officiels, recoupés avec openholidaysapi.org (ODbL).",
+  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives. v11 (2026-12-23) : Pays-Bas, Belgique (deux communautés), Pologne, Tchéquie et Slovaquie, sur les calendriers officiels, recoupés avec openholidaysapi.org (ODbL). v12 (2026-12-23) : États-Unis, année 2026-27 relue sur le calendrier officiel d'un grand district par État pour NJ, VA, WA, MD, HI, DC, MA (Boston) et NC (Wake). v13 (2026-12-23) : AZ (Mesa), NV (Clark County), TN (Nashville), GA (Gwinnett), OH (Columbus), MN (Anoka-Hennepin), MI (Detroit), IN (Indianapolis), CO (Denver) et PA (Pittsburgh). v14 (2026-12-23) : AL (Mobile), AK (Anchorage), AR (Little Rock), CT (Stamford), DE (Red Clay), ID (West Ada), IA (Des Moines), KS (Wichita), KY (Jefferson County), LA (East Baton Rouge), ME (Portland), MS (DeSoto), MO (Springfield), MT (Billings), NE (Omaha), NH (Manchester), NM (Albuquerque), ND (Fargo), OK (Tulsa), OR (Portland), SC (Greenville), VT (Burlington), SD (Sioux Falls), UT (Granite), WV (Kanawha), WY (Laramie 1), RI (Providence) et WI (Milwaukee). Indicatif : aux États-Unis, chaque district fixe ses dates.",
   "countries": {
     "FR": {
       "label": "France",
@@ -946,12 +946,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Mid-Winter Break 2027",
+              "start": "2027-02-06",
+              "end": "2027-02-14"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-27",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-27",
               "end": "2027-08-10"
             }
           ]
@@ -1001,17 +1011,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
               "start": "2026-12-18",
-              "end": "2027-01-04"
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-12",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-29",
               "end": "2027-08-13"
             }
           ]
@@ -1061,7 +1076,7 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
@@ -1070,9 +1085,14 @@
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-06",
+              "end": "2027-03-14"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
-              "end": "2027-08-13"
+              "start": "2027-05-28",
+              "end": "2027-07-27"
             }
           ]
         },
@@ -1126,12 +1146,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-05"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-19",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-22",
               "end": "2027-08-10"
             }
           ]
@@ -1266,13 +1291,18 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-27",
+              "end": "2027-04-04"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
-              "end": "2027-08-13"
+              "start": "2027-06-05",
+              "end": "2027-08-22"
             }
           ]
         },
@@ -1331,17 +1361,27 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-18"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-12",
               "end": "2027-09-01"
             }
           ]
@@ -1401,17 +1441,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-23",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-12",
               "end": "2027-09-01"
             }
           ]
@@ -1531,12 +1576,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-04-03",
+              "end": "2027-04-11"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-27",
               "end": "2027-08-10"
             }
           ]
@@ -1586,17 +1636,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-21"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-13"
             }
           ]
@@ -1651,12 +1706,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-21"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-21",
               "end": "2027-08-13"
             }
           ]
@@ -1786,12 +1846,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-18",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-20"
             }
           ]
@@ -1846,12 +1911,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-10",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-04",
               "end": "2027-08-20"
             }
           ]
@@ -1901,17 +1971,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-23",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-18",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-11",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-26",
               "end": "2027-08-20"
             }
           ]
@@ -1961,17 +2036,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-25",
               "end": "2027-08-10"
             }
           ]
@@ -2026,12 +2106,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-18",
+              "end": "2027-01-05"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-22",
               "end": "2027-08-10"
             }
           ]
@@ -2096,12 +2181,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-17",
+              "end": "2027-04-25"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-12",
               "end": "2027-09-01"
             }
           ]
@@ -2161,17 +2256,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-12",
               "end": "2027-09-01"
             }
           ]
@@ -2231,17 +2331,27 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-17",
+              "end": "2027-04-25"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-23",
               "end": "2027-09-01"
             }
           ]
@@ -2296,12 +2406,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Break 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-08",
               "end": "2027-08-20"
             }
           ]
@@ -2356,12 +2476,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-27",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-11",
               "end": "2027-08-20"
             }
           ]
@@ -2416,12 +2541,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-05"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-06",
+              "end": "2027-03-14"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-26",
               "end": "2027-08-10"
             }
           ]
@@ -2476,12 +2606,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-22"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-20"
             }
           ]
@@ -2531,17 +2666,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
-              "end": "2027-01-04"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-04",
               "end": "2027-08-13"
             }
           ]
@@ -2591,17 +2731,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-23",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-11",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-27",
               "end": "2027-08-20"
             }
           ]
@@ -2651,17 +2796,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-21"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-21",
               "end": "2027-08-13"
             }
           ]
@@ -2726,12 +2876,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-20",
+              "end": "2027-02-28"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-24",
+              "end": "2027-05-02"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-17",
               "end": "2027-09-01"
             }
           ]
@@ -2791,17 +2951,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-29",
               "end": "2027-09-01"
             }
           ]
@@ -2851,17 +3016,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-13"
             }
           ]
@@ -2991,17 +3161,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-04-05"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-06-10",
               "end": "2027-08-10"
             }
           ]
@@ -3056,12 +3231,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-20"
             }
           ]
@@ -3111,17 +3291,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-23",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-20"
             }
           ]
@@ -3176,12 +3361,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-13",
+              "end": "2027-03-21"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-29",
               "end": "2027-08-10"
             }
           ]
@@ -3236,12 +3426,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-09",
               "end": "2027-08-13"
             }
           ]
@@ -3301,17 +3496,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-09",
               "end": "2027-09-01"
             }
           ]
@@ -3376,12 +3576,22 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-17",
+              "end": "2027-04-25"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-18",
               "end": "2027-09-01"
             }
           ]
@@ -3431,17 +3641,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-28",
               "end": "2027-08-10"
             }
           ]
@@ -3496,12 +3711,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-23",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-26",
+              "end": "2027-03-29"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-27",
               "end": "2027-08-20"
             }
           ]
@@ -3556,12 +3776,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-04"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-26",
               "end": "2027-08-10"
             }
           ]
@@ -3676,17 +3901,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
+              "start": "2026-12-19",
               "end": "2027-01-04"
             },
             {
+              "name": "Spring Break 2027",
+              "start": "2027-03-27",
+              "end": "2027-04-05"
+            },
+            {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-27",
               "end": "2027-08-13"
             }
           ]
@@ -3746,17 +3976,27 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-23",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-24",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Recess 2027",
+              "start": "2027-02-20",
+              "end": "2027-03-01"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-04-17",
+              "end": "2027-04-25"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
+              "start": "2027-06-17",
               "end": "2027-09-01"
             }
           ]
@@ -3806,17 +4046,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-06-17",
               "end": "2027-08-10"
             }
           ]
@@ -3866,17 +4111,27 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-26",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Mid-Winter Break 2027",
+              "start": "2027-02-13",
+              "end": "2027-02-21"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-04-10",
+              "end": "2027-04-18"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-22",
               "end": "2027-08-13"
             }
           ]
@@ -3931,12 +4186,17 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-04-02",
+              "end": "2027-04-11"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-05-31",
+              "start": "2027-05-29",
               "end": "2027-08-10"
             }
           ]
@@ -3986,17 +4246,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-25",
+              "start": "2026-11-24",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-25",
+              "end": "2027-04-04"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-06-16",
               "end": "2027-08-20"
             }
           ]
@@ -4046,17 +4311,22 @@
             },
             {
               "name": "Thanksgiving Break 2026",
-              "start": "2026-11-23",
+              "start": "2026-11-25",
               "end": "2026-11-27"
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-18",
-              "end": "2027-01-04"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Break 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-07",
+              "start": "2027-05-28",
               "end": "2027-08-13"
             }
           ]
@@ -4121,13 +4391,18 @@
             },
             {
               "name": "Winter Break 2026",
-              "start": "2026-12-21",
-              "end": "2027-01-01"
+              "start": "2026-12-19",
+              "end": "2027-01-03"
+            },
+            {
+              "name": "Spring Recess 2027",
+              "start": "2027-03-20",
+              "end": "2027-03-28"
             },
             {
               "name": "Summer Break 2027",
-              "start": "2027-06-25",
-              "end": "2027-09-01"
+              "start": "2027-06-18",
+              "end": "2027-08-22"
             }
           ]
         }

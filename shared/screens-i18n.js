@@ -19,8 +19,9 @@
   var DUOV = 4; // version de cache de duo-device (iPhone Duo déplié)
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise suit aussi depuis le 17/12/2026).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
+  // assistant, brain, trajet et worldsync 17 (24/12/2026) : écrans de la 2.5.0.
   // lieux et widgetsdec 17 (17/12/2026) : sans fond gris.
-  var PV = { brain: 16, lieux: 17, widgetsdec: 17,
+  var PV = { brain: 17, assistant: 17, trajet: 17, worldsync: 17, lieux: 17, widgetsdec: 17,
              bookingpage: 1, bookingdone: 1, bookingnotif: 1, bookingtrip: 1 };   // Pulse Booking (20/12/2026)
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement

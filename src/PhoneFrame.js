@@ -4,7 +4,7 @@
 var PCSrc = function (n) {
   var L = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
   var l = window.PC_I18N_WANTED;
-  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + ".jpg?v=15";
+  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + ".jpg?v=" + ({ assistant: 17, brain: 17, trajet: 17, worldsync: 17 }[n] || 15);
 };
 function PhoneFrame({ children }) {
   return /* @__PURE__ */ React.createElement("div", { className: "iphone" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-left" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-volume2" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-right" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-screen" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-notch" }), children));
@@ -83,6 +83,12 @@ const GALLERY_FEATURES = [
     img: PCSrc("places")
   },
   {
+    eyebrow: "Pulse World Sync",
+    title: "La bonne heure pour tout le monde.",
+    desc: "Ajoute les villes des participants. Pulse montre l'heure de chacun et te propose les créneaux qui tombent dans leur journée de travail.",
+    img: PCSrc("worldsync")
+  },
+  {
     eyebrow: "Organisateur de ponts",
     title: "Optimise tes cong\xE9s.",
     desc: "Rep\xE8re les meilleurs ponts par pays et te dit combien poser : \xAB 1 jour pos\xE9 = 4 jours off \xBB. Les vacances scolaires sont d\xE9j\xE0 charg\xE9es.",
@@ -90,8 +96,8 @@ const GALLERY_FEATURES = [
   },
   {
     eyebrow: "Pulse Brain \xB7 on-device",
-    title: "Optimise ta journ\xE9e en 1 tap.",
-    desc: "R\xE9sout les conflits, \xE9quilibre focus et r\xE9cup, d\xE9tecte les jours surcharg\xE9s. Briefing matinal personnalis\xE9. 100 % local.",
+    title: "Ta journée se range devant toi.",
+    desc: "Il te montre ce qui coince et une place pour chaque chose. Dis-lui comment tu vas, et il refait ta journée.",
     img: PCSrc("brain")
   },
   {
