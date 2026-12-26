@@ -7,16 +7,17 @@
    déclencheur). CSP-safe (fichier externe). */
 (function () {
   // Langues qui ont leurs captures TÉLÉPHONE (en-US = captures °F). 08/12/2026 : 24 langues ajoutées,
-  // téléphone seulement ; pour elles les appareils (iPad, Mac, Duo, iPhone de la vitrine) restent en anglais.
+  // les appareils de la vitrine ont suivi le 26/12/2026.
   var LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1, "en-US":1,
                 it:1, "pt-BR":1, "pt-PT":1, tr:1, el:1, vi:1, nl:1, pl:1, sv:1, da:1, nb:1, fi:1, cs:1, sk:1,
                 hu:1, ro:1, hr:1, uk:1, ca:1, he:1, hi:1, th:1, id:1, ms:1, "zh-Hant":1 };
   // Langues qui ont aussi les images des APPAREILS (ipad-device, iphone-device, macbook-device, duo-device).
-  var DEV_LANGS = { fr:1, de:1, es:1, ja:1, ko:1, ar:1, ru:1, "zh-Hans":1 };
+  // 26/12/2026 : les 34 langues, thème Blanc et Encre, Mac = Lieux et iPad = Semaine.
+  var DEV_LANGS = {}; for (var k in LANGS) if (k !== "en-US") DEV_LANGS[k] = 1;
   var V = 16;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
-  var DV = 7;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
-  var MACV = 9; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
-  var DUOV = 4; // version de cache de duo-device (iPhone Duo déplié)
+  var DV = 8;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
+  var MACV = 10; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
+  var DUOV = 5; // version de cache de duo-device (iPhone Duo déplié)
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise suit aussi depuis le 17/12/2026).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
   // assistant, brain, trajet et worldsync 17 (24/12/2026) : écrans de la 2.5.0.
