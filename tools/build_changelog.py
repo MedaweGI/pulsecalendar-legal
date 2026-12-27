@@ -28,6 +28,10 @@ V = [
   ("Anniversaires", "", "Un gâteau avec l'âge en bougies, la liste mois par mois et le signe de chacun. Envoie ta liste à un proche qui a Pulse."),
   ("Thèmes", "", "Rangés par familles. Essaie chacun en direct avant de choisir."),
   ("Blanc et Encre", PRO, "Un nouveau thème clair."),
+  ("Lieux", PRO, "Tes vols aller et retour sur la carte, les endroits que tu as visités dans chaque pays et tes voyages année par année. Complète d'un coup les adresses qui manquent. Masque un événement que tu ne veux pas voir sur la carte. Il reste dans ton agenda."),
+  ("Fêtes religieuses", "", "Catholiques, protestantes, orthodoxes, musulmanes, juives, hindoues ou bouddhistes : choisis celles à voir sous la date et touche une fête pour ses prochaines dates. Une courte explication dit ce que chacune célèbre."),
+  ("Neuf pays de plus", "", "Leurs jours fériés dans ton agenda : Maroc, Algérie, Tunisie, Égypte, Inde, Mexique, Thaïlande, Indonésie et Malaisie. Et les fêtes traditionnelles chinoises."),
+  ("Dates lunaire et hégirienne", "", "Une deuxième date sous chaque jour, dans la vue Mois et dans le widget Mois."),
  ]),
  dict(v="2.4.1", iso="2026-12-22", date="22 décembre 2026", dev="iPhone · iPad · Mac · Apple Watch",
   t="Un assistant qui connaît ton agenda.", img="assistant", items=[

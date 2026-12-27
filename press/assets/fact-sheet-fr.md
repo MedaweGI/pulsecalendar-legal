@@ -34,7 +34,7 @@ Pulse Calendar est conçu par un développeur indépendant en France autour d'un
 - **21 modules complémentaires :** sport, notes de frais, horaires décalés, voyages, rendez-vous santé, classe et d'autres.
 - **Bloquer mes créneaux :** tes rendez-vous pro apparaissent en « Occupé » dans un calendrier partagé avec tes proches, sans titre ni lieu, sur les 30 prochains jours.
 - **Un vrai bureau sur iPad et Mac :** un écran Aujourd'hui qui résume ta journée, Organiser en colonnes, des panneaux qui se referment.
-- **Ton pays :** jours fériés de 39 pays, vacances scolaires de 20, week-end de ta région, calendrier hégirien ou persan, heures de prière en option.
+- **Ton pays :** jours fériés de 48 pays, vacances scolaires de 25, week-end de ta région, calendrier hégirien ou persan, heures de prière en option.
 - **Privé par conception :** les événements restent sur l'appareil, synchronisés via l'iCloud de l'utilisateur. Sans compte, zéro pistage, zéro pub.
 
 ## Contenu du kit

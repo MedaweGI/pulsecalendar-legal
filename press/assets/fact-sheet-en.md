@@ -34,7 +34,7 @@ Pulse Calendar is built by a solo developer in France around one idea: never mis
 - **21 add-on modules:** workouts, expense reports, shift work, trips, health appointments, classroom and more.
 - **Block my time slots:** your work events show up as “Busy” in a calendar shared with your family, with no title or location, for the next 30 days.
 - **A real desk on iPad and Mac:** a Today screen that sums up your day, Organize in columns, panels you can close.
-- **Your country:** public holidays for 39 countries, school holidays for 20, your region's weekend, Hijri or Persian calendar, optional prayer times.
+- **Your country:** public holidays for 48 countries, school holidays for 25, your region's weekend, Hijri or Persian calendar, optional prayer times.
 - **Private by design:** events stay on the device, synced through the user's own iCloud. No account, no tracking, no ads.
 
 ## Assets in this kit
