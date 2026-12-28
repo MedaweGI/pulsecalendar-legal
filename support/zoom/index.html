@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' https://plausible.io https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://*.googleapis.com https://www.google.com https://www.gstatic.com https://europe-west1-pulsecalendar-9b47f.cloudfunctions.net; frame-src https://www.google.com; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Use Zoom with Pulse Calendar</title>
+<meta name="description" content="How to connect Zoom to Pulse Calendar, create a meeting from an event, change or remove the link, and disconnect your account."/>
+<link rel="canonical" href="https://pulsecalendar.app/support/zoom/"/>
+<meta name="robots" content="noindex,follow"/>
+<meta property="og:title" content="Use Zoom with Pulse Calendar"/>
+<meta property="og:description" content="How to connect Zoom to Pulse Calendar, create a meeting from an event, change or remove the link, and disconnect your account."/>
+<meta property="og:image" content="https://pulsecalendar.app/og-cover-5.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@PulseCalendar"/>
+<meta name="twitter:title" content="Use Zoom with Pulse Calendar"/>
+<meta name="twitter:description" content="How to connect Zoom to Pulse Calendar, create a meeting from an event, change or remove the link, and disconnect your account."/>
+<meta name="twitter:image" content="https://pulsecalendar.app/og-cover-5.jpg"/>
+<meta name="theme-color" content="#ffffff"/>
+<!-- Vitesse (01/12/2026, comme l'accueil) : polices hébergées sur le site (avant : Google
+     Fonts ; Geist Mono 600 est déclarée dans seo-page.css). La CSP en <meta> empêche Chrome de
+     repérer les fichiers à l'avance : préchargement et feuilles de style avant theme.js. -->
+<link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/fonts.css?v=1"/>
+<link rel="stylesheet" href="/shared/seo-page.css?v=apple1"/>
+<link rel="stylesheet" href="/shared/theme.css?v=apple2"/>
+<script src="/shared/theme.js?v=light1"></script>
+<!-- async (et non defer) : les scripts defer s'exécutent dans l'ordre, donc plausible.io lent
+     retarderait tous les scripts de la page. -->
+<script async data-domain="pulsecalendar.app" src="https://plausible.io/js/script.js"></script>
+<style>
+  .lang-switch { text-align: right; margin: 0 0 8px; font-size: 14px; font-weight: 600; }
+  .lang-switch a { color: var(--violet-300); text-decoration: none; }
+  .updated { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--text-3); margin-top: 12px; }
+  .note { font-size: 14px; color: var(--text-3); margin-top: 12px; }
+  .content table { display: block; overflow-x: auto; }
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5"/>
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=5"/>
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=5"/>
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4"/>
+</head>
+<body>
+<div id="nav-mount"></div>
+
+<nav class="breadcrumb">
+  <a href="/">Home</a> / <a href="/support/">Support</a> / <span>Zoom</span>
+</nav>
+
+<header class="hero">
+  <h1>Use Zoom with Pulse Calendar</h1>
+  <p class="lede">Create a Zoom meeting from an event, with your own Zoom account. This feature is coming in an upcoming version of Pulse.</p>
+</header>
+
+<main class="content">
+
+<h2>Before you start</h2>
+<p>You need Pulse Calendar on an iPhone, iPad or Mac, and a Zoom account. A free Zoom account works.</p>
+
+<h2>Connect Zoom</h2>
+<p>Open Pulse Calendar, then Profile, Calendars, Video call. Tap Connect next to Zoom, sign in, and allow access. You can also connect Zoom the first time you choose it in an event. Do this once on each device.</p>
+
+<h2>Create a Zoom meeting from an event</h2>
+<p>Create or open an event. Under Location, tap Video call, then Zoom. Save the event: Pulse creates the meeting in your Zoom account and adds the link. For a repeating or all-day event, the same link is used every time. For a private event, Zoom receives "Video call" instead of the title.</p>
+
+<h2>Join</h2>
+<p>Open the event and tap Join Zoom.</p>
+
+<h2>Change or remove the link</h2>
+<p>Open the event, tap Video call, then choose another service or None. This removes the link from the event. It doesn't delete the meeting at Zoom: you can delete it in the Meetings page of your Zoom account.</p>
+
+<h2>Disconnect Zoom</h2>
+<p>Open Profile, Calendars, Video call, then tap Disconnect next to Zoom. You can also remove Pulse Calendar from the Zoom App Marketplace: open Manage, then Added Apps, and remove it. After that, Pulse can't create meetings until you connect again. Links already in your events still work.</p>
+
+<h2>What happens to your data</h2>
+<p>Your Zoom access is stored only in the Keychain of your device. Disconnecting deletes it there and revokes it at Zoom. We keep no copy, because our servers never receive it. See our <a href="/privacy/#en">privacy policy</a>.</p>
+
+<h2>Something isn't working</h2>
+<p>If the link wasn't created, check your internet connection and try again. If Zoom refuses, disconnect your account and connect it again. Zoom limits how many meetings an account can create in a day. You can always save the event without a video call and add the link later.</p>
+
+<h2>Contact us</h2>
+<p>Write to <a href="mailto:contact@pulsecalendar.app">contact@pulsecalendar.app</a>. We answer within 48 working hours.</p>
+
+</main>
+
+<div id="footer-mount"></div>
+<script defer src="/shared/nav-footer.js?v=apple3"></script>
+</body>
+</html>
