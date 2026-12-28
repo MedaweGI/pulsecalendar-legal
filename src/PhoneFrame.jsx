@@ -17,7 +17,7 @@ function PhoneFrame({ children }) {
 function HeroPhone() {
   return (
     <PhoneFrame>
-      <img className="screen-photo" src="/assets/screens/month.jpg?v=15" alt="Pulse Calendar — vue Mois en Liquid Glass" />
+      <img className="screen-photo" src="/assets/screens/month.jpg?v=18" alt="Pulse Calendar — vue Mois en Liquid Glass" />
     </PhoneFrame>
   );
 }
@@ -35,7 +35,7 @@ const SCROLLY_STEPS = [
       'Jours fériés de 48 pays, congés scolaires de 25 pays',
       'Ne déplace jamais tes matchs en direct ni ce que tu regardes à la télé',
     ],
-    img: '/assets/screens/month.jpg?v=15',
+    img: '/assets/screens/month.jpg?v=18',
   },
   {
     num: '02',
@@ -48,7 +48,7 @@ const SCROLLY_STEPS = [
       '100 % local, aucune donnée envoyée',
       'Nouveau dans la 2.0',
     ],
-    img: '/assets/screens/askpulse.jpg?v=15',
+    img: '/assets/screens/askpulse.jpg?v=18',
   },
   {
     num: '03',
@@ -61,7 +61,7 @@ const SCROLLY_STEPS = [
       'Observationnel — jamais médical',
       'Données Santé, sur l\'appareil',
     ],
-    img: '/assets/screens/rhythm.jpg?v=15',
+    img: '/assets/screens/rhythm.jpg?v=18',
   },
   {
     num: '04',
@@ -74,7 +74,7 @@ const SCROLLY_STEPS = [
       'Streaks + 12 semaines d\'évolution',
       'Widget Day Battery sur lock screen',
     ],
-    img: '/assets/screens/suivi.jpg?v=15',
+    img: '/assets/screens/suivi.jpg?v=18',
   },
 ];
 
@@ -91,7 +91,7 @@ const GALLERY_FEATURES = [
     eyebrow: 'Lieux',
     title: 'Tes lieux sur une carte.',
     desc: 'Les adresses de tes rendez-vous passés se posent sur une carte, avec leur nom. Analyse : plus un rond est gros, plus tu y vas. Touche-le pour en savoir plus.',
-    img: '/assets/screens/places.jpg?v=15',
+    img: '/assets/screens/places.jpg?v=18',
   },
   {
     eyebrow: 'Pulse World Sync',
@@ -103,7 +103,7 @@ const GALLERY_FEATURES = [
     eyebrow: 'Organisateur de ponts',
     title: 'Optimise tes congés.',
     desc: 'Repère les meilleurs ponts par pays et te dit combien poser : « 1 jour posé = 4 jours off ». Les vacances scolaires sont déjà chargées.',
-    img: '/assets/screens/bridge.jpg?v=15',
+    img: '/assets/screens/bridge.jpg?v=18',
   },
   {
     eyebrow: 'Pulse Brain · on-device',
@@ -133,13 +133,13 @@ const GALLERY_FEATURES = [
     eyebrow: 'Analyses',
     title: 'Comprends ton temps.',
     desc: 'Donut par catégorie, heatmap de ta semaine type, top des personnes. « Tes vendredis sont surchargés ».',
-    img: '/assets/screens/analyse.jpg?v=15',
+    img: '/assets/screens/analyse.jpg?v=18',
   },
   {
     eyebrow: 'Actions rapides',
     title: 'Ajoute, demande, planifie.',
     desc: 'Appui long sur le « + » : ajout express, Ask Pulse, Doodle, partage de dispos. Tout part du même bouton.',
-    img: '/assets/screens/quickactions.jpg?v=15',
+    img: '/assets/screens/quickactions.jpg?v=18',
   },
 ];
 
