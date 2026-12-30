@@ -17,16 +17,16 @@
   const NAV = `
 <nav class="nav">
   <div class="nav-inner">
-    <a href="${home}index.html" class="nav-brand">
+    <a href="/" class="nav-brand">
       <img src="${home}assets/pulse-app-icon-v3.png" alt="" style="width:28px;height:28px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 12px rgba(134,134,139,0.3))">
       <span>Pulse Calendar</span>
     </a>
     <div class="nav-links">
-      <a href="${home}index.html#features">Fonctionnalités</a>
-      <a href="${home}index.html#themes">Thèmes</a>
-      <a href="${home}index.html#pricing">Premium</a>
-      <a href="${home}index.html#faq">FAQ</a>
-      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="${home}index.html"><img src="${home}assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="${home}family/"><img src="${home}family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="${home}depart/"><img src="${home}depart/depart-icon.png" alt="" width="24" height="24"/>Départ</a><a href="${home}drop/"><img src="${home}drop/drop-icon.png" alt="" width="24" height="24"/>Pulse Drop</a></div></details>
+      <a href="/#features">Fonctionnalités</a>
+      <a href="/#themes">Thèmes</a>
+      <a href="/#pricing">Premium</a>
+      <a href="/#faq">FAQ</a>
+      <details class="nav-apps"><summary>Nos Apps</summary><div class="nav-apps-menu"><a href="/"><img src="${home}assets/pulse-app-icon-v3.png" alt="" width="24" height="24"/>Pulse Calendar</a><a href="${home}family/"><img src="${home}family/pulse-family-favicon.png" alt="" width="24" height="24"/>Pulse Family</a><a href="${home}depart/"><img src="${home}depart/depart-icon.png" alt="" width="24" height="24"/>Départ</a><a href="${home}drop/"><img src="${home}drop/drop-icon.png" alt="" width="24" height="24"/>Pulse Drop</a></div></details>
     </div>
     <a href="https://apps.apple.com/app/pulsecalendar/id6764295184" class="nav-cta" target="_blank" rel="noopener">Télécharger</a>
   </div>
@@ -36,7 +36,7 @@
 <footer>
   <div class="foot-inner">
     <div class="foot-brand">
-      <a href="${home}index.html" class="nav-brand">
+      <a href="/" class="nav-brand">
         <img src="${home}assets/pulse-app-icon-v3.png" alt="" style="width:28px;height:28px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 12px rgba(134,134,139,0.3))">
         <span>Pulse Calendar</span>
       </a>
@@ -46,21 +46,21 @@
     <div class="foot-col">
       <h4>Fonctionnalités</h4>
       <ul>
-        <li><a href="${home}features/smart-calendar.html">Smart calendar app</a></li>
-        <li><a href="${home}features/ai-calendar.html">Coach intelligent</a></li>
-        <li><a href="${home}features/anti-procrastination.html">Anti-procrastination</a></li>
-        <li><a href="${home}features/focus-planner.html">Focus planner iOS</a></li>
-        <li><a href="${home}features/adhd-calendar.html">ADHD calendar app</a></li>
-        <li><a href="${home}features/schedule-optimizer.html">Schedule optimizer</a></li>
+        <li><a href="/features/smart-calendar">Smart calendar app</a></li>
+        <li><a href="/features/ai-calendar">Coach intelligent</a></li>
+        <li><a href="/features/anti-procrastination">Anti-procrastination</a></li>
+        <li><a href="/features/focus-planner">Focus planner iOS</a></li>
+        <li><a href="/features/adhd-calendar">ADHD calendar app</a></li>
+        <li><a href="/features/schedule-optimizer">Schedule optimizer</a></li>
       </ul>
     </div>
     <div class="foot-col">
       <h4>Ressources</h4>
       <ul>
-        <li><a href="${home}index.html#faq">FAQ</a></li>
-        <li><a href="${home}support/index.html">Support</a></li>
-        <li><a href="${home}privacy.html">Confidentialité</a></li>
-        <li><a href="${home}terms.html">Conditions</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy">Confidentialité</a></li>
+        <li><a href="/terms">Conditions</a></li>
         <li><a href="mailto:Contact@PulseCalendar.app">Contact</a></li>
         <li><a href="https://x.com/PulseCalendar" target="_blank" rel="noopener">X (Twitter)</a></li>
       </ul>
