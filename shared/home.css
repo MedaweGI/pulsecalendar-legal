@@ -1486,3 +1486,27 @@
   .contact-block { padding: 56px 20px; }
   .contact-email { font-size: 15px; padding: 14px 16px; gap: 10px; max-width: 100%; }
 }
+
+/* ===== La vue Flux (30/12/2026) : mêmes classes que la démo, l'écran avance avec la page ===== */
+section.block.flux-tete { padding-bottom: 0; }
+.flux-scrolly .scrolly-step { opacity: .35; transition: opacity .6s; min-height: 86vh; }
+.flux-scrolly .scrolly-step.on { opacity: 1; }
+.flux-halo { position: absolute; inset: -15%; background: radial-gradient(50% 50% at 50% 50%, rgba(134,134,139,.35), transparent 70%); filter: blur(40px); pointer-events: none; }
+.flux-scrolly .iphone { z-index: 1; }
+/* Écran de 1206 × 2622 px ramené aux 338 px du téléphone. */
+.flux-toile { position: absolute; left: 0; top: 0; width: 1206px; height: 2622px; transform-origin: 0 0; transform: scale(.28027); background: #fff; direction: ltr; }
+.flux-toile.flux-sombre { background: #000; }
+.flux-page { position: absolute; left: 0; top: 590px; width: 1206px; will-change: transform; }
+.flux-page img { display: block; width: 1206px; height: auto; }
+.flux-page video { position: absolute; left: 372px; width: 796px; }
+.flux-haut { position: absolute; left: 0; top: 0; width: 1206px; height: 590px; }
+.flux-bas { position: absolute; left: 0; bottom: 0; width: 1206px; height: auto; mix-blend-mode: multiply; }
+.flux-sombre .flux-bas { mix-blend-mode: screen; }
+.flux-verre { position: absolute; border-radius: 70px; background: rgba(255,255,255,.62); -webkit-backdrop-filter: blur(26px); backdrop-filter: blur(26px); }
+.flux-sombre .flux-verre { background: rgba(38,38,40,.62); }
+@media (max-width: 980px) {
+  /* Sous la barre du haut (61 px), et d'un bord à l'autre pour que le texte passe dessous. */
+  .flux-scrolly .scrolly-phone-col { order: -1; position: sticky; top: 60px; height: 57vh; margin: 0 calc(50% - 50vw); padding: 16px 0 0; align-items: flex-start; overflow: hidden; background: var(--bg); z-index: 3; }
+  .flux-scrolly .scrolly-phone-stage { transform: scale(.86); transform-origin: top center; }
+  .flux-scrolly .scrolly-step { min-height: 46vh; justify-content: flex-start; }
+}
