@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Image de la rubrique Widgets (/features/), une par langue, à partir des VRAIS widgets rendus par le banc d'essai,
 sans fond depuis le 17/12/2026 : le blanc de la page, ou le sombre (demande de Mehdi, plus de panneau gris).
-Usage : python3 tools/make_widgets_image.py <dossier des rendus> [langues…]  → assets/screens/[<langue>/]widgetsdec.webp, et widgetsdec.jpg sur blanc pour le kit presse (en, fr)"""
-import sys
+Usage : python3 tools/make_widgets_image.py <dossier des rendus> [langues…]  → assets/screens/[<langue>/]widgetsdec.webp, et widgetsdec.jpg sur blanc pour le kit presse (en, fr)
+SOMBRE=1 : rendus sombres → widgetsdec-dark.webp, contour discret (31/12/2026)."""
+import os, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 R = Path(__file__).resolve().parent.parent; SRC = Path(sys.argv[1]); only = sys.argv[2:]
+SOMBRE = os.environ.get("SOMBRE") == "1"; NOM = "widgetsdec-dark" if SOMBRE else "widgetsdec"
+CONTOUR = (62, 62, 67, 255) if SOMBRE else (222, 222, 226, 255)
 K = 2; G, B = 22, 24; L, M, S, H = 382, 364, 170, 76
 def px(v): return round(v*K)
 def card(im, img, x, y, w, h, dark=False):
@@ -15,7 +18,7 @@ def card(im, img, x, y, w, h, dark=False):
     def forme(k):   # coins ronds lissés ; k : contour d'un demi-point, pour qu'une carte blanche se lise sur du blanc
         m = Image.new("L", ((size[0]+2*k)*2, (size[1]+2*k)*2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, m.width-1, m.height-1), (r+k)*2, fill=255)
         return m.resize((m.width//2, m.height//2), Image.LANCZOS)
-    c = Image.new("RGBA", (size[0]+4, size[1]+4), (222, 222, 226, 255)); c.putalpha(forme(2)); im.alpha_composite(c, (box[0]-2, box[1]-2))
+    c = Image.new("RGBA", (size[0]+4, size[1]+4), CONTOUR); c.putalpha(forme(2)); im.alpha_composite(c, (box[0]-2, box[1]-2))
     f = (img.convert("RGB").resize(size, Image.LANCZOS) if img else Image.new("RGB", size, (28, 29, 34))).convert("RGBA"); f.putalpha(forme(0)); im.alpha_composite(f, box[:2])
 def build(d):
     o = lambda n: Image.open(d/f"{n}.png")
@@ -34,6 +37,6 @@ for d in sorted(SRC.iterdir()):
     l = d.name
     if not (d/"density.png").exists() or (only and l not in only): continue
     out = R/"assets/screens"/("" if l == "en" else l); assert out.is_dir(), out
-    im = build(d); im.save(out/"widgetsdec.webp", "WEBP", quality=86, method=6); print(l, im.size, round((out/"widgetsdec.webp").stat().st_size/1024), "Ko")
-    if l in ("en", "fr"):
+    im = build(d); im.save(out/f"{NOM}.webp", "WEBP", quality=86, method=6); print(l, im.size, round((out/f"{NOM}.webp").stat().st_size/1024), "Ko")
+    if l in ("en", "fr") and not SOMBRE:
         b = Image.new("RGBA", im.size, (255, 255, 255, 255)); b.alpha_composite(im); b.convert("RGB").save(out/"widgetsdec.jpg", quality=86, optimize=True, progressive=True)
