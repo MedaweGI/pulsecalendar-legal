@@ -53,7 +53,7 @@
   };
   const lang = pick(), [from, broken, open] = TEXTS[lang];
   // À retirer quand la version de Pulse qui reçoit les listes est sortie.
-  const SOON = {"fr":"Bientôt","ar":"قريبًا","ca":"Aviat","cs":"Brzy","da":"Snart","de":"Bald","el":"Σύντομα","en":"Soon","es":"Pronto","fi":"Pian","he":"בקרוב","hi":"जल्द आ रहा है","hr":"Uskoro","hu":"Hamarosan","id":"Segera","it":"Presto","ja":"近日対応","ko":"곧 출시","ms":"Tidak lama lagi","nb":"Snart","nl":"Binnenkort","pl":"Wkrótce","pt-BR":"Em breve","pt-PT":"Em breve","ro":"În curând","ru":"Скоро","sk":"Čoskoro","sv":"Snart","th":"เร็วๆ นี้","tr":"Yakında","uk":"Скоро","vi":"Sắp có","zh-Hans":"即将推出","zh-Hant":"即將推出"};
+  const SOON = {"fr":"Bientôt en 2.5.1","ar":"قريبًا في 2.5.1","ca":"Aviat a la 2.5.1","cs":"Brzy ve verzi 2.5.1","da":"På vej i 2.5.1","de":"Bald in 2.5.1","el":"Σύντομα στην 2.5.1","en":"Coming in 2.5.1","es":"Pronto en la 2.5.1","fi":"Tulossa versiossa 2.5.1","he":"בקרוב בגרסה 2.5.1","hi":"2.5.1 में आ रहा है","hr":"Uskoro u 2.5.1","hu":"Hamarosan a 2.5.1 verzióban","id":"Segera di 2.5.1","it":"In arrivo con la 2.5.1","ja":"2.5.1で登場","ko":"2.5.1에서 출시 예정","ms":"Akan datang dalam 2.5.1","nb":"Kommer i 2.5.1","nl":"Binnenkort in 2.5.1","pl":"Wkrótce w 2.5.1","pt-BR":"Em breve na 2.5.1","pt-PT":"Em breve na 2.5.1","ro":"În curând în 2.5.1","ru":"Скоро в 2.5.1","sk":"Čoskoro vo verzii 2.5.1","sv":"Kommer i 2.5.1","th":"เร็วๆ นี้ใน 2.5.1","tr":"Yakında 2.5.1 ile","uk":"Незабаром у 2.5.1","vi":"Sắp có trong 2.5.1","zh-Hans":"即将随 2.5.1 推出","zh-Hant":"即將隨 2.5.1 推出"};
   const el = (tag, text, cls) => {
     const n = document.createElement(tag);
     if (text !== undefined) n.textContent = text;
