@@ -2,9 +2,13 @@
 // plus de double téléchargement anglais puis langue (24/11/2026). Mêmes langues que screens-i18n.js
 // et que le préchargement de i18n-boot.js (à changer ensemble, ?v= compris).
 var PCSrc = function (n) {
-  var L = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1 };
-  var l = window.PC_I18N_WANTED;
-  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + ".jpg?v=" + ({ assistant: 17, brain: 17, trajet: 17, worldsync: 17 }[n] || 15);
+  var L = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1,
+            it: 1, "pt-BR": 1, "pt-PT": 1, tr: 1, el: 1, vi: 1, nl: 1, pl: 1, sv: 1, da: 1, nb: 1, fi: 1, cs: 1, sk: 1,
+            hu: 1, ro: 1, hr: 1, uk: 1, ca: 1, he: 1, hi: 1, th: 1, id: 1, ms: 1, "zh-Hant": 1 };
+  // Site sombre : <nom>-dark.jpg, dans les langues qui l'ont (= DARK_LANGS de screens-i18n.js).
+  var l = window.PC_I18N_WANTED, D = { fr: 1, en: 1, "en-US": 1 };
+  var dark = D[L[l] ? l : "en"] && document.documentElement.getAttribute("data-theme") !== "light" ? "-dark" : "";
+  return (L[l] ? "/assets/screens/" + l + "/" : "/assets/screens/") + n + dark + ".jpg?v=19";
 };
 function PhoneFrame({ children }) {
   return /* @__PURE__ */ React.createElement("div", { className: "iphone" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-left" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-volume2" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-buttons-right" }), /* @__PURE__ */ React.createElement("div", { className: "iphone-screen" }, /* @__PURE__ */ React.createElement("div", { className: "iphone-notch" }), children));
@@ -19,7 +23,7 @@ const SCROLLY_STEPS = [
     num: "01",
     eyebrow: "Calendrier \xB7 iOS 26",
     title: "Tous tes calendriers, repens\xE9s en Liquid Glass.",
-    desc: "Connecte iCloud, Google, Outlook, Exchange et CalDAV. Pulse Calendar fusionne tout dans 6 vues fluides \u2014 Jour, 3 jours, Semaine, Mois, Ann\xE9e, Liste \u2014 habill\xE9es du nouveau design Liquid Glass d'iOS 26.",
+    desc: "Connecte iCloud, Google, Outlook, Exchange et CalDAV. Pulse Calendar fusionne tout dans des vues fluides (Jour, 3 jours, Semaine, Mois, Ann\xE9e, Liste), habill\xE9es du nouveau design Liquid Glass d'iOS 26.",
     bullets: [
       "Cr\xE9ation en langage naturel (\xAB d\xE9jeuner avec Marc demain 13h \xBB)",
       "D\xE9tection auto des conflits",

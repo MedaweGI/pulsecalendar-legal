@@ -23,6 +23,7 @@
     </a>
     <div class="nav-links">
       <a href="/#features">Fonctionnalités</a>
+      <a href="/#vues">Vues</a>
       <a href="/#themes">Thèmes</a>
       <a href="/#pricing">Premium</a>
       <a href="/#faq">FAQ</a>

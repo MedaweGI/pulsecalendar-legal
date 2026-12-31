@@ -28,7 +28,7 @@ const SCROLLY_STEPS = [
     num: '01',
     eyebrow: 'Calendrier · iOS 26',
     title: 'Tous tes calendriers, repensés en Liquid Glass.',
-    desc: 'Connecte iCloud, Google, Outlook, Exchange et CalDAV. Pulse Calendar fusionne tout dans 6 vues fluides — Jour, 3 jours, Semaine, Mois, Année, Liste — habillées du nouveau design Liquid Glass d\'iOS 26.',
+    desc: 'Connecte iCloud, Google, Outlook, Exchange et CalDAV. Pulse Calendar fusionne tout dans des vues fluides (Jour, 3 jours, Semaine, Mois, Année, Liste), habillées du nouveau design Liquid Glass d\'iOS 26.',
     bullets: [
       'Création en langage naturel (« déjeuner avec Marc demain 13h »)',
       'Détection auto des conflits',

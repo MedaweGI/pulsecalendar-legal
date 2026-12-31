@@ -14,16 +14,25 @@
   // Langues qui ont aussi les images des APPAREILS (ipad-device, iphone-device, macbook-device, duo-device).
   // 26/12/2026 : les 34 langues, thème Blanc et Encre, Mac = Lieux et iPad = Semaine.
   var DEV_LANGS = {}; for (var k in LANGS) if (k !== "en-US") DEV_LANGS[k] = 1;
-  var V = 18;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
-  var DV = 8;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
-  var MACV = 11; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
-  var DUOV = 5; // version de cache de duo-device (iPhone Duo déplié)
+  var V = 19;  // version de cache des captures téléphone — v13 (05/12/2026) : thème Noir et Blanc, 10 jeux de langues
+  var DV = 9;  // version de cache des images device (ipad-device / iphone-device) — v4 : WebP transparents
+  var MACV = 12; // v7 (01/12/2026) : macbook-device en WebP (mêmes captures que les PNG v6 du 21/11, 6 fois plus léger)
+  var DUOV = 6; // version de cache de duo-device (iPhone Duo déplié)
   // Version propre à UNE capture localisée, quand elle seule a été refaite (la racine anglaise suit aussi depuis le 17/12/2026).
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
   // assistant, brain, trajet et worldsync 17 (24/12/2026) : écrans de la 2.5.0.
   // lieux et widgetsdec 17 (17/12/2026) : sans fond gris.
-  var PV = { brain: 17, assistant: 17, trajet: 17, worldsync: 17, lieux: 18, widgetsdec: 17,
+  var PV = { lieux: 18, widgetsdec: 17,
              bookingpage: 1, bookingdone: 1, bookingnotif: 1, bookingtrip: 1 };   // Pulse Booking (20/12/2026)
+
+  // Site sombre (31/12/2026) : captures « Noir Absolu · Rouge », fichiers <nom>-dark. Une capture n'est ici que
+  // lorsque sa version sombre existe dans la langue ; sinon le site garde la claire.
+  var DARK = { "ipad-device": 1, "iphone-device": 1, "macbook-device": 1, "duo-device": 1,
+               analyse: 1, askpulse: 1, assistant: 1, brain: 1, bridge: 1, doodle: 1, liste: 1, month: 1, places: 1,
+               quickactions: 1, resto: 1, rhythm: 1, suivi: 1, trajet: 1, worldsync: 1 }, DARK_LANGS = { fr: 1, en: 1, "en-US": 1 };
+  function dark(name, lang) {
+    return DARK[name] && DARK_LANGS[LANGS[lang] ? lang : "en"] && document.documentElement.getAttribute("data-theme") !== "light" ? "-dark" : "";
+  }
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
   function curLang() {
@@ -50,9 +59,10 @@
       var m = (img.getAttribute("src") || img.getAttribute("data-scr") || "").match(re);
       if (!m) continue;
       var name = m[1];
-      var root = "/assets/screens/" + name + "." + ext + "?v=" + (per[name] || ver);
+      var suf = dark(name, lang);
+      var root = "/assets/screens/" + name + suf + "." + ext + "?v=" + (per[name] || ver);
       var useLang = !!langs[lang] && img.getAttribute("data-scr-fb") !== "1";
-      var want = useLang ? ("/assets/screens/" + lang + "/" + name + "." + ext + "?v=" + (per[name] || ver)) : root;
+      var want = useLang ? ("/assets/screens/" + lang + "/" + name + suf + "." + ext + "?v=" + (per[name] || ver)) : root;
       if (useLang) {
         (function (im, rt) {                       // repli anglais une fois si la loc échoue
           im.onerror = function () {
@@ -71,10 +81,10 @@
     // directement la version de base pour ceux-ci (avant : quatre 404 puis repli, 01/12/2026).
     var devLang = lang === "en-US" ? "en" : lang;
     swapList(document.querySelectorAll("img.screen-photo"),
-             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.(?:webp|jpg)/, V, lang, "jpg", LANGS, PV);
+             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)(?:-dark)?\.(?:webp|jpg)/, V, lang, "jpg", LANGS, PV);
     // Appareils dans leurs cadres, sans fond (Lieux et widgets, 17/12/2026) : WebP, dans toutes les langues.
     swapList(document.querySelectorAll("img.screen-alpha"),
-             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)\.webp/, V, lang, "webp", LANGS, PV);
+             /screens\/(?:[a-zA-Z-]+\/)?([a-z]+)(?:-dark)?\.webp/, V, lang, "webp", LANGS, PV);
     // Badge App Store : français pour le français, anglais pour toutes les autres langues
     // (avant : script dans la page, bloqué par la politique de sécurité, le badge restait en français).
     var badges = document.querySelectorAll("img.as-badge"), fr = lang.slice(0, 2) === "fr";
@@ -83,26 +93,27 @@
       if (bs && badges[b].getAttribute("src") !== bs) badges[b].setAttribute("src", bs);
     }
     swapList(document.querySelectorAll("img.dev-ipad, img.dev-iphone"),
-             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)\.webp/,DV, devLang, "webp", DEV_LANGS);
+             /screens\/(?:[a-zA-Z-]+\/)?((?:ipad|iphone)-device)(?:-dark)?\.webp/,DV, devLang, "webp", DEV_LANGS);
     swapList(document.querySelectorAll("img.dev-mac"),                 // MacBook : WebP plein écran
-             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)\.(?:webp|png)/, MACV, devLang, "webp", DEV_LANGS);
+             /screens\/(?:[a-zA-Z-]+\/)?(macbook-device)(?:-dark)?\.(?:webp|png)/, MACV, devLang, "webp", DEV_LANGS);
     swapList(document.querySelectorAll("img.dev-duo"),            // iPhone Duo (10/2026)
-             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)\.webp/, DUOV, devLang, "webp", DEV_LANGS);
+             /screens\/(?:[a-zA-Z-]+\/)?(duo-device)(?:-dark)?\.webp/, DUOV, devLang, "webp", DEV_LANGS);
   }
 
   // Chemin INITIAL d'une capture téléphone, déjà dans la langue du visiteur : évite de
   // télécharger la version anglaise puis la version localisée (24/11/2026).
   window.PCScreenSrc = function (name) {
     var lang = curLang();
-    return LANGS[lang] ? "/assets/screens/" + lang + "/" + name + ".jpg?v=" + (PV[name] || V)
-                       : "/assets/screens/" + name + ".jpg?v=" + (PV[name] || V);
+    var suf = dark(name, lang);
+    return LANGS[lang] ? "/assets/screens/" + lang + "/" + name + suf + ".jpg?v=" + (PV[name] || V)
+                       : "/assets/screens/" + name + suf + ".jpg?v=" + (PV[name] || V);
   };
 
   var lastLang = " ";
   function poll() {
-    var lang = curLang();
-    if (lang !== lastLang) {
-      lastLang = lang;
+    var lang = curLang(), etat = lang + " " + document.documentElement.getAttribute("data-theme");
+    if (etat !== lastLang) {
+      lastLang = etat;
       // reset les repli-flags pour re-tenter la nouvelle langue
       var fb = document.querySelectorAll('img[data-scr-fb]');
       for (var i = 0; i < fb.length; i++) fb[i].removeAttribute("data-scr-fb");
@@ -114,6 +125,7 @@
   var n = 0, iv = setInterval(function () { swap(); if (++n > 20) clearInterval(iv); }, 250);
   // 2) détection persistante du changement de langue (léger : ne swap que si changement)
   setInterval(poll, 350);
+  new MutationObserver(poll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   if (document.readyState !== "loading") swap();
   else document.addEventListener("DOMContentLoaded", swap);
 })();

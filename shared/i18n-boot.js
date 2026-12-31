@@ -3,7 +3,7 @@
    rien à télécharger. (24/11/2026 : avant, les 34 langues, 1,2 Mo, pour tout le monde.)
    Même détection que detect() dans i18n.js ; DICT_V = même version que là-bas. */
 (function () {
-  var DICT_V = "39";
+  var DICT_V = "41";
   var LANGS = ["fr","en","en-US","es","de","ja","ko","ar","ru","zh-Hans","it","pt-BR","pt-PT","tr","el","vi","nl","pl","sv","da","nb","fi","cs","sk","hu","ro","hr","uk","ca","he","hi","th","id","ms","zh-Hant"];
   function has(l) { return LANGS.indexOf(l) >= 0; }
   function detect() {
@@ -48,10 +48,12 @@
       var SCR = { fr: 1, de: 1, es: 1, ja: 1, ko: 1, ar: 1, ru: 1, "zh-Hans": 1, "en-US": 1,
                   it: 1, "pt-BR": 1, "pt-PT": 1, tr: 1, el: 1, vi: 1, nl: 1, pl: 1, sv: 1, da: 1, nb: 1, fi: 1, cs: 1, sk: 1,
                   hu: 1, ro: 1, hr: 1, uk: 1, ca: 1, he: 1, hi: 1, th: 1, id: 1, ms: 1, "zh-Hant": 1 };  // = LANGS de screens-i18n.js
+      var DK = { fr: 1, en: 1, "en-US": 1 };   // = DARK_LANGS de screens-i18n.js
+      var dark = DK[SCR[lang] ? lang : "en"] && document.documentElement.getAttribute("data-theme") !== "light" ? "-dark" : "";
       var pl = document.createElement("link");
       pl.rel = "preload";
       pl.as = "image";
-      pl.href = (SCR[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + hero + ".jpg?v=15";
+      pl.href = (SCR[lang] ? "/assets/screens/" + lang + "/" : "/assets/screens/") + hero + dark + ".jpg?v=19";
       pl.setAttribute("fetchpriority", "high");
       document.head.appendChild(pl);
     }

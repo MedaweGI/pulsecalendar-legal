@@ -305,7 +305,7 @@
   .device-showcase {
     direction: ltr;   /* composition d'images : même ordre et mêmes marges en arabe (RTL) */
     display: flex; align-items: flex-end; justify-content: center;
-    max-width: 1080px; margin: 0 auto 44px; padding: 0 20px;
+    max-width: 1160px; margin: 0 auto 44px; padding: 0 20px;
     position: relative;
   }
   .device-glow {
@@ -326,11 +326,10 @@
     width: min(58%, 670px); height: auto; position: relative; z-index: 1;
     filter: drop-shadow(0 40px 70px rgba(0,0,0,0.5));
   }
-  /* iPhone (10/2026) : premier plan, devant le bas gauche du MacBook (sur le
-     bureau blanc, pour le contraste) ; Duo + iPhone à gauche, iPad + montre à droite */
+  /* iPhone (10/2026) : premier plan, devant le bord gauche du MacBook ; Duo + iPhone à gauche, iPad + montre à droite */
   .device-showcase .dev-iphone {
     width: min(11.5%, 128px); height: auto; position: relative; z-index: 4;
-    margin-left: 2%; margin-right: -13%;
+    margin-left: 0; margin-right: -5.5%;   /* à gauche de la barre latérale du Mac, qu'il ne cache plus (31/12/2026) */
     filter: drop-shadow(0 30px 48px rgba(0,0,0,0.55));
   }
   .device-showcase .dev-ipad {
@@ -1510,3 +1509,37 @@ section.block.flux-tete { padding-bottom: 0; }
   .flux-scrolly .scrolly-phone-stage { transform: scale(.86); transform-origin: top center; }
   .flux-scrolly .scrolly-step { min-height: 46vh; justify-content: flex-start; }
 }
+
+/* ===== Les vues et la visio (31/12/2026) : un sommaire à gauche, l'écran à droite ===== */
+.vues-grille { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 80px; align-items: center; }
+.visio-grille { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 80px; align-items: center; }
+.vues-grille .section-title { margin-bottom: 26px; }
+.vues-tel { display: flex; justify-content: center; }
+.vues-tel .iphone-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity .35s ease; }
+.vues-tel .iphone-screen img.on { opacity: 1; }
+.vues-noms, .visio-services { border-bottom: 1px solid var(--border); }
+.vue { display: block; width: 100%; padding: 9px 0; border: 0; border-top: 1px solid var(--border); background: none; font: inherit; text-align: start; color: var(--text-3); cursor: pointer; transition: color .25s; }
+.vue b { display: block; font-size: 23px; line-height: 1.2; font-weight: 600; letter-spacing: -.02em; }
+.vue small { font-size: 13px; font-weight: 500; letter-spacing: 0; margin-inline-start: 6px; }
+.vue:hover { color: var(--text-2); }
+.vue:focus-visible { outline: 2px solid var(--link, #0071e3); outline-offset: 2px; }
+.vue-dit { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
+.vue-dit i { overflow: hidden; font-style: normal; font-size: 17px; line-height: 1.5; color: var(--text-2); }
+.vue.on { color: var(--text); }
+.vue.on .vue-dit { grid-template-rows: 1fr; }
+.vues-dit { display: none; }
+.visio-services { list-style: none; padding: 0; margin: 30px 0 22px; }
+.visio-services li { border-top: 1px solid var(--border); padding: 13px 0; font-size: 23px; font-weight: 600; letter-spacing: -.02em; }
+.visio-petit { font-size: 15px; line-height: 1.5; color: var(--text-3); max-width: 520px; }
+@media (max-width: 980px) {
+  .vues-grille, .visio-grille { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .visio-grille .vues-tel { order: 2; }
+  .vues-noms { display: flex; gap: 22px; overflow-x: auto; border: 0; scrollbar-width: none; }
+  .vues-noms::-webkit-scrollbar { display: none; }
+  .vue { flex: 0 0 auto; width: auto; padding: 10px 0; border: 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+  .vue b { font-size: 18px; }
+  .vue .vue-dit { display: none; }
+  .vue.on { border-color: var(--text); }
+  .vues-dit { display: block; font-size: 17px; line-height: 1.5; color: var(--text-2); min-height: 52px; margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .vues-tel .iphone-screen img, .vue, .vue-dit { transition: none; } }

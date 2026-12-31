@@ -147,21 +147,21 @@
      (ils partent tous ensemble), scripts bloquants ensuite. home.css garde sa place dans la
      cascade (après theme.css). -->
 <link rel="preload" href="/assets/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="shared/i18n-boot.js?v=39" as="script">
+<link rel="preload" href="shared/i18n-boot.js?v=41" as="script">
 <link rel="stylesheet" href="shared/fonts.css?v=1"/>
 <link rel="stylesheet" href="shared/effects.css?v=apple1"/>
 <link rel="stylesheet" href="shared/theme.css?v=apple2"/>
-<link rel="stylesheet" href="shared/home.css?v=apple15"/>
+<link rel="stylesheet" href="shared/home.css?v=apple17"/>
 <link rel="stylesheet" href="shared/mascot.css?v=2"/>
 
 <!-- ===== i18n : traduction runtime + sélecteur de langue (drapeaux) ===== -->
-<script defer src="shared/i18n.js?v=apple31"></script>
-<script defer src="shared/screens-i18n.js?v=32"></script>
+<script defer src="shared/i18n.js?v=apple32"></script>
+<script defer src="shared/screens-i18n.js?v=34"></script>
 
 <script src="shared/theme.js?v=light1"></script>
 <!-- data-hero : i18n-boot.js précharge tout de suite la capture du téléphone du haut, dans la
      langue du visiteur (sinon elle n'arrivait qu'après React). -->
-<script src="shared/i18n-boot.js?v=39" data-hero="month"></script>
+<script src="shared/i18n-boot.js?v=41" data-hero="month"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5"/>
@@ -223,6 +223,7 @@
     </a>
     <div class="nav-links" id="nav-links">
       <a href="#features">Fonctionnalités</a>
+      <a href="#vues">Vues</a>
       <a href="#themes">Thèmes</a>
       <a href="#pricing">Premium</a>
       <a href="#faq">FAQ</a>
@@ -288,8 +289,8 @@
          version traduite (deux fois chaque image, 845 Ko rien que pour le MacBook en PNG). -->
     <img class="dev-duo" data-scr="assets/screens/duo-device.webp" alt="Pulse Calendar sur iPhone Duo déplié, vue 3 jours" loading="lazy" decoding="async" width="1200" height="860">
     <img class="dev-iphone" data-scr="assets/screens/iphone-device.webp" alt="Pulse Calendar sur iPhone, vue Mois" loading="lazy" decoding="async" width="600" height="1224">
-    <img class="dev-mac" data-scr="assets/screens/macbook-device.webp" alt="Pulse Calendar sur MacBook Pro, tes lieux sur la carte" loading="lazy" decoding="async" width="1500" height="860">
-    <img class="dev-ipad" data-scr="assets/screens/ipad-device.webp" alt="Pulse Calendar sur iPad Pro, vue Semaine" loading="lazy" decoding="async" width="760" height="992">
+    <img class="dev-mac" data-scr="assets/screens/macbook-device.webp" alt="Pulse Calendar sur MacBook Pro, Lieux" loading="lazy" decoding="async" width="1500" height="860">
+    <img class="dev-ipad" data-scr="assets/screens/ipad-device.webp" alt="Pulse Calendar sur iPad Pro, Aujourd'hui" loading="lazy" decoding="async" width="760" height="992">
     <img class="dev-watch" src="assets/screens/watch-device.webp?v=3" alt="Pulse Calendar sur Apple Watch Ultra, vue Mois" loading="lazy" width="600" height="960">
   </div>
   <div class="platforms-grid">
@@ -446,6 +447,32 @@
   <p class="families-more reveal"><a href="features/">Voir les 240 fonctions</a></p>
 </section>
 
+<!-- ===== LES VUES (31/12/2026) : retirer « Bientôt » de Trimestre et de Flux quand la version est sortie ===== -->
+<section class="block" id="vues">
+  <div class="reveal vues-grille"><div>
+    <span class="section-eyebrow">Les vues</span>
+    <h2 class="section-title">Onze façons de voir <span class="gradient">ton agenda.</span></h2>
+    <div class="vues-noms">
+      <button class="vue on" type="button" data-vue="jour" aria-pressed="true"><b><span>Jour</span></b><span class="vue-dit"><i>Tes heures une par une, avec le temps qu'il fait.</i></span></button>
+      <button class="vue" type="button" data-vue="3jours" aria-pressed="false"><b><span>3 jours</span></b><span class="vue-dit"><i>Aujourd'hui, demain et le jour d'après, côte à côte.</i></span></button>
+      <button class="vue" type="button" data-vue="semaine" aria-pressed="false"><b><span>Semaine</span></b><span class="vue-dit"><i>Toute la semaine, pour voir où ça se serre.</i></span></button>
+      <button class="vue" type="button" data-vue="mois" aria-pressed="false"><b><span>Mois</span></b><span class="vue-dit"><i>Le mois en haut, le détail du jour juste en dessous.</i></span></button>
+      <button class="vue" type="button" data-vue="etire" aria-pressed="false"><b><span>Mois étiré</span></b><span class="vue-dit"><i>Le mois en grand, avec tes rendez-vous écrits sous chaque date.</i></span></button>
+      <button class="vue" type="button" data-vue="reduit" aria-pressed="false"><b><span>Mois réduit</span></b><span class="vue-dit"><i>Une seule semaine en haut, et toute la place pour ta journée.</i></span></button>
+      <button class="vue" type="button" data-vue="trimestre" aria-pressed="false"><b><span>Trimestre</span> <small>Bientôt</small></b><span class="vue-dit"><i>Trois mois d'un coup, pour choisir tes dates et poser une période.</i></span></button>
+      <button class="vue" type="button" data-vue="annee" aria-pressed="false"><b><span>Année</span></b><span class="vue-dit"><i>Les douze mois d'un seul coup d'œil, avec les jours fériés.</i></span></button>
+      <button class="vue" type="button" data-vue="liste" aria-pressed="false"><b><span>Liste</span></b><span class="vue-dit"><i>Tout à la suite, rappels compris.</i></span></button>
+      <button class="vue" type="button" data-vue="flux" aria-pressed="false"><b><span>Flux</span> <small>Bientôt</small></b><span class="vue-dit"><i>Ta journée sur un fil, du premier rendez-vous au dernier.</i></span></button>
+      <button class="vue" type="button" data-vue="grille" aria-pressed="false"><b><span>Grille</span></b><span class="vue-dit"><i>Une case par jour, ses rendez-vous dedans.</i></span></button>
+    </div>
+    <p class="vues-dit" aria-hidden="true"></p>
+  </div>
+  <div class="vues-tel" aria-hidden="true">
+      <div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div>
+        <div class="iphone-screen"><div class="iphone-notch"></div></div></div>
+  </div></div>
+</section>
+
 <!-- ===== LA VUE FLUX (30/12/2026) : retirer « Bientôt » quand la version qui a la météo dans Flux est sortie ===== -->
 <section class="block flux-tete" id="flux">
   <div class="reveal">
@@ -491,6 +518,21 @@
 </section>
 
 <div id="gallery-section"></div>
+
+<!-- ===== VISIO (31/12/2026) : retirer « Bientôt » quand Zoom, Google et Microsoft ont validé Pulse. Pas de logo avant leur accord ===== -->
+<section class="block" id="visio">
+  <div class="reveal visio-grille"><div class="vues-tel" aria-hidden="true">
+      <div class="iphone"><div class="iphone-buttons-left"></div><div class="iphone-volume2"></div><div class="iphone-buttons-right"></div>
+        <div class="iphone-screen"><div class="iphone-notch"></div></div></div>
+  </div>
+  <div>
+    <span class="section-eyebrow"><span>Visio</span> · <span>Bientôt</span></span>
+    <h2 class="section-title">Ta visio se crée <span class="gradient">avec le rendez-vous.</span></h2>
+    <p class="section-sub">Choisis ton service sous le lieu, puis enregistre. Le lien se crée et reste dans ton rendez-vous.</p>
+    <ul class="visio-services"><li>Zoom</li><li>Google Meet</li><li>Microsoft Teams</li></ul>
+    <p class="visio-petit">Tu relies ton compte une seule fois par appareil. Pulse peut créer des réunions, rien d'autre. Pour Teams, il faut un compte professionnel ou scolaire.</p>
+  </div></div>
+</section>
 
 <!-- ===== PULSE BOOKING (tools/booking_241.py) ===== -->
 <section class="block" id="booking">
@@ -993,11 +1035,12 @@
 <script defer src="shared/vendor/react-dom-18.3.1.production.min.js"></script>
 
 <script defer src="src/PulseLogo.js?v=apple2"></script>
-<script defer src="src/PhoneFrame.js?v=apple9"></script>
+<script defer src="src/PhoneFrame.js?v=apple10"></script>
 <script defer src="src/Themes.js?v=5"></script>
 <script defer src="src/Mount.js?v=6"></script>
 
 <script defer src="shared/reveal.js"></script>
+<script defer src="shared/vues.js?v=1"></script>
 <script defer src="shared/flux.js?v=2"></script>
 
 <script defer src="shared/effects.js?v=apple1"></script>
