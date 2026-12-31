@@ -1,6 +1,6 @@
 # Pulse Calendar : fiche technique
 
-**En une phrase :** Tes rendez-vous, sans rien oublier. Pulse lit ta convocation, te dit quand partir et quoi apporter, puis te rappelle de reprendre le suivant, sur iPhone, iPad, Mac et Apple Watch, et prêt pour l'iPhone Duo.
+**En une phrase :** Un seul agenda. Dix apps en moins. Rendez-vous, rappels, trajets, réservation en ligne, sondages, habitudes, journal, concentration : tout est dans Pulse, et tu n'oublies plus rien. iPhone, iPad, Mac et Apple Watch, prêt pour l'iPhone Duo.
 
 ## En bref
 - **Nom :** Pulse Calendar

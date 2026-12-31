@@ -133,7 +133,7 @@
   @keyframes pulse-dot { 0%, 100% { box-shadow: 0 0 0 0 rgba(134,134,139,0.6);} 50% { box-shadow: 0 0 0 8px rgba(134,134,139,0);} }
 
   .hero h1 {
-    font-size: clamp(48px, 6.4vw, 88px);
+    font-size: clamp(40px, 5.4vw, 76px);
     font-weight: 700; letter-spacing: -0.035em; line-height: 1.0;
     margin-bottom: 24px;
   }

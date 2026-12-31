@@ -1,6 +1,6 @@
 # Pulse Calendar: fact sheet
 
-**In one line:** Your appointments, nothing forgotten. Pulse reads your booking, tells you when to leave and what to bring, then reminds you to book the next one, on iPhone, iPad, Mac and Apple Watch, and ready for iPhone Duo.
+**In one line:** One calendar. Ten fewer apps. Appointments, reminders, travel times, online booking, polls, habits, journal and focus are all in Pulse, and you won't forget a thing. iPhone, iPad, Mac and Apple Watch, ready for iPhone Duo.
 
 ## At a glance
 - **Name:** Pulse Calendar
