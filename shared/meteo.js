@@ -59,7 +59,7 @@
     lent = 0; dessine = "";
   }
   function charge() {
-    if (demande) return; demande = true; var s = document.createElement("script"); s.src = "/shared/ciel.js?v=1"; s.onload = function () { pret = true; allume(); }; document.head.appendChild(s);
+    if (demande) return; demande = true; var s = document.createElement("script"); s.src = "/shared/ciel.js?v=2"; s.onload = function () { pret = true; allume(); }; document.head.appendChild(s);
   }
   function pose() {
     var r = R.getBoundingClientRect(), f = borne(-r.top / (r.height - innerHeight), 0, 1), a = borne((f - .03) / .09, 0, 1);
