@@ -22,16 +22,19 @@
   // brain 16 (08/12/2026) : écran Brain des 25 langues refait de jour.
   // assistant, brain, trajet et worldsync 17 (24/12/2026) : écrans de la 2.5.0.
   // lieux et widgetsdec 17 (17/12/2026) : sans fond gris.
-  var PV = { lieux: 18, widgetsdec: 17,
-             bookingpage: 1, bookingdone: 1, bookingnotif: 1, bookingtrip: 1 };   // Pulse Booking (20/12/2026)
+  var PV = { lieux: 19, widgetsdec: 17,
+             bookingpage: 2, bookingdone: 2, bookingnotif: 2, bookingtrip: 2 };   // Pulse Booking (20/12/2026 ; anglais refait le 31/12)
 
   // Site sombre (31/12/2026) : captures « Noir Absolu · Rouge », fichiers <nom>-dark. Une capture n'est ici que
   // lorsque sa version sombre existe dans la langue ; sinon le site garde la claire.
   var DARK = { "ipad-device": 1, "iphone-device": 1, "macbook-device": 1, "duo-device": 1,
                analyse: 1, askpulse: 1, assistant: 1, brain: 1, bridge: 1, doodle: 1, liste: 1, month: 1, places: 1,
                quickactions: 1, resto: 1, rhythm: 1, suivi: 1, trajet: 1, worldsync: 1 }, DARK_LANGS = { fr: 1, en: 1, "en-US": 1 };
+  // Version sombre en anglais seulement : ailleurs, le site sombre garde l'image claire de la langue.
+  var DARK_EN = { lieux: 1, bookingpage: 1, bookingdone: 1, bookingnotif: 1, bookingtrip: 1 };
   function dark(name, lang) {
-    return DARK[name] && DARK_LANGS[LANGS[lang] ? lang : "en"] && document.documentElement.getAttribute("data-theme") !== "light" ? "-dark" : "";
+    var l = LANGS[lang] ? lang : "en", ok = DARK_EN[name] ? l === "en" || l === "en-US" : DARK[name] && DARK_LANGS[l];
+    return ok && document.documentElement.getAttribute("data-theme") !== "light" ? "-dark" : "";
   }
 
   var started = false;   // i18n.js a fini de se mettre dans la langue voulue au chargement
