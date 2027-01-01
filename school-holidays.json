@@ -1,7 +1,7 @@
 {
-  "version": 14,
-  "updated": "2026-12-23",
-  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives. v11 (2026-12-23) : Pays-Bas, Belgique (deux communautés), Pologne, Tchéquie et Slovaquie, sur les calendriers officiels, recoupés avec openholidaysapi.org (ODbL). v12 (2026-12-23) : États-Unis, année 2026-27 relue sur le calendrier officiel d'un grand district par État pour NJ, VA, WA, MD, HI, DC, MA (Boston) et NC (Wake). v13 (2026-12-23) : AZ (Mesa), NV (Clark County), TN (Nashville), GA (Gwinnett), OH (Columbus), MN (Anoka-Hennepin), MI (Detroit), IN (Indianapolis), CO (Denver) et PA (Pittsburgh). v14 (2026-12-23) : AL (Mobile), AK (Anchorage), AR (Little Rock), CT (Stamford), DE (Red Clay), ID (West Ada), IA (Des Moines), KS (Wichita), KY (Jefferson County), LA (East Baton Rouge), ME (Portland), MS (DeSoto), MO (Springfield), MT (Billings), NE (Omaha), NH (Manchester), NM (Albuquerque), ND (Fargo), OK (Tulsa), OR (Portland), SC (Greenville), VT (Burlington), SD (Sioux Falls), UT (Granite), WV (Kanawha), WY (Laramie 1), RI (Providence) et WI (Milwaukee). Indicatif : aux États-Unis, chaque district fixe ses dates.",
+  "version": 16,
+  "updated": "2027-01-01",
+  "notes": "Vacances scolaires publiées par les ministères/gouvernements. Éditer ce fichier puis push sur gh-pages pour livrer les dates à tous les users sans maj App Store. Les entrées 2027-28 sont indicatives (calendriers officiels parfois non publiés au moment de la rédaction). v4 (2026-05-27) : ajout KR/RU/SA en best-effort. v5 (2026-05-27) : ajout CN (Chine continentale). v9 (2026-12-13) : dates officielles 2026-27 pour DE, AT, CH, Catalogne, Baléares, Queensland, Western Australia, Northern Territory. v10 (2026-12-14) : contrôle de tous les pays sur les calendriers officiels. France hiver et printemps 2027 corrigés, 15 communautés espagnoles, Royaume-Uni (4 nations), Australie, Canada, États-Unis (NY, CA, TX, FL, IL), Grèce, Portugal, Japon, Corée, Chine, Viêt Nam, Russie, Arabie saoudite, Brésil. Fins d'été 2027 souvent indicatives. v11 (2026-12-23) : Pays-Bas, Belgique (deux communautés), Pologne, Tchéquie et Slovaquie, sur les calendriers officiels, recoupés avec openholidaysapi.org (ODbL). v12 (2026-12-23) : États-Unis, année 2026-27 relue sur le calendrier officiel d'un grand district par État pour NJ, VA, WA, MD, HI, DC, MA (Boston) et NC (Wake). v13 (2026-12-23) : AZ (Mesa), NV (Clark County), TN (Nashville), GA (Gwinnett), OH (Columbus), MN (Anoka-Hennepin), MI (Detroit), IN (Indianapolis), CO (Denver) et PA (Pittsburgh). v14 (2026-12-23) : AL (Mobile), AK (Anchorage), AR (Little Rock), CT (Stamford), DE (Red Clay), ID (West Ada), IA (Des Moines), KS (Wichita), KY (Jefferson County), LA (East Baton Rouge), ME (Portland), MS (DeSoto), MO (Springfield), MT (Billings), NE (Omaha), NH (Manchester), NM (Albuquerque), ND (Fargo), OK (Tulsa), OR (Portland), SC (Greenville), VT (Burlington), SD (Sioux Falls), UT (Granite), WV (Kanawha), WY (Laramie 1), RI (Providence) et WI (Milwaukee). Indicatif : aux États-Unis, chaque district fixe ses dates. v15 (2027-01-01) : Allemagne 2028, 16 Länder (kmk.org, tableau du 01.12.2026) ; Tchéquie 2027-28 (msmt.gov.cz) ; Pologne, ferie zimowe 2028 (MEN, gov.pl, recoupé avec portaloswiatowy.pl) ; Communauté germanophone de Belgique 2026-2029 (ostbelgienbildung.be) ; Alberta 2027-28 (Calgary Board of Education) ; Nouveau-Mexique 2027-28 (Albuquerque, aps.edu) ; Kentucky 2027-28 (Jefferson County, deux sources concordantes). v16 (2027-01-01) : Suisse 2028 pour GE (ge.ch), VD (vd.ch), JU (jura.ch), FR (fr.ch, calendrier majoritaire), ZH (zh.ch, recommandation cantonale), ZG (zg.ch), SZ (sz.ch, commune de Schwytz, jusqu'au printemps), LU (lu.ch), NW (nw.ch), OW (ow.ch, sans Engelberg, provisoire après l'été), BE (ordonnance cantonale ; semaine de sport de la ville de Berne), SG (ville de Saint-Gall), SO (so.ch, ville de Soleure), BS et BL (calendrier officiel de Bâle-Ville, commun aux deux cantons) ; Australie 2028 pour NSW, QLD et WA (ministères de l'Éducation) ; Hawaï 2027-28 (hawaiipublicschools.org, calendrier officiel).",
   "countries": {
     "FR": {
       "label": "France",
@@ -1652,7 +1652,22 @@
             {
               "name": "Summer Break 2027",
               "start": "2027-05-28",
-              "end": "2027-08-13"
+              "end": "2027-08-01"
+            },
+            {
+              "name": "Thanksgiving Break 2027",
+              "start": "2027-11-25",
+              "end": "2027-11-26"
+            },
+            {
+              "name": "Winter Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-03-11",
+              "end": "2028-03-19"
             }
           ]
         },
@@ -2052,7 +2067,22 @@
             {
               "name": "Summer Break 2027",
               "start": "2027-05-25",
-              "end": "2027-08-10"
+              "end": "2027-08-04"
+            },
+            {
+              "name": "Thanksgiving Break 2027",
+              "start": "2027-11-24",
+              "end": "2027-11-26"
+            },
+            {
+              "name": "Winter Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-04-01",
+              "end": "2028-04-09"
             }
           ]
         },
@@ -3032,7 +3062,22 @@
             {
               "name": "Summer Break 2027",
               "start": "2027-05-28",
-              "end": "2027-08-13"
+              "end": "2027-08-05"
+            },
+            {
+              "name": "Thanksgiving Break 2027",
+              "start": "2027-11-24",
+              "end": "2027-11-26"
+            },
+            {
+              "name": "Winter Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-16"
             }
           ]
         },
@@ -5408,6 +5453,26 @@
               "name": "Summer Holiday 2027-28",
               "start": "2027-12-18",
               "end": "2028-01-30"
+            },
+            {
+              "name": "Autumn Holiday 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Winter Holiday 2028",
+              "start": "2028-07-08",
+              "end": "2028-07-23"
+            },
+            {
+              "name": "Spring Holiday 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Summer Holiday 2028-29",
+              "start": "2028-12-22",
+              "end": "2029-01-28"
             }
           ]
         },
@@ -5548,6 +5613,26 @@
               "name": "Summer Holiday 2027-28",
               "start": "2027-12-11",
               "end": "2028-01-23"
+            },
+            {
+              "name": "Autumn Holiday 2028",
+              "start": "2028-04-01",
+              "end": "2028-04-17"
+            },
+            {
+              "name": "Winter Holiday 2028",
+              "start": "2028-06-24",
+              "end": "2028-07-09"
+            },
+            {
+              "name": "Spring Holiday 2028",
+              "start": "2028-09-16",
+              "end": "2028-10-02"
+            },
+            {
+              "name": "Summer Holiday 2028-29",
+              "start": "2028-12-09",
+              "end": "2029-01-21"
             }
           ]
         },
@@ -5618,6 +5703,26 @@
               "name": "Summer Holiday 2027-28",
               "start": "2027-12-17",
               "end": "2028-02-01"
+            },
+            {
+              "name": "Autumn Holiday 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Winter Holiday 2028",
+              "start": "2028-07-01",
+              "end": "2028-07-16"
+            },
+            {
+              "name": "Spring Holiday 2028",
+              "start": "2028-09-23",
+              "end": "2028-10-08"
+            },
+            {
+              "name": "Summer Holiday 2028-29",
+              "start": "2028-12-15",
+              "end": "2029-01-30"
             }
           ]
         },
@@ -5988,6 +6093,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-08"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-18",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-06",
+              "end": "2028-06-17"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-27",
+              "end": "2028-09-09"
             }
           ]
         },
@@ -6103,6 +6223,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-24",
               "end": "2028-01-07"
+            },
+            {
+              "name": "Frühjahrsferien 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-03"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-21"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-06",
+              "end": "2028-06-16"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-31",
+              "end": "2028-09-11"
             }
           ]
         },
@@ -6203,6 +6343,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-22",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-05"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-01",
+              "end": "2028-06-02"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-12"
             }
           ]
         },
@@ -6303,6 +6463,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-05"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-06-29",
+              "end": "2028-08-12"
             }
           ]
         },
@@ -6403,6 +6578,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-08"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-01"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-05-26",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-06",
+              "end": "2028-06-06"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-20",
+              "end": "2028-08-30"
             }
           ]
         },
@@ -6493,6 +6693,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-20",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-01-28",
+              "end": "2028-01-28"
+            },
+            {
+              "name": "Märzferien 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-17"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-05-22",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-03",
+              "end": "2028-08-11"
             }
           ]
         },
@@ -6573,6 +6793,16 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-11"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-03",
+              "end": "2028-04-14"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-03",
+              "end": "2028-08-11"
             }
           ]
         },
@@ -6668,6 +6898,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-22",
               "end": "2028-01-04"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-02-05",
+              "end": "2028-02-17"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-12",
+              "end": "2028-04-21"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-02",
+              "end": "2028-06-06"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-06-26",
+              "end": "2028-08-05"
             }
           ]
         },
@@ -6768,6 +7018,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-08"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-01"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-05-26",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-06",
+              "end": "2028-06-06"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-20",
+              "end": "2028-08-30"
             }
           ]
         },
@@ -6863,6 +7138,16 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-24",
               "end": "2028-01-08"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-10",
+              "end": "2028-08-22"
             }
           ]
         },
@@ -6943,6 +7228,16 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-07"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-21"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-03",
+              "end": "2028-08-11"
             }
           ]
         },
@@ -7028,6 +7323,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-20",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Faschingsferien 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-29"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-12",
+              "end": "2028-04-21"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-03",
+              "end": "2028-08-11"
             }
           ]
         },
@@ -7123,6 +7433,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-01"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-26"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-22",
+              "end": "2028-09-01"
             }
           ]
         },
@@ -7213,6 +7538,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-20",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-12"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-10",
+              "end": "2028-04-22"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-06-03",
+              "end": "2028-06-10"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-22",
+              "end": "2028-09-01"
             }
           ]
         },
@@ -7298,6 +7643,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-08"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-03",
+              "end": "2028-04-15"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-05-26",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-06-24",
+              "end": "2028-08-04"
             }
           ]
         },
@@ -7383,6 +7743,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2027-12-31"
+            },
+            {
+              "name": "Winterferien 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-12"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-03",
+              "end": "2028-04-15"
+            },
+            {
+              "name": "Pfingstferien 2028",
+              "start": "2028-05-26",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-22",
+              "end": "2028-09-01"
             }
           ]
         }
@@ -7702,7 +8082,17 @@
             {
               "name": "Summer Break 2027",
               "start": "2027-06-26",
-              "end": "2027-08-31"
+              "end": "2027-08-30"
+            },
+            {
+              "name": "Christmas Break 2027",
+              "start": "2027-12-18",
+              "end": "2028-01-03"
+            },
+            {
+              "name": "Spring Break 2028",
+              "start": "2028-03-24",
+              "end": "2028-04-02"
             }
           ]
         },
@@ -8428,6 +8818,31 @@
               "name": "Vacances de Noël 2027",
               "start": "2027-12-24",
               "end": "2028-01-09"
+            },
+            {
+              "name": "Vacances de février 2028",
+              "start": "2028-02-19",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Vacances de Pâques 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Vacances d'été 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-23"
+            },
+            {
+              "name": "Vacances d'automne 2028",
+              "start": "2028-10-21",
+              "end": "2028-10-29"
+            },
+            {
+              "name": "Vacances de Noël 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -8518,6 +8933,31 @@
               "name": "Vacances de Noël 2027",
               "start": "2027-12-24",
               "end": "2028-01-09"
+            },
+            {
+              "name": "Vacances de février 2028",
+              "start": "2028-02-12",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Vacances de Pâques 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Vacances d'été 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Vacances d'automne 2028",
+              "start": "2028-10-14",
+              "end": "2028-10-29"
+            },
+            {
+              "name": "Vacances de Noël 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -8698,6 +9138,31 @@
               "name": "Vacances de Noël 2027",
               "start": "2027-12-24",
               "end": "2028-01-09"
+            },
+            {
+              "name": "Vacances de février 2028",
+              "start": "2028-02-19",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Vacances de Pâques 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Vacances d'été 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Vacances d'automne 2028",
+              "start": "2028-10-07",
+              "end": "2028-10-22"
+            },
+            {
+              "name": "Vacances de Noël 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -8788,6 +9253,31 @@
               "name": "Vacances de Noël 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Vacances de février 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Vacances de Pâques 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Vacances d'été 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-23"
+            },
+            {
+              "name": "Vacances d'automne 2028",
+              "start": "2028-10-14",
+              "end": "2028-10-29"
+            },
+            {
+              "name": "Vacances de Noël 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -8953,6 +9443,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-15",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-15",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-10-07",
+              "end": "2028-10-22"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -9117,7 +9627,7 @@
             {
               "name": "Sommerferien 2027",
               "start": "2027-07-10",
-              "end": "2027-08-15"
+              "end": "2027-08-22"
             },
             {
               "name": "Herbstferien 2027",
@@ -9126,8 +9636,18 @@
             },
             {
               "name": "Weihnachtsferien 2027",
-              "start": "2027-12-25",
-              "end": "2028-01-06"
+              "start": "2027-12-24",
+              "end": "2028-01-09"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-29",
+              "end": "2028-05-14"
             }
           ]
         },
@@ -9218,6 +9738,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-23",
               "end": "2028-01-05"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-05",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-15",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-10-07",
+              "end": "2028-10-22"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -9308,6 +9853,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-24",
               "end": "2028-01-06"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-19",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -9398,6 +9968,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-19",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -9843,6 +10438,26 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-13"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-22"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -10113,6 +10728,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-19",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-14",
+              "end": "2028-04-30"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-20"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -10203,6 +10843,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-24",
               "end": "2028-01-09"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-05",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-13"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-23",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -10293,6 +10958,21 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-25",
               "end": "2028-01-09"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-05",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-08",
+              "end": "2028-08-15"
             }
           ]
         },
@@ -10383,6 +11063,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-13"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -10473,6 +11178,31 @@
               "name": "Weihnachtsferien 2027",
               "start": "2027-12-18",
               "end": "2028-01-02"
+            },
+            {
+              "name": "Sportferien 2028",
+              "start": "2028-02-26",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Frühlingsferien 2028",
+              "start": "2028-04-08",
+              "end": "2028-04-23"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-13"
+            },
+            {
+              "name": "Herbstferien 2028",
+              "start": "2028-09-30",
+              "end": "2028-10-15"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-23",
+              "end": "2029-01-07"
             }
           ]
         },
@@ -12135,6 +12865,81 @@
               "end": "2028-08-27"
             }
           ]
+        },
+        "ZDG": {
+          "label": "Deutschsprachige Gemeinschaft (Ostbelgien)",
+          "periods": [
+            {
+              "name": "Allerheiligenferien 2026",
+              "start": "2026-11-02",
+              "end": "2026-11-07"
+            },
+            {
+              "name": "Weihnachtsferien 2026",
+              "start": "2026-12-21",
+              "end": "2027-01-02"
+            },
+            {
+              "name": "Karnevalsferien 2027",
+              "start": "2027-02-08",
+              "end": "2027-02-13"
+            },
+            {
+              "name": "Osterferien 2027",
+              "start": "2027-03-29",
+              "end": "2027-04-10"
+            },
+            {
+              "name": "Sommerferien 2027",
+              "start": "2027-07-01",
+              "end": "2027-08-31"
+            },
+            {
+              "name": "Allerheiligenferien 2027",
+              "start": "2027-11-01",
+              "end": "2027-11-06"
+            },
+            {
+              "name": "Weihnachtsferien 2027",
+              "start": "2027-12-27",
+              "end": "2028-01-08"
+            },
+            {
+              "name": "Karnevalsferien 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-04"
+            },
+            {
+              "name": "Osterferien 2028",
+              "start": "2028-04-17",
+              "end": "2028-04-29"
+            },
+            {
+              "name": "Sommerferien 2028",
+              "start": "2028-07-01",
+              "end": "2028-08-31"
+            },
+            {
+              "name": "Allerheiligenferien 2028",
+              "start": "2028-10-30",
+              "end": "2028-11-04"
+            },
+            {
+              "name": "Weihnachtsferien 2028",
+              "start": "2028-12-25",
+              "end": "2029-01-06"
+            },
+            {
+              "name": "Karnevalsferien 2029",
+              "start": "2029-02-12",
+              "end": "2029-02-17"
+            },
+            {
+              "name": "Osterferien 2029",
+              "start": "2029-04-02",
+              "end": "2029-04-14"
+            }
+          ]
         }
       }
     },
@@ -12163,6 +12968,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-27"
             }
           ]
         },
@@ -12188,6 +12998,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12213,6 +13028,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-27"
             }
           ]
         },
@@ -12238,6 +13058,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-13"
             }
           ]
         },
@@ -12263,6 +13088,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12288,6 +13118,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-27"
             }
           ]
         },
@@ -12313,6 +13148,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-13"
             }
           ]
         },
@@ -12338,6 +13178,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-27"
             }
           ]
         },
@@ -12363,6 +13208,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-13"
             }
           ]
         },
@@ -12388,6 +13238,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12413,6 +13268,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12438,6 +13298,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-27"
             }
           ]
         },
@@ -12463,6 +13328,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12488,6 +13358,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-31",
+              "end": "2028-02-13"
             }
           ]
         },
@@ -12513,6 +13388,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         },
@@ -12538,6 +13418,11 @@
               "name": "Ferie letnie 2027",
               "start": "2027-06-26",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Ferie zimowe 2028",
+              "start": "2028-01-17",
+              "end": "2028-01-30"
             }
           ]
         }
@@ -12578,6 +13463,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12613,6 +13528,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12648,6 +13593,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12683,6 +13658,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12718,6 +13723,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12753,6 +13788,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12788,6 +13853,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12823,6 +13918,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12858,6 +13983,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12893,6 +14048,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12928,6 +14113,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12963,6 +14178,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -12998,6 +14243,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13033,6 +14308,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13068,6 +14373,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13103,6 +14438,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13138,6 +14503,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13173,6 +14568,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13208,6 +14633,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13243,6 +14698,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13278,6 +14763,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13313,6 +14828,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13348,6 +14893,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13383,6 +14958,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13418,6 +15023,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13453,6 +15088,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13488,6 +15153,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13523,6 +15218,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13558,6 +15283,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13593,6 +15348,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13628,6 +15413,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13663,6 +15478,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13698,6 +15543,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13733,6 +15608,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13768,6 +15673,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13803,6 +15738,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13838,6 +15803,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13873,6 +15868,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13908,6 +15933,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13943,6 +15998,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -13978,6 +16063,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14013,6 +16128,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14048,6 +16193,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14083,6 +16258,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14118,6 +16323,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14153,6 +16388,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14188,6 +16453,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14223,6 +16518,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14258,6 +16583,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14293,6 +16648,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14328,6 +16713,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14363,6 +16778,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-28",
+              "end": "2028-03-05"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14398,6 +16843,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14433,6 +16908,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14468,6 +16973,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14503,6 +17038,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14538,6 +17103,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14573,6 +17168,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14608,6 +17233,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14643,6 +17298,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14678,6 +17363,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14713,6 +17428,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14748,6 +17493,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14783,6 +17558,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14818,6 +17623,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-06",
+              "end": "2028-03-12"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14853,6 +17688,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-03-13",
+              "end": "2028-03-19"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14888,6 +17753,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14923,6 +17818,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14958,6 +17883,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-21",
+              "end": "2028-02-27"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -14993,6 +17948,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15028,6 +18013,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15063,6 +18078,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15098,6 +18143,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15133,6 +18208,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-14",
+              "end": "2028-02-20"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15168,6 +18273,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15203,6 +18338,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15238,6 +18403,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         },
@@ -15273,6 +18468,36 @@
               "name": "Hlavní prázdniny 2027",
               "start": "2027-07-01",
               "end": "2027-08-31"
+            },
+            {
+              "name": "Podzimní prázdniny 2027",
+              "start": "2027-10-27",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Vánoční prázdniny 2027",
+              "start": "2027-12-23",
+              "end": "2028-01-02"
+            },
+            {
+              "name": "Pololetní prázdniny 2028",
+              "start": "2028-02-04",
+              "end": "2028-02-04"
+            },
+            {
+              "name": "Jarní prázdniny 2028",
+              "start": "2028-02-07",
+              "end": "2028-02-13"
+            },
+            {
+              "name": "Velikonoční prázdniny 2028",
+              "start": "2028-04-13",
+              "end": "2028-04-13"
+            },
+            {
+              "name": "Hlavní prázdniny 2028",
+              "start": "2028-07-01",
+              "end": "2028-09-03"
             }
           ]
         }
